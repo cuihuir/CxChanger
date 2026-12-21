@@ -243,6 +243,18 @@ T{next_extruder}
   - The mysterious K2 version is **not printed and not recommended by its author** — for reference only; do not print it.
   - 仁泉's K1 contact dock and 佑米's toolhead / idler arm are personal shares; verify compatibility with your toolhead, CAN board and dock version before use.
 
+## Related projects
+
+- Whole-toolhead change (Prusa XL style)
+  - [Voron TapChanger](https://github.com/viesturz/tapchanger)
+  - [StealthChanger](https://github.com/DraftShift/StealthChanger) (based on TapChanger, most popular)
+  - [MissChanger](https://github.com/VIN-y/MissChanger) (Voron SB tool changer)
+- Hotend change (Prusa Core Index style)
+  - [Bondtech AB Index](https://github.com/cuihuir/INDX)
+  - [CxChanger](https://github.com/cx330-TXY/CxChanger) (cx330 tool changer)
+  - [Ronin](https://github.com/jaak0b/Ronin) (cx330 modification)
+  - [LineuxHotswap](https://github.com/3dfiyMyLife/Lineux-Hotswap) (fully printed hotend changer)
+
 ## Credits & License
 
 - This repository is a fork of [cx330-TXY/CxChanger](https://github.com/cx330-TXY/CxChanger); the original CxChanger author is [cx330-TXY](https://github.com/cx330-TXY) and upstream contributors.

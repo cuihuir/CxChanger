@@ -249,6 +249,18 @@ T{next_extruder}
   - 神秘 K2 版本**未打印，作者不建议尝试**，仅供参考，不要照着打。
   - 仁泉的 K1 触点停靠坞、佑米的打印头/摆臂均为作者分享的个人方案，使用前请先核对与自己的打印头、CAN 板和停靠坞版本是否匹配。
 
+## 相关方案
+
+- 整头换（Prusa XL 系）
+  - [Voron TapChanger](https://github.com/viesturz/tapchanger)
+  - [StealthChanger](https://github.com/DraftShift/StealthChanger)（基于 TapChanger，最火）
+  - [MissChanger](https://github.com/VIN-y/MissChanger)（Voron SB 换头）
+- 换热端（Prusa Core Index 系）
+  - [Bondtech AB 推出的 Index](https://github.com/cuihuir/INDX)
+  - [CxChanger](https://github.com/cx330-TXY/CxChanger)（cx330 换头）
+  - [Ronin](https://github.com/jaak0b/Ronin)（cx330 改）
+  - [LineuxHotswap](https://github.com/3dfiyMyLife/Lineux-Hotswap)（纯打印件换热端）
+
 ## 致谢与许可
 
 - 本仓库 fork 自 [cx330-TXY/CxChanger](https://github.com/cx330-TXY/CxChanger)；原版 CxChanger 作者为 [cx330-TXY](https://github.com/cx330-TXY) 及上游贡献者。
