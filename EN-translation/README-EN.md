@@ -20,7 +20,7 @@ Version history: **5.1 → 5.5 → 6.11 → K1**. Versions 6.11 and earlier are 
 
 | Item | Description | File |
 | --- | --- | --- |
-| Extruder gear set | One Creality K1 gear (black extruder wheel, left gear) + HGX extruder gear set | `BOM/热端换色零件BOM.md` → “新版 K1 挤出机配件单” |
+| Extruder gear set | One Creality K1 gear (black extruder wheel, left gear) + HGX extruder gear set | `BOM/热端换色零件BOM.md` → “1.1 K1 extruder CNC parts and core parts” |
 | Gear support | U-type bearing (ID 3, OD 10, thickness 4, groove width 2.0×0.5 mm) as the right idler wheel | same as above |
 | K1 toolhead assembly | K1 extruder gear + latch test toolhead (Voron 小螃蟹 CAN version) | [`../CAD/k1挤出齿轮+锁扣测试打印头装配体（适配voron小螃蟹can版）.STEP`](../CAD/k1挤出齿轮+锁扣测试打印头装配体（适配voron小螃蟹can版）.STEP) |
 | K1 extruder CNC parts | For Trident, JLC-compatible: top magnet mounting plate, 2010 dock shuttle panels A/B, K1 backplate | [`../Base/三叉戟/k1挤出机cnc零件（适配三叉戟，嘉立创可过）/`](../Base/三叉戟/k1挤出机cnc零件（适配三叉戟，嘉立创可过）/) |
@@ -92,7 +92,7 @@ The Markdown BOM is the primary maintained document and is edited directly. The 
 | 5.5 BOM (legacy reference) | [`../BOM/old/5.5版本BOM.md`](../BOM/old/5.5版本BOM.md) | [`../BOM/old/5.5版本BOM.xlsx`](../BOM/old/5.5版本BOM.xlsx) |
 | 5.5 BOM (English, legacy reference) | [`old/bom_v5.5.md`](old/bom_v5.5.md) | [`old/bom_v5.5.xlsx`](old/bom_v5.5.xlsx) |
 
-The latest BOM has several sections: main parts, expansion parts, Trident 300 parts (R1 / R2 tensioner), 300 height-extension kit, 2.4 Trident parts, ball probe kit, XYZ steel-ball probe, 2.4 dock, shop links, **new K1 extruder parts list**, and the changelog. BOM rows that refer to CAD files link directly to the matching STEP/panel/CNC files (K1 is current; 6.11/5.1 links point to legacy files under `CAD/old/`); 2.4 currently has BOM sections only, see [`../Base/2.4/README.md`](../Base/2.4/README.md).
+The latest BOM is organized into two main parts — **printer/extruder parts** and **hotend-swap kit parts** — plus machine-specific parts (Trident 300 R1/R2 tensioners, 300 height-extension kit, Trident R2 CNC collection, Voron 2.4 dedicated parts and 2.4 dock), probing/calibration parts, purchase links, and the changelog. Quantities are labeled per printer / per hotend / per dock. BOM rows that refer to CAD files link directly to the matching STEP/panel/CNC files (K1 is current; 6.11/5.1 links point to legacy files under `CAD/old/`); 2.4 currently has BOM sections only, see [`../Base/2.4/README.md`](../Base/2.4/README.md).
 
 Page 11 of the assembly guide lists the complete parts index and quantities per assembly (compiled by a community member; reference only and may contain errors):
 
