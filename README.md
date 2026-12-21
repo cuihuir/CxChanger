@@ -255,8 +255,8 @@ T{next_extruder}
   - [Voron TapChanger](https://github.com/viesturz/tapchanger)
   - [StealthChanger](https://github.com/DraftShift/StealthChanger)（基于 TapChanger，最火）
   - [MissChanger](https://github.com/VIN-y/MissChanger)（Voron SB 换头）
-- 换热端（Prusa Core Index 系）
-  - [Bondtech AB 推出的 Index](https://github.com/cuihuir/INDX)
+- 换热端（Prusa Core INDX 系）
+  - [Bondtech AB 推出的 INDX](https://github.com/cuihuir/INDX)
   - [CxChanger](https://github.com/cx330-TXY/CxChanger)（cx330 换头）
   - [Ronin](https://github.com/jaak0b/Ronin)（cx330 改）
   - [LineuxHotswap](https://github.com/3dfiyMyLife/Lineux-Hotswap)（纯打印件换热端）
