@@ -32,10 +32,10 @@ Version history: **5.1 → 5.5 → 6.11 → K1**. Versions 6.11 and earlier are 
 
 ### Legacy files (6.11 and earlier, outdated; reference only)
 
-- 6.11 toolhead revision: [`../CAD/打印头6.11修正.STEP`](../CAD/打印头6.11修正.STEP)
-- 6.11 hotend dock revision: [`../CAD/热端停靠坞6.11改.STEP`](../CAD/热端停靠坞6.11改.STEP)
-- 5.1 single-part STEPs (backplate, PB1 cover, PB2 arm): [`../CAD/拼版（5.5和5.1版本）/`](../CAD/拼版（5.5和5.1版本）/)
-- 5.5 BOM: [`../BOM/5.5版本BOM.md`](../BOM/5.5版本BOM.md)
+- 6.11 toolhead revision: [`../CAD/old/打印头6.11修正.STEP`](../CAD/old/打印头6.11修正.STEP)
+- 6.11 hotend dock revision: [`../CAD/old/热端停靠坞6.11改.STEP`](../CAD/old/热端停靠坞6.11改.STEP)
+- 5.1 single-part STEPs (backplate, PB1 cover, PB2 arm): [`../CAD/old/拼版（5.5和5.1版本）/`](../CAD/old/拼版（5.5和5.1版本）/)
+- 5.5 BOM: [`../BOM/old/5.5版本BOM.md`](../BOM/old/5.5版本BOM.md)
 
 ## Designs and files overview
 
@@ -43,7 +43,7 @@ Version history: **5.1 → 5.5 → 6.11 → K1**. Versions 6.11 and earlier are 
 | --- | --- | --- | --- |
 | Original CxChanger firmware configs and docs (forked from [cx330-TXY/CxChanger](https://github.com/cx330-TXY/CxChanger)) | Original author [cx330-TXY](https://github.com/cx330-TXY) | Base | `klipper/`, `EN-translation/` |
 | K1 extruder (1× K1 gear + HGX gear set) + K1 toolhead / CNC parts | Compiled by 火星的水 in the group; BOM edited by 火星的水 | Current recommended | `CAD/`, [`../Base/三叉戟/`](../Base/三叉戟/), `BOM/` |
-| 6.11 and earlier (5.1 / 5.5 / 6.11, HGX gear set only) | Original repo & community share | Outdated, reference only | `CAD/` (incl. `CAD/拼版（5.5和5.1版本）/`) |
+| 6.11 and earlier (5.1 / 5.5 / 6.11, HGX gear set only) | Original repo & community share | Outdated, reference only | `CAD/old/`, `BOM/old/`, `EN-translation/old/` |
 | Trident R2 CNC parts collection (tensioner, AB motor mounts, X axis, Z motor mounts, 3Z bed mounts, K1 toolhead, CAN/duct brackets) | Community share (JLC-ready) | Available | [`../Base/三叉戟/三叉戟R2 CNC件合集/`](../Base/三叉戟/三叉戟R2%20CNC件合集/) |
 | Voron 2.4 dedicated parts / dock | BOM sections only (no dedicated CAD in repo) | Reference | `BOM/`, [`../Base/2.4/`](../Base/2.4/) |
 | K1 contact dock | 仁泉 | Author share | [`../mod/K1触点停靠坞-by 仁泉/`](../mod/K1触点停靠坞-by%20仁泉/) |
@@ -58,44 +58,41 @@ Version history: **5.1 → 5.5 → 6.11 → K1**. Versions 6.11 and earlier are 
 ```text
 .
 ├── README.md                     # Chinese README
-├── EN-translation/               # English README, English Klipper configs, English 5.5 BOM
+├── EN-translation/               # English README, English Klipper configs; old/ holds legacy English BOM (5.5)
 ├── Base/                         # Printer-specific adaptation files (one subdirectory per printer, extensible)
 │   ├── 2.4/                      # Voron 2.4: no dedicated CAD yet, BOM parts lists only (see README there)
-│   └── 三叉戟/                    # Voron Trident: K1 extruder CNC parts (Trident), Trident R2 CNC parts (folder + same-name zip)
-├── CAD/                          # Core project CAD (printer-independent)
-│   ├── 打印头6.11修正.STEP, 热端停靠坞6.11改.STEP     # Legacy 6.11 toolhead/dock (outdated)
+│   └── 三叉戟/                    # Voron Trident: K1 extruder CNC parts (Trident), Trident R2 CNC parts collection
+├── CAD/                          # Core project CAD (printer-independent, current versions)
 │   ├── k1挤出齿轮+锁扣测试打印头装配体（适配voron小螃蟹can版）.STEP
 │   ├── 8位料盘支架更新.stp
-│   └── 拼版（5.5和5.1版本）/      # Legacy 5.1 single-part STEPs (backplate, PB1 cover, PB2 arm)
+│   └── old/                      # Legacy CAD: 6.11 toolhead/dock, 5.1 single parts (outdated)
+│       └── 拼版（5.5和5.1版本）/   # Legacy 5.1 single-part STEPs (backplate, PB1 cover, PB2 arm)
 ├── STL/                          # Reserved for directly printable STL/3MF files (none yet; see README there)
-├── BOM/                          # BOM spreadsheets + Markdown synced from them (Dec 15 latest, legacy 5.5)
+├── BOM/                          # BOM primary docs (Markdown)
+│   ├── 热端换色零件BOM.md         # Current BOM (edit this file directly)
+│   └── old/                      # Legacy BOMs: 5.5 version, original Excel archive
 ├── Manual/                       # K1 bilingual assembly guide (PDF, 11 pages) and offline 3D viewer (HTML)
 ├── klipper/                      # printer.cfg / toolchange.cfg / calibration.cfg
 ├── mod/                          # Community modifications
 ├── img/                          # manual renders, print samples, diagrams
-└── tools/bom_to_md.py            # Excel → Markdown BOM sync script
+└── tools/
+    └── old/
+        └── bom_to_md.py          # Archived: legacy Excel → Markdown BOM sync script
 ```
 
-> The Trident R2 CNC parts (folder and zip) previously under `拼版（5.5和5.1版本）/` have been organized under `Base/三叉戟/`; the legacy core 5.1 single-part STEPs are now at `CAD/拼版（5.5和5.1版本）/`, and the latest K1 extruder CNC parts are at `Base/三叉戟/k1挤出机cnc零件（适配三叉戟，嘉立创可过）/`. See [`../Base/README.md`](../Base/README.md) and [`../STL/README.md`](../STL/README.md) for directory conventions.
+> The Trident R2 CNC parts previously under `拼版（5.5和5.1版本）/` have been organized under `Base/三叉戟/`; current versions stay at the root of each directory, and legacy versions go into the same-level `old/` directory. The latest K1 extruder CNC parts are at `Base/三叉戟/k1挤出机cnc零件（适配三叉戟，嘉立创可过）/`. See [`../Base/README.md`](../Base/README.md) and [`../STL/README.md`](../STL/README.md) for directory conventions.
 
 ## BOM
 
-Every BOM is provided both as an Excel workbook and as a Markdown file generated from it, so it is easy to read and diff on GitHub:
+The Markdown BOM is the primary maintained document and is edited directly. The original Excel from community members and legacy BOMs are archived under each directory's `old/` folder for reference only:
 
-| BOM | Excel | Markdown |
+| BOM | Primary document (Markdown) | Archive (Excel / legacy) |
 | --- | --- | --- |
-| Hotend-color-change parts BOM (Dec 15 update, latest) | [`../BOM/热端换色零件BOM（12月15日更新版）.xlsx`](../BOM/热端换色零件BOM（12月15日更新版）.xlsx) | [`../BOM/热端换色零件BOM.md`](../BOM/热端换色零件BOM.md) |
-| 5.5 BOM (legacy reference) | [`../BOM/5.5版本BOM.xlsx`](../BOM/5.5版本BOM.xlsx) | [`../BOM/5.5版本BOM.md`](../BOM/5.5版本BOM.md) |
-| 5.5 BOM (English, legacy reference) | [`bom_v5.5.xlsx`](bom_v5.5.xlsx) | [`bom_v5.5.md`](bom_v5.5.md) |
+| Hotend-color-change parts BOM (Dec 15 update, latest) | [`../BOM/热端换色零件BOM.md`](../BOM/热端换色零件BOM.md) | [`../BOM/old/热端换色零件BOM（12月15日更新版）.xlsx`](../BOM/old/热端换色零件BOM（12月15日更新版）.xlsx) |
+| 5.5 BOM (legacy reference) | [`../BOM/old/5.5版本BOM.md`](../BOM/old/5.5版本BOM.md) | [`../BOM/old/5.5版本BOM.xlsx`](../BOM/old/5.5版本BOM.xlsx) |
+| 5.5 BOM (English, legacy reference) | [`old/bom_v5.5.md`](old/bom_v5.5.md) | [`old/bom_v5.5.xlsx`](old/bom_v5.5.xlsx) |
 
-After editing an Excel file, regenerate the Markdown from the repository root (Python 3 standard library only):
-
-```bash
-python3 tools/bom_to_md.py          # regenerate all Markdown BOMs
-python3 tools/bom_to_md.py --check  # verify they are in sync (CI-friendly)
-```
-
-The latest BOM has several sections: main parts, expansion parts, Trident 300 parts (R1 / R2 tensioner), 300 height-extension kit, 2.4 Trident parts, ball probe kit, XYZ steel-ball probe, 2.4 dock, shop links, **new K1 extruder parts list**, and the changelog. BOM rows that refer to CAD files link directly to the matching STEP/panel/CNC files (K1 is current; 6.11/5.1 links are legacy); 2.4 currently has BOM sections only, see [`../Base/2.4/README.md`](../Base/2.4/README.md). Always refer to the latest Excel for purchasing.
+The latest BOM has several sections: main parts, expansion parts, Trident 300 parts (R1 / R2 tensioner), 300 height-extension kit, 2.4 Trident parts, ball probe kit, XYZ steel-ball probe, 2.4 dock, shop links, **new K1 extruder parts list**, and the changelog. BOM rows that refer to CAD files link directly to the matching STEP/panel/CNC files (K1 is current; 6.11/5.1 links point to legacy files under `CAD/old/`); 2.4 currently has BOM sections only, see [`../Base/2.4/README.md`](../Base/2.4/README.md).
 
 Page 11 of the assembly guide lists the complete parts index and quantities per assembly (compiled by a community member; reference only and may contain errors):
 
@@ -171,7 +168,7 @@ Multi-color print samples (the original `img/` photos were renamed by date and c
 - 4020 blower fan, 2510 axial fan, Omron micro switch
 - 10×2 (width×thickness) self-adhesive heat-resistant silicone strip
 
-**CNC version**: the latest K1 extruder CNC parts are under `Base/三叉戟/k1挤出机cnc零件（适配三叉戟，嘉立创可过）/`; legacy 6.11/5.1 files are kept under `CAD/` (5.1 single parts in `CAD/拼版（5.5和5.1版本）/`). See the [BOM](../BOM/热端换色零件BOM.md).
+**CNC version**: the latest K1 extruder CNC parts are under `Base/三叉戟/k1挤出机cnc零件（适配三叉戟，嘉立创可过）/`; legacy 6.11/5.1 files are kept under `CAD/old/` (5.1 single parts in `CAD/old/拼版（5.5和5.1版本）/`). See the [BOM](../BOM/热端换色零件BOM.md).
 
 ## Installation and configuration guide
 

@@ -30,10 +30,10 @@
 
 ### 旧版文件（6.11 及更早，已过时，仅供追溯）
 
-- 6.11 打印头修正：[`CAD/打印头6.11修正.STEP`](CAD/打印头6.11修正.STEP)
-- 6.11 热端停靠坞改：[`CAD/热端停靠坞6.11改.STEP`](CAD/热端停靠坞6.11改.STEP)
-- 5.1 单件拼版（背板、盖板 PB1、摆臂 PB2）：[`CAD/拼版（5.5和5.1版本）/`](CAD/拼版（5.5和5.1版本）/)
-- 5.5 版本 BOM：[`BOM/5.5版本BOM.md`](BOM/5.5版本BOM.md)
+- 6.11 打印头修正：[`CAD/old/打印头6.11修正.STEP`](CAD/old/打印头6.11修正.STEP)
+- 6.11 热端停靠坞改：[`CAD/old/热端停靠坞6.11改.STEP`](CAD/old/热端停靠坞6.11改.STEP)
+- 5.1 单件拼版（背板、盖板 PB1、摆臂 PB2）：[`CAD/old/拼版（5.5和5.1版本）/`](CAD/old/拼版（5.5和5.1版本）/)
+- 5.5 版本 BOM：[`BOM/old/5.5版本BOM.md`](BOM/old/5.5版本BOM.md)
 
 ## 方案与文件总览
 
@@ -41,7 +41,7 @@
 | --- | --- | --- | --- |
 | 原版 CxChanger 固件配置与说明（fork 自 [cx330-TXY/CxChanger](https://github.com/cx330-TXY/CxChanger)） | 原版作者 [cx330-TXY](https://github.com/cx330-TXY) | 基础 | `klipper/`、`EN-translation/` |
 | K1 挤出机（1 个 K1 齿轮 + HGX 齿轮组）+ K1 打印头 / CNC 件 | 群内「火星的水」整理；BOM 由火星的水编辑 | 当前推荐 | `CAD/`、[`Base/三叉戟/`](Base/三叉戟/)、`BOM/` |
-| 6.11 及更早版本（5.1 / 5.5 / 6.11，仅 HGX 齿轮组） | 原版及群内分享 | 已过时，仅供参考 | `CAD/`（含 `CAD/拼版（5.5和5.1版本）/`） |
+| 6.11 及更早版本（5.1 / 5.5 / 6.11，仅 HGX 齿轮组） | 原版及群内分享 | 已过时，仅供参考 | `CAD/old/`、`BOM/old/`、`EN-translation/old/` |
 | 三叉戟 R2 CNC 件合集（张紧器、AB 电机座、X 轴、Z 电机座、3Z 热床连接件、K1 工具头、CAN/风道支架） | 群内分享（嘉立创可打） | 可用 | [`Base/三叉戟/三叉戟R2 CNC件合集/`](Base/三叉戟/三叉戟R2%20CNC件合集/) |
 | Voron 2.4 专用零件 / 停靠坞 | BOM 分表（仓库暂无 2.4 专用 CAD） | 参考 | `BOM/`、[`Base/2.4/`](Base/2.4/) |
 | K1 触点停靠坞 | 仁泉 | 作者分享 | [`mod/K1触点停靠坞-by 仁泉/`](mod/K1触点停靠坞-by%20仁泉/) |
@@ -56,17 +56,19 @@
 ```text
 .
 ├── README.md                     # 本文件（中文）
-├── EN-translation/               # 英文 README、英文 Klipper 配置、英文 5.5 BOM
+├── EN-translation/               # 英文 README、英文 Klipper 配置；old/ 为历史英文 BOM（5.5）
 ├── Base/                         # 按打印机机型整理的适配文件（每机型一个子目录，后续可扩展）
 │   ├── 2.4/                      # Voron 2.4：暂无专用 CAD，仅有 BOM 配件表（见该目录 README）
-│   └── 三叉戟/                    # Voron 三叉戟：K1 挤出机 CNC 零件（适配三叉戟）、三叉戟 R2 CNC 件合集（文件夹及同名 zip）
-├── CAD/                          # 本项目核心 CAD（与机型无关）
-│   ├── 打印头6.11修正.STEP、热端停靠坞6.11改.STEP    # 旧版 6.11 打印头/停靠坞（已过时）
+│   └── 三叉戟/                    # Voron 三叉戟：K1 挤出机 CNC 零件（适配三叉戟）、三叉戟 R2 CNC 件合集
+├── CAD/                          # 本项目核心 CAD（与机型无关，当前版本）
 │   ├── k1挤出齿轮+锁扣测试打印头装配体（适配voron小螃蟹can版）.STEP
 │   ├── 8位料盘支架更新.stp
-│   └── 拼版（5.5和5.1版本）/      # 旧版 5.1 单件 STEP（背板、盖板 PB1、摆臂 PB2）
+│   └── old/                      # 历史版本 CAD：6.11 打印头/停靠坞、5.1 单件拼版（已过时）
+│       └── 拼版（5.5和5.1版本）/   # 旧版 5.1 单件 STEP（背板、盖板 PB1、摆臂 PB2）
 ├── STL/                          # 预留：直接打印用 STL/3MF 文件（目前暂无，见该目录 README）
-├── BOM/                          # BOM Excel 原件 + 同步生成的 Markdown（12月15日更新版、旧版 5.5）
+├── BOM/                          # BOM 主文档（Markdown）
+│   ├── 热端换色零件BOM.md         # 当前维护的 BOM（直接修改此文件）
+│   └── old/                      # 历史 BOM：5.5 版本、原始 Excel 归档
 ├── Manual/                       # K1 中英双语装配图册（PDF，11 页）与离线 3D 装配图（HTML）
 ├── klipper/                      # Klipper 配置：printer.cfg / toolchange.cfg / calibration.cfg
 ├── mod/                          # 群内伙伴的改进方案
@@ -79,29 +81,23 @@
 │   ├── print-samples/            # 多色打印样张（已按日期重命名并压缩）
 │   └── diagrams/                 # 停靠坞坐标示意图
 └── tools/
-    └── bom_to_md.py              # BOM Excel → Markdown 同步脚本
+    └── old/
+        └── bom_to_md.py          # 已归档：旧版 Excel → Markdown BOM 同步脚本
 ```
 
-> 原 `拼版（5.5和5.1版本）/` 中的三叉戟 R2 CNC 件（文件夹及 zip）已整理到 `Base/三叉戟/`；本项目核心的旧版 5.1 单件 STEP 位于 `CAD/拼版（5.5和5.1版本）/`，最新 K1 挤出机 CNC 零件位于 `Base/三叉戟/k1挤出机cnc零件（适配三叉戟，嘉立创可过）/`。目录约定见 [`Base/README.md`](Base/README.md) 与 [`STL/README.md`](STL/README.md)。
+> 原 `拼版（5.5和5.1版本）/` 中的三叉戟 R2 CNC 件已整理到 `Base/三叉戟/`；当前版本文件保留在各目录根下，历史版本统一放进同级 `old/` 目录。最新 K1 挤出机 CNC 零件位于 `Base/三叉戟/k1挤出机cnc零件（适配三叉戟，嘉立创可过）/`。目录约定见 [`Base/README.md`](Base/README.md) 与 [`STL/README.md`](STL/README.md)。
 
 ## BOM
 
-BOM 同时提供 Excel 原件和内容一致的 Markdown，Markdown 由脚本从 Excel 自动生成，方便在 GitHub 直接查看和 diff：
+BOM 以 Markdown 为主文档，直接编辑维护；群友提供的原始 Excel 与旧版 BOM 统一归档在各目录的 `old/` 下，仅作参考：
 
-| BOM | Excel 原件 | Markdown |
+| BOM | 主文档（Markdown） | 归档（Excel / 旧版） |
 | --- | --- | --- |
-| 热端换色零件 BOM（12 月 15 日更新版，最新） | [`BOM/热端换色零件BOM（12月15日更新版）.xlsx`](BOM/热端换色零件BOM（12月15日更新版）.xlsx) | [`BOM/热端换色零件BOM.md`](BOM/热端换色零件BOM.md) |
-| 5.5 版本 BOM（旧版参考） | [`BOM/5.5版本BOM.xlsx`](BOM/5.5版本BOM.xlsx) | [`BOM/5.5版本BOM.md`](BOM/5.5版本BOM.md) |
-| 5.5 BOM（英文，旧版参考） | [`EN-translation/bom_v5.5.xlsx`](EN-translation/bom_v5.5.xlsx) | [`EN-translation/bom_v5.5.md`](EN-translation/bom_v5.5.md) |
+| 热端换色零件 BOM（12 月 15 日更新版，最新） | [`BOM/热端换色零件BOM.md`](BOM/热端换色零件BOM.md) | [`BOM/old/热端换色零件BOM（12月15日更新版）.xlsx`](BOM/old/热端换色零件BOM（12月15日更新版）.xlsx) |
+| 5.5 版本 BOM（旧版参考） | [`BOM/old/5.5版本BOM.md`](BOM/old/5.5版本BOM.md) | [`BOM/old/5.5版本BOM.xlsx`](BOM/old/5.5版本BOM.xlsx) |
+| 5.5 BOM（英文，旧版参考） | [`EN-translation/old/bom_v5.5.md`](EN-translation/old/bom_v5.5.md) | [`EN-translation/old/bom_v5.5.xlsx`](EN-translation/old/bom_v5.5.xlsx) |
 
-修改 Excel 后运行以下命令即可同步 Markdown（仅依赖 Python 3 标准库）：
-
-```bash
-python3 tools/bom_to_md.py          # 重新生成全部 Markdown BOM
-python3 tools/bom_to_md.py --check  # 仅检查是否与 Excel 同步（可用于 CI）
-```
-
-最新 BOM 包含多个分表：主体零件、扩展部分、三叉戟 300 专配零件（R1 / R2 张紧器）、300 增高件配件单、2.4 卧龙专配零件、小球对刀器配件、XYZ 钢球对刀仪、2.4 版本停靠坞、懒人包链接、**新版 K1 挤出机配件单**以及更新记录。BOM 中涉及 CAD 文件的条目已直接链接到对应 STEP/拼版/CNC 文件（K1 为当前版本，6.11/5.1 为旧版）；2.4 目前仅在 BOM 中列出配件，专属 CAD 说明见 [`Base/2.4/README.md`](Base/2.4/README.md)。购买前请以 Excel 最新版本为准。
+最新 BOM 包含多个分表：主体零件、扩展部分、三叉戟 300 专配零件（R1 / R2 张紧器）、300 增高件配件单、2.4 卧龙专配零件、小球对刀器配件、XYZ 钢球对刀仪、2.4 版本停靠坞、懒人包链接、**新版 K1 挤出机配件单**以及更新记录。BOM 中涉及 CAD 文件的条目已直接链接到对应 STEP/拼版/CNC 文件（K1 为当前版本，6.11/5.1 为 `CAD/old/` 中的旧版）；2.4 目前仅在 BOM 中列出配件，专属 CAD 说明见 [`Base/2.4/README.md`](Base/2.4/README.md)。
 
 装配图册第 11 页也提供了整套打印头的零件索引与单套用量（图册由群友整理，仅供参考，可能有误）：
 
@@ -177,7 +173,7 @@ python3 tools/bom_to_md.py --check  # 仅检查是否与 Excel 同步（可用�
 - 4020 涡轮风扇、2510 轴流风扇、欧姆龙微动开关
 - 10×2（宽×厚）自粘耐热硅胶条
 
-**CNC 版**：最新 K1 挤出机 CNC 零件见 `Base/三叉戟/k1挤出机cnc零件（适配三叉戟，嘉立创可过）/`；旧版 6.11/5.1 文件保留在 `CAD/`（其中 5.1 单件在 `CAD/拼版（5.5和5.1版本）/`）。详见 [BOM](BOM/热端换色零件BOM.md)。
+**CNC 版**：最新 K1 挤出机 CNC 零件见 `Base/三叉戟/k1挤出机cnc零件（适配三叉戟，嘉立创可过）/`；旧版 6.11/5.1 文件保留在 `CAD/old/`（其中 5.1 单件在 `CAD/old/拼版（5.5和5.1版本）/`）。详见 [BOM](BOM/热端换色零件BOM.md)。
 
 ## 安装与配置指南
 
