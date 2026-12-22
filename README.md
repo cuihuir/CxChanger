@@ -42,6 +42,7 @@
 | 原版 CxChanger 固件配置与说明（fork 自 [cx330-TXY/CxChanger](https://github.com/cx330-TXY/CxChanger)） | 原版作者 [cx330-TXY](https://github.com/cx330-TXY) | 基础 | `klipper/`、`EN-translation/` |
 | K1 挤出机（1 个 K1 齿轮 + HGX 齿轮组）+ K1 打印头 / CNC 件 | 群内「火星的水」整理；BOM 由火星的水编辑 | 当前推荐 | `CAD/`、[`Base/三叉戟/`](Base/三叉戟/)、`BOM/` |
 | 6.11 及更早版本（5.1 / 5.5 / 6.11，仅 HGX 齿轮组） | 原版及群内分享 | 已过时，仅供参考 | `CAD/old/`、`BOM/old/`、`EN-translation/old/` |
+| Trident R2 · K1 · 8 热端 Release 草案（300×300×300） | 本仓库整理 | RC，待验证 | [`Release/Trident-R2-K1-8H/`](Release/Trident-R2-K1-8H/) |
 | 三叉戟 R2 CNC 件合集（张紧器、AB 电机座、X 轴、Z 电机座、3Z 热床连接件、K1 工具头、CAN/风道支架） | 群内分享（嘉立创可打） | 可用 | [`Base/三叉戟/三叉戟R2 CNC件合集/`](Base/三叉戟/三叉戟R2%20CNC件合集/) |
 | Voron 2.4 专用零件 / 停靠坞 | BOM 分表（仓库暂无 2.4 专用 CAD） | 参考 | `BOM/`、[`Base/2.4/`](Base/2.4/) |
 | K1 触点停靠坞 | 仁泉 | 作者分享 | [`mod/K1触点停靠坞-by 仁泉/`](mod/K1触点停靠坞-by%20仁泉/) |

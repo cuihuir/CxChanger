@@ -44,6 +44,7 @@ Version history: **5.1 → 5.5 → 6.11 → K1**. Versions 6.11 and earlier are 
 | Original CxChanger firmware configs and docs (forked from [cx330-TXY/CxChanger](https://github.com/cx330-TXY/CxChanger)) | Original author [cx330-TXY](https://github.com/cx330-TXY) | Base | `klipper/`, `EN-translation/` |
 | K1 extruder (1× K1 gear + HGX gear set) + K1 toolhead / CNC parts | Compiled by 火星的水 in the group; BOM edited by 火星的水 | Current recommended | `CAD/`, [`../Base/三叉戟/`](../Base/三叉戟/), `BOM/` |
 | 6.11 and earlier (5.1 / 5.5 / 6.11, HGX gear set only) | Original repo & community share | Outdated, reference only | `CAD/old/`, `BOM/old/`, `EN-translation/old/` |
+| Trident R2 · K1 · 8-hotend release draft (300×300×300) | Compiled in this repo | RC, pending validation | [`Release/Trident-R2-K1-8H/`](../Release/Trident-R2-K1-8H/) |
 | Trident R2 CNC parts collection (tensioner, AB motor mounts, X axis, Z motor mounts, 3Z bed mounts, K1 toolhead, CAN/duct brackets) | Community share (JLC-ready) | Available | [`../Base/三叉戟/三叉戟R2 CNC件合集/`](../Base/三叉戟/三叉戟R2%20CNC件合集/) |
 | Voron 2.4 dedicated parts / dock | BOM sections only (no dedicated CAD in repo) | Reference | `BOM/`, [`../Base/2.4/`](../Base/2.4/) |
 | K1 contact dock | 仁泉 | Author share | [`../mod/K1触点停靠坞-by 仁泉/`](../mod/K1触点停靠坞-by%20仁泉/) |
