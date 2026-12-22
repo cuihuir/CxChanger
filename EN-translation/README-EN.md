@@ -6,6 +6,14 @@
 
 **CxChanger** is a multi-material / multi-color solution for FDM 3D printing. It achieves fast multi-material printing by switching between preheated hotends loaded with different filaments during the print. The goal is multi-material printing that is as low-cost, simple, and stable as possible. For high adaptability, hotend switching only requires XY-axis motion of the print head, and the switching mechanism is independent of the hotend itself — other hotends can be made compatible by modifying the hotend mounting parts.
 
+## Trident R2 300 · K1 with eight hotends
+
+[![The carriage parks T5, picks up T2, then the K1 toolhead separates into its components and reassembles](https://raw.githubusercontent.com/cuihuir/CxChanger/v1.0.0-rc3/Release/Trident-R2-K1-8H/images/cx36-rc3.webp)](https://github.com/cuihuir/CxChanger/releases/download/v1.0.0-rc3/CxChanger-CX36-K1.mp4)
+
+[Download the 19-second animation with sound (1080p MP4)](https://github.com/cuihuir/CxChanger/releases/download/v1.0.0-rc3/CxChanger-CX36-K1.mp4) · [RC3 pre-release and build files](https://github.com/cuihuir/CxChanger/releases/tag/v1.0.0-rc3)
+
+The animation shows the proposed T5 → T2 exchange and an exploded view of the K1 toolhead. Physical testing is pending. [Read the build guide in Chinese](https://github.com/cuihuir/CxChanger/blob/v1.0.0-rc3/Release/Trident-R2-K1-8H/README.md)
+
 > This repository is a fork of [cx330-TXY/CxChanger](https://github.com/cx330-TXY/CxChanger) (original CxChanger author: [cx330-TXY](https://github.com/cx330-TXY)), maintained by [cuihuir](https://github.com/cuihuir/CxChanger). It collects several improved designs shared by community members for easier selection and use. Integration was done with the authors' consent. See [Credits & License](#credits--license).
 
 <img src="../img/manual/01-toolhead-exploded.png" alt="K1 toolhead exploded view" width="860">

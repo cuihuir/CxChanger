@@ -4,6 +4,14 @@
 
 **CxChanger** 是一种 FDM 3D 打印多材料 / 多色解决方案：在打印过程中切换预先加热好、装载不同耗材的热端，实现快速多材料打印。目标是尽可能低成本、简单稳定；切换只需要打印头的 XY 轴运动即可完成，且切换结构与热端本身无关，修改热端固定件即可兼容其他热端。
 
+## Trident R2 300 · K1 八热端预发布
+
+[![滑车放回橙色 T5，取走青色 T2，随后 K1 打印头分解并重新组装](https://raw.githubusercontent.com/cuihuir/CxChanger/v1.0.0-rc3/Release/Trident-R2-K1-8H/images/cx36-rc3.webp)](https://github.com/cuihuir/CxChanger/releases/download/v1.0.0-rc3/CxChanger-CX36-K1.mp4)
+
+[下载有声动画（19 秒，1080p MP4）](https://github.com/cuihuir/CxChanger/releases/download/v1.0.0-rc3/CxChanger-CX36-K1.mp4) · [RC3 预发布与整机资料](https://github.com/cuihuir/CxChanger/releases/tag/v1.0.0-rc3)
+
+动画演示 T5 → T2 换热端和 K1 打印头拆解。整机仍待实测。 [查看复刻指南](https://github.com/cuihuir/CxChanger/blob/v1.0.0-rc3/Release/Trident-R2-K1-8H/README.md)
+
 > 本仓库 fork 自 [cx330-TXY/CxChanger](https://github.com/cx330-TXY/CxChanger)（原版 CxChanger 作者：[cx330-TXY](https://github.com/cx330-TXY)），当前由 [cuihuir](https://github.com/cuihuir/CxChanger) 维护；在原版基础上整合了群内伙伴分享的多个改进方案、模型和资料，方便大家选型与使用。整合已征得各位作者同意，各方案版权归原作者所有，详见文末[致谢](#致谢与许可)。
 
 <img src="img/manual/01-toolhead-exploded.png" alt="K1 打印头总成爆炸图" width="860">
