@@ -1,274 +1,69 @@
-# CxChanger 整合版
+<p align="center">
+  <a href="https://github.com/cuihuir/CxChanger/releases/download/v1.0.0-rc3/CxChanger-CX36-K1.mp4" title="1080p MP4 · 19 s">
+    <picture>
+      <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/cuihuir/CxChanger/v1.0.0-rc3/Release/Trident-R2-K1-8H/images/cx36-rc3.webp">
+      <img src="img/overview/cxchanger.webp" width="100%" alt="CxChanger 动画 · 放回橙色 T5，取走青色 T2，随后拆解并重组 K1 打印头">
+    </picture>
+  </a>
+</p>
 
-[English](./EN-translation/README-EN.md)
+<p align="center">
+  <a href="https://github.com/cuihuir/CxChanger/releases/download/v1.0.0-rc3/CxChanger-CX36-K1.mp4">19 秒有声原片</a> ·
+  <a href="https://github.com/cuihuir/CxChanger/releases/download/v1.0.0-rc3/CxChanger-Trident-R2-300-K1-8H-v1.0.0-rc3-full.zip"><strong>RC3 整机包</strong></a> ·
+  <a href="https://github.com/cuihuir/CxChanger/releases/download/v1.0.0-rc3/CX36-Build-Guide.pdf">装配手册</a> ·
+  <a href="EN-translation/README-EN.md">English</a>
+</p>
 
-**CxChanger** 是一种 FDM 3D 打印多材料 / 多色解决方案：在打印过程中切换预先加热好、装载不同耗材的热端，实现快速多材料打印。目标是尽可能低成本、简单稳定；切换只需要打印头的 XY 轴运动即可完成，且切换结构与热端本身无关，修改热端固定件即可兼容其他热端。
+**CxChanger** 让八个热端共用一套 K1 挤出机构。每个热端带着自己的耗材、加热器和温度传感器停在前梁上。换料时，打印头靠 XY 运动把当前热端挂回停靠坞，再取走下一个已预热的热端。
 
-## Trident R2 300 · K1 八热端预发布
+## Trident R2 300 · 八热端整机
 
-[![滑车放回橙色 T5，取走青色 T2，随后 K1 打印头分解并重新组装](https://raw.githubusercontent.com/cuihuir/CxChanger/v1.0.0-rc3/Release/Trident-R2-K1-8H/images/cx36-rc3.webp)](https://github.com/cuihuir/CxChanger/releases/download/v1.0.0-rc3/CxChanger-CX36-K1.mp4)
+[![Trident R2 300 整机、CX36 八联前置停靠坞和 K1 打印头](img/overview/trident-k1.png)](https://github.com/cuihuir/CxChanger/blob/v1.0.0-rc3/Release/Trident-R2-K1-8H/README.md)
 
-[下载有声动画（19 秒，1080p MP4）](https://github.com/cuihuir/CxChanger/releases/download/v1.0.0-rc3/CxChanger-CX36-K1.mp4) · [RC3 预发布与整机资料](https://github.com/cuihuir/CxChanger/releases/tag/v1.0.0-rc3)
+沿用 Voron Trident R2 300 的机框和热床位置，每侧一根前立柱。两条 Y 导轨加长到 380 mm，前梁布置八个中心距 36 mm 的停靠坞。目标打印空间为 **300 × 300 × 250 mm**。
 
-动画演示 T5 → T2 换热端和 K1 打印头拆解。整机仍待实测。 [查看复刻指南](https://github.com/cuihuir/CxChanger/blob/v1.0.0-rc3/Release/Trident-R2-K1-8H/README.md)
+> **[v1.0.0-rc3 预发布](https://github.com/cuihuir/CxChanger/releases/tag/v1.0.0-rc3) · 整机待实测。** 先试做相邻两座坞，冷态检查挂接、退让和走线，再加工其余六座。换头宏默认锁定。
 
-> 本仓库 fork 自 [cx330-TXY/CxChanger](https://github.com/cx330-TXY/CxChanger)（原版 CxChanger 作者：[cx330-TXY](https://github.com/cx330-TXY)），当前由 [cuihuir](https://github.com/cuihuir/CxChanger) 维护；在原版基础上整合了群内伙伴分享的多个改进方案、模型和资料，方便大家选型与使用。整合已征得各位作者同意，各方案版权归原作者所有，详见文末[致谢](#致谢与许可)。
+| # | 整机复刻资料 |
+| --- | --- |
+| 01 | [复刻指南][guide] · [离线 3D][viewer] · [整机 STEP][step] · [Y 轴 STEP][axis] |
+| 02 | [采购与下料][bom] · [采购 CSV][purchase] · [打印清单][print] |
+| 03 | [机械装配][assembly] · [电气与调试][electrical] · [八站实测][stations] · [验收记录][check] |
 
-<img src="img/manual/01-toolhead-exploded.png" alt="K1 打印头总成爆炸图" width="860">
+解压整机包后打开 `START.html`，可离线查看图纸、清单和三维模型。
 
-<p align="center"><sub>K1 / Voron 打印头总成爆炸图（图源：<a href="Manual/K1_中英双语装配图册.pdf">K1 中英双语装配图册</a>）</sub></p>
+## K1 打印头 · 现有机器改装
 
----
+[![K1 打印头爆炸图，左侧为可更换热端，中部为锁扣和挤出齿轮，右侧为电机、风机和 CAN 板](img/overview/k1-exploded.webp)](img/overview/k1-exploded.webp)
 
-## 当前推荐方案：K1 挤出机（最新版）
+磁铁吸住热端，三组球面和销槽配合定位。入坞时，停靠坞上的销钉推开摆臂，释放耗材。滑车按坞梁截面二选一，**2020 配 A，1020 配 B**。RC3 选用 A。
 
-版本发展路线：**5.1 → 5.5 → 6.11 → K1**。6.11 及更早版本均已过时，仅保留作历史参考；K1 之前的版本（5.1 / 5.5 / 6.11）均只使用 HGX 挤出机齿轮组，K1 使用 **1 个创想 K1 齿轮（黑色挤出轮）+ HGX 齿轮组**。目前这版 K1 方案主要由群内「火星的水」整理。
+[改装指南](Manual/Retrofit.md) · [打印头 STEP][head] · [CNC 件][cnc] · [通用 BOM](BOM/热端换色零件BOM.md) · [双语装配图册](Manual/K1_中英双语装配图册.pdf)
 
-| 项目 | 说明 | 文件 |
-| --- | --- | --- |
-| 挤出机齿轮组 | 1 个创想 K1 齿轮（黑色挤出轮，左侧齿轮）+ HGX 挤出机齿轮组 | `BOM/热端换色零件BOM.md` →「1.1 K1 挤出机 CNC 件与核心件」 |
-| 齿轮固定 | U 型轴承（内 3 外 10 厚 4，槽宽 2.0×0.5 mm）作为右侧被动轮 | 同上 |
-| K1 打印头装配体 | K1 挤出齿轮 + 锁扣测试打印头（适配 Voron 小螃蟹 CAN 版） | [`CAD/k1挤出齿轮+锁扣测试打印头装配体（适配voron小螃蟹can版）.STEP`](CAD/k1挤出齿轮+锁扣测试打印头装配体（适配voron小螃蟹can版）.STEP) |
-| K1 挤出机 CNC 件 | 适配三叉戟，嘉立创可过：顶部磁铁固定板、2010 停靠坞滑车拼版 A/B、K1 背板 | [`Base/三叉戟/k1挤出机cnc零件（适配三叉戟，嘉立创可过）/`](Base/三叉戟/k1挤出机cnc零件（适配三叉戟，嘉立创可过）/) |
-| 料盘支架 | 8 位料盘支架更新 | [`CAD/8位料盘支架更新.stp`](CAD/8位料盘支架更新.stp) |
+通用 Klipper 示例为四热端、30 mm 间距。复刻八热端整机请使用 [RC3 专用配置与实测流程][electrical]。目前 [Voron 2.4](Base/2.4/README.md) 仅提供部分配件清单。
 
-<img src="img/manual/04-compound-gear.png" alt="双联齿轮与挤出轴" width="720">
+## 社区作品
 
-<p align="center"><sub>双联齿轮与挤出轴爆炸图（图源：装配图册第 4 页）</sub></p>
+[![双色小船、小猫、柯基和五色换色塔](img/overview/samples.jpg)](img/print-samples/)
 
-### 旧版文件（6.11 及更早，已过时，仅供追溯）
+样张来自原项目和社区。RC3 整机测试进度见[验收记录][check]。 [查看全部样张](img/print-samples/)
 
-- 6.11 打印头修正：[`CAD/old/打印头6.11修正.STEP`](CAD/old/打印头6.11修正.STEP)
-- 6.11 热端停靠坞改：[`CAD/old/热端停靠坞6.11改.STEP`](CAD/old/热端停靠坞6.11改.STEP)
-- 5.1 单件拼版（背板、盖板 PB1、摆臂 PB2）：[`CAD/old/拼版（5.5和5.1版本）/`](CAD/old/拼版（5.5和5.1版本）/)
-- 5.5 版本 BOM：[`BOM/old/5.5版本BOM.md`](BOM/old/5.5版本BOM.md)
-
-## 方案与文件总览
-
-| 方案 / 内容 | 作者 / 来源 | 状态 | 位置 |
-| --- | --- | --- | --- |
-| 原版 CxChanger 固件配置与说明（fork 自 [cx330-TXY/CxChanger](https://github.com/cx330-TXY/CxChanger)） | 原版作者 [cx330-TXY](https://github.com/cx330-TXY) | 基础 | `klipper/`、`EN-translation/` |
-| K1 挤出机（1 个 K1 齿轮 + HGX 齿轮组）+ K1 打印头 / CNC 件 | 群内「火星的水」整理；BOM 由火星的水编辑 | 当前推荐 | `CAD/`、[`Base/三叉戟/`](Base/三叉戟/)、`BOM/` |
-| 6.11 及更早版本（5.1 / 5.5 / 6.11，仅 HGX 齿轮组） | 原版及群内分享 | 已过时，仅供参考 | `CAD/old/`、`BOM/old/`、`EN-translation/old/` |
-| 三叉戟 R2 CNC 件合集（张紧器、AB 电机座、X 轴、Z 电机座、3Z 热床连接件、K1 工具头、CAN/风道支架） | 群内分享（嘉立创可打） | 可用 | [`Base/三叉戟/三叉戟R2 CNC件合集/`](Base/三叉戟/三叉戟R2%20CNC件合集/) |
-| Voron 2.4 专用零件 / 停靠坞 | BOM 分表（仓库暂无 2.4 专用 CAD） | 参考 | `BOM/`、[`Base/2.4/`](Base/2.4/) |
-| K1 触点停靠坞 | 仁泉 | 作者分享 | [`mod/K1触点停靠坞-by 仁泉/`](mod/K1触点停靠坞-by%20仁泉/) |
-| 后置换热端停靠坞（含 Fly SHT36 v3 Eddy 包裹外壳适配、运动逻辑参数、小螃蟹对刀仪） | 叶DM（[ers-ye/cxchanger](https://github.com/ers-ye/cxchanger)） | 作者自用分享 | [`mod/后置换热端停靠坞-by 叶DM/`](mod/后置换热端停靠坞-by%20叶DM/) |
-| K1 挤出齿轮 + 锁扣测试打印头 + 小螃蟹 CAN 外壳（适配 Voron）；三叉戟 K1 摆臂无支撑打印版 | 佑米 | 作者自用分享 | [`mod/佑米/`](mod/佑米/) |
-| 神秘 K2 挤出轮 + CNC 加固板 + 方形磁铁版本 | 群友分享 | ⚠️ 未打印，作者不建议尝试，仅供研究 | [`mod/神秘K2-不建议/`](mod/神秘K2-不建议/) |
-| K1 中英双语装配图册 / 离线 3D 装配图 | 群友整理制作（仅供参考，不一定完全准确，后续可修订） | 可用 | `Manual/` |
-| 多色打印样张 | 原仓库及群内分享 | 参考 | `img/print-samples/` |
-
-## 目录结构
-
-```text
-.
-├── README.md                     # 本文件（中文）
-├── EN-translation/               # 英文 README、英文 Klipper 配置；old/ 为历史英文 BOM（5.5）
-├── Base/                         # 按打印机机型整理的适配文件（每机型一个子目录，后续可扩展）
-│   ├── 2.4/                      # Voron 2.4：暂无专用 CAD，仅有 BOM 配件表（见该目录 README）
-│   └── 三叉戟/                    # Voron 三叉戟：K1 挤出机 CNC 零件（适配三叉戟）、三叉戟 R2 CNC 件合集
-├── CAD/                          # 本项目核心 CAD（与机型无关，当前版本）
-│   ├── k1挤出齿轮+锁扣测试打印头装配体（适配voron小螃蟹can版）.STEP
-│   ├── 8位料盘支架更新.stp
-│   └── old/                      # 历史版本 CAD：6.11 打印头/停靠坞、5.1 单件拼版（已过时）
-│       └── 拼版（5.5和5.1版本）/   # 旧版 5.1 单件 STEP（背板、盖板 PB1、摆臂 PB2）
-├── STL/                          # 预留：直接打印用 STL/3MF 文件（目前暂无，见该目录 README）
-├── BOM/                          # BOM 主文档（Markdown）
-│   ├── 热端换色零件BOM.md         # 当前维护的 BOM（直接修改此文件）
-│   └── old/                      # 历史 BOM：5.5 版本、原始 Excel 归档
-├── Manual/                       # K1 中英双语装配图册（PDF，11 页）与离线 3D 装配图（HTML）
-├── klipper/                      # Klipper 配置：printer.cfg / toolchange.cfg / calibration.cfg
-├── mod/                          # 群内伙伴的改进方案
-│   ├── K1触点停靠坞-by 仁泉/
-│   ├── 后置换热端停靠坞-by 叶DM/
-│   ├── 佑米/
-│   └── 神秘K2-不建议/
-├── img/
-│   ├── manual/                   # 从装配图册导出的爆炸图 / 分图 / 零件表
-│   ├── print-samples/            # 多色打印样张（已按日期重命名并压缩）
-│   └── diagrams/                 # 停靠坞坐标示意图
-└── tools/
-    └── old/
-        └── bom_to_md.py          # 已归档：旧版 Excel → Markdown BOM 同步脚本
-```
-
-> 原 `拼版（5.5和5.1版本）/` 中的三叉戟 R2 CNC 件已整理到 `Base/三叉戟/`；当前版本文件保留在各目录根下，历史版本统一放进同级 `old/` 目录。最新 K1 挤出机 CNC 零件位于 `Base/三叉戟/k1挤出机cnc零件（适配三叉戟，嘉立创可过）/`。目录约定见 [`Base/README.md`](Base/README.md) 与 [`STL/README.md`](STL/README.md)。
-
-## BOM
-
-BOM 以 Markdown 为主文档，直接编辑维护；群友提供的原始 Excel 与旧版 BOM 统一归档在各目录的 `old/` 下，仅作参考：
-
-| BOM | 主文档（Markdown） | 归档（Excel / 旧版） |
-| --- | --- | --- |
-| 热端换色零件 BOM（12 月 15 日更新版，最新） | [`BOM/热端换色零件BOM.md`](BOM/热端换色零件BOM.md) | [`BOM/old/热端换色零件BOM（12月15日更新版）.xlsx`](BOM/old/热端换色零件BOM（12月15日更新版）.xlsx) |
-| 5.5 版本 BOM（旧版参考） | [`BOM/old/5.5版本BOM.md`](BOM/old/5.5版本BOM.md) | [`BOM/old/5.5版本BOM.xlsx`](BOM/old/5.5版本BOM.xlsx) |
-| 5.5 BOM（英文，旧版参考） | [`EN-translation/old/bom_v5.5.md`](EN-translation/old/bom_v5.5.md) | [`EN-translation/old/bom_v5.5.xlsx`](EN-translation/old/bom_v5.5.xlsx) |
-
-最新 BOM 按用途分为 **打印机挤出配件** 和 **换热端套件配件** 两大部分，并附机型专用配件（三叉戟 300 R1 / R2 张紧器、300 增高件、三叉戟 R2 CNC 件合集、2.4 卧龙专配零件与 2.4 版本停靠坞）、对刀与校准配件、购买链接与更新记录；数量按「每台 / 每热端 / 每停靠坞」标注。BOM 中涉及 CAD 文件的条目已直接链接到对应 STEP/拼版/CNC 文件（K1 为当前版本，6.11/5.1 为 `CAD/old/` 中的旧版）；2.4 目前仅在 BOM 中列出配件，专属 CAD 说明见 [`Base/2.4/README.md`](Base/2.4/README.md)。
-
-装配图册第 11 页也提供了整套打印头的零件索引与单套用量（图册由群友整理，仅供参考，可能有误）：
-
-<img src="img/manual/11-parts-list.png" alt="零件索引与单套用量" width="760">
-
-## 打印效果样张
-
-多色打印样张（原 `img/` 照片已按日期重命名并压缩，完整尺寸可查看原图）：
-
-<table>
-  <tr>
-    <td align="center"><img src="img/print-samples/2026-03-07-benchy.jpg" width="240"><br><sub>3DBenchy（黑白双色）</sub></td>
-    <td align="center"><img src="img/print-samples/2026-03-07-cat-bw.jpg" width="240"><br><sub>黑白小猫</sub></td>
-    <td align="center"><img src="img/print-samples/2026-03-07-yx-cube.jpg" width="240"><br><sub>YX 测试方块</sub></td>
-    <td align="center"><img src="img/print-samples/2026-04-04-duck.jpg" width="240"><br><sub>棕白小鸭</sub></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="img/print-samples/2026-04-04-corgi.jpg" width="240"><br><sub>棕白柯基</sub></td>
-    <td align="center"><img src="img/print-samples/2026-03-15-tower-bw.jpg" width="240"><br><sub>黑白换色塔</sub></td>
-    <td align="center"><img src="img/print-samples/2026-03-26-tower-5color.jpg" width="240"><br><sub>五色换色塔</sub></td>
-    <td align="center"></td>
-  </tr>
-</table>
+[仁泉 · 触点停靠坞](mod/K1触点停靠坞-by%20仁泉/) · [叶DM · 后置停靠坞](mod/后置换热端停靠坞-by%20叶DM/) · [佑米 · CAN 外壳与摆臂](mod/佑米/) · [旧版资料](Manual/Retrofit.md#社区方案与旧版资料)
 
 ---
 
-## 核心特性
+基于 [cx330-TXY 的 CxChanger](https://github.com/cx330-TXY/CxChanger) 和 [Voron Trident](https://github.com/VoronDesign/Voron-Trident)，由 [cuihuir](https://github.com/cuihuir) 整合维护。感谢火星的水整理 K1 方案与 BOM，WheelsTheCat 提供英文翻译，以及所有[社区贡献者](Manual/Retrofit.md#致谢与许可)。代码与文档沿用 [GPL-3.0](LICENSE)，模型版权归各自作者。
 
-- **自动预热**：开启 OrcaSlicer 中的 Ooze 预防功能，会根据自己设定的预热时间提前在切换材料前插入预热命令，切换时释放旧热端并切换到待机温度然后抓取已经预热好的热端，若下一次切换的时间短于加热时间则保持温度不降温。
-- **欠驱动切换机构**：采用欠驱动设计不需要额外增加主动元件，利用打印头自身的 XY 轴运动与停靠坞机械交互来实现热端切换和耗材丝夹紧松开。
-- **磁吸麦克斯韦定位耦合机构**：热端模块锁定采用 N52 磁铁磁吸配合[麦克斯韦耦合](https://en.wikipedia.org/wiki/Kinematic_coupling)定位机构，打印头端有定位销组成的三个槽口，热端模块端有圆头销头部组成的球头。磁吸配合时实现对热端模块空间六自由度的限位，不存在过定位所以即使有加工装配误差以及磨损变形热端模块都能自适应消隙精确定位。
-- **自动喷嘴偏移量校准**：采用校准器校准每个头 XYZ 轴相对 T0 的偏移量，可以使用如[小球微动接触式喷嘴偏移量校准](https://github.com/Noisyfox/FoxChanger/tree/main/NozzleProbe)或者[无接触涡流喷嘴偏移量校准](https://oshwhub.com/cxg01/project_lbabffjk)，接触式需要清理干净喷嘴才能获得正确喷嘴偏移量，无接触可以不清理喷嘴。不需要每次打印前都校准，通常在刚装配好或者出现撞头等情况需要校准。
-
-<img src="img/manual/07-magnets-pins.png" alt="磁铁与定位销" width="720">
-
-<p align="center"><sub>麦克斯韦耦合定位所需的磁铁与定位销（图源：装配图册第 7 页）</sub></p>
-
-## 硬件与软件需求
-
-### 硬件
-
-- **打印机**：原理上支持打印头具有 XY 移动能力的机型（如 Voron 2.4、Voron 三叉戟、大鱼 TT 等）。本开源只提供打印头和基础停靠坞设计，需要根据自己机型固定装载停靠坞的铝型材和其他兼容修改。最新 K1 挤出机 CNC 零件、三叉戟 R2 CNC 件合集、K1 工具头、X 轴、Z 电机座等已整理在 `Base/三叉戟/`；2.4 目前仅有 BOM 配件分表，详见 `Base/2.4/README.md`。
-- **主板**：由于采用有线加热，每个热端模块具有一个加热片和热敏，可利用主板空余接口来扩展少量热端模块；若需要扩展更多热端模块需要制作[扩展板](https://oshwhub.com/rayzark/project_qxihkkhj)来增加主板的加热棒接口和热敏接口。
-
-### 软件
-
-- **固件**：整体热端切换通过 Klipper 宏命令实现；若需使用喷嘴偏移量校准则需要下载 [toolchange](https://github.com/viesturz/klipper-toolchanger) 插件，配合自动校准宏来实现。
-- **切片软件**：采用 OrcaSlicer，其他切片软件可自行探索。
-
-## 组成概览
-
-### 组成部分
-
-- **打印头**：除热端以外的其他部分
-- **热端模块**：包含热端，接有铁氟龙管和加热片和热敏的线
-- **停靠坞**：用于存放停靠的热端，可以堵住停靠热端的嘴防止漏料，以及有散热风扇给停靠的热端进行散热（无封箱的采用侧面离心风扇对所有热端进行散热、有封箱的采用每个停靠坞一个轴流风扇）
-
-<img src="img/manual/08-hotend-mount.png" alt="热端固定件" width="720">
-
-<p align="center"><sub>热端固定件（图源：装配图册第 8 页）</sub></p>
-
-### 零件（打印版摘要）
-
-> 完整规格与数量以 [BOM](BOM/热端换色零件BOM.md) 为准，[装配图册](Manual/K1_中英双语装配图册.pdf) 供装配参考（由群友整理，不一定完全准确，后续可修订）。
-
-- 1.5×5（直径×长）圆柱销：用于构成麦克斯韦耦合定位的槽（×6）
-- 3×4 / 3×6（直径×长）圆头销：用于构成麦克斯韦耦合定位的球（一个热端 3 个；新版可用 3.5 钢球二选一）
-- 5×20（直径×长）内螺纹圆头销：装配于停靠坞上用于撑开挤出机摆臂（一个停靠坞 1 个）
-- 6×4（直径×厚）N52 磁铁：用于吸附热端模块到打印头上和停靠坞上（一个热端 3 个，一个停靠坞 1 个，打印头 3 个）；另有背板用 6×6 磁铁
-- M3×6 沉头螺丝、M3×25 螺丝、M3×8 螺丝、M3×10 螺丝、M3×12 螺丝、M3×14 螺丝、M3×20 螺丝
-- M2.5×16 螺丝、M2×8 螺丝、M3×4×4 热熔螺母
-- **HGX 挤出机齿轮组**（新版 K1 方案：HGX 出轮 + 1 个创想 K1 齿轮 + U 型轴承）
-- 4020 涡轮风扇、2510 轴流风扇、欧姆龙微动开关
-- 10×2（宽×厚）自粘耐热硅胶条
-
-**CNC 版**：最新 K1 挤出机 CNC 零件见 `Base/三叉戟/k1挤出机cnc零件（适配三叉戟，嘉立创可过）/`；旧版 6.11/5.1 文件保留在 `CAD/old/`（其中 5.1 单件在 `CAD/old/拼版（5.5和5.1版本）/`）。详见 [BOM](BOM/热端换色零件BOM.md)。
-
-## 安装与配置指南
-
-### 装配图册
-
-- [`Manual/K1_中英双语装配图册.pdf`](Manual/K1_中英双语装配图册.pdf)：11 页，含打印头总成爆炸图、A–I 分图、装配核对要点和完整零件表（中英双语）。
-- [`Manual/K1_离线装配图.html`](Manual/K1_离线装配图.html)：离线可交互 3D 装配图，请用 Chrome 或 Safari 打开。
-
-> 说明：装配图册与离线 3D 装配图由群友整理制作，内容不一定完全准确，后续可能根据反馈修订；如发现错误欢迎指出，以 BOM 和实际模型为准。
-
-### printer.cfg
-
-Printer.cfg 主体可以沿用自己以前的，参考我的 printer.cfg 里的格式和下面的提示修改，也可以直接用我的然后改成自己主板的引脚（英文版见 `EN-translation/klipper/`）。
-
-1. 引用 `toolchange.cfg` 和 `calibration.cfg`。
-2. 仿照 extruder1 格式定义增加的热端，加热棒热敏引脚按自己主板接线来，共用 E0 的挤出机，其他的为虚拟挤出机。
-3. probe 采用固定微动，开始打印时热端全部停放于停靠坞中用耐高温硅胶垫堵嘴，加热到目标温度才拿出来解决初始漏料问题，不需要擦嘴；调平时未抓取热端，此时微动为打印头最低点。还未支持其他调平方式，建议直接参考我的 probe 相关配置包括网床和调平的配置（主要是增加了调平前释放抓取的热端）。
-4. 添加停靠坞散热风扇配置，停靠坞散热风扇和喉管冷却风扇关联的挤出机里添加所有挤出机。
-5. 修改打印开始 G-code，实现打印前自动给要使用的热端进行挤出划线。
-6. 修改打印结束 G-code，添加 `UNTOOL` 命令保证打印完自动卸载热端，让下次打印时不用自己手动取下热端；增加关闭所有热端加热命令。
-
-### toolchange.cfg
-
-1. 添加 `toolchange.cfg`。添加成功后仪表盘界面会出现 T0、T1、T2 以及 `UNTOOL` 命令（没调坐标先别点，会直接撞）。点击 T0 是抓取 T0，抓取 T0 后再点击 T1 坐标会自动卸载 T0 然后抓取 T1，点击 `UNTOOL` 是卸载当前热端。
-2. 固定停靠坞以及调整停靠坞坐标：手动把热端装到打印头上，把打印头拖动到 X 轴最右边，再往前拖动，然后把第一个停靠坞固定在能刚好让热端锁定螺丝穿过停靠坞大孔的位置（这个位置即为第一个停靠坞的坐标），然后取下热端，点击全部归位，再把热端装到打印头上，慢慢移动打印头到刚才找到的停靠坞位置让锁定螺丝穿过停靠坞大孔，记下此时的坐标将其填入 toolchange 里 T0 的停靠坞位置。一个停靠坞占 30 mm 宽度，其他停靠坞坐标用等差数列得到，如有误差可自己微调每一个停靠坞的坐标。
-
-   <img src="img/diagrams/dock-coordinates.png" alt="停靠坞坐标与移动距离示意" width="760">
-
-   <sub>图中英文标注：Travel Distance = 移动距离；Safe Distance = 安全距离；Lateral Movement Distance = 横向移动距离；Docking Thickness = 停靠坞厚度；Docking Coordinates = 停靠坞坐标。</sub>
-
-3. 正确设置坐标后，注释正常速度，解除测试速度注释，用慢速进行切换测试（方便看到没对齐直接点急停）。
-4. 测试速度切换正常后，注释测试速度，解除正常速度注释（可以根据自己机器情况自己测试出更为合适的速度）。
-
-### calibration.cfg
-
-1. 下载 [toolchange](https://github.com/viesturz/klipper-toolchanger) 插件。
-2. 添加 `calibration.cfg`。
-3. 归位 XYZ，调平完成后，固定好校准器，点击 T0 抓取第一个热端，移动至喷嘴尖端刚好位于校准器中心正上方距离 1 mm 左右，记下这个时候的坐标，填入 calibration.cfg 里校准器坐标处，然后还需要在里面自己定义一个停靠坞范围外的安全位置，防止校准的时候撞到停靠坞里的其他热端。
-4. 坐标设置好后输入 `CALIBRATE_TOOL TOOL=_` 可以校准指定热端（需要先校准 T0），输入 `CALIBRATE_ALL_TOOLS` 可以校准全部（需要设定好有哪些热端），校准完成会自动存储偏移量。
-
-### orcaslicer
-
-1. 修改打印机 G-code 里起始和耗材丝更换 G-code、设置更多挤出机（根据自己热端数填写）、设置各挤出机切换耗材时回抽量（我设置的长度 2 mm）。
-
-- 打印起始 G-code（根据自己的热端数修改）：
-
-```Gcode
-PRINT_START BED=[first_layer_bed_temperature] INITIAL_TOOL=[initial_tool] T0_TEMP={nozzle_temperature_initial_layer[0]} T0_USED={is_extruder_used[0]} T1_TEMP={nozzle_temperature_initial_layer[1]} T1_USED={is_extruder_used[1]} T2_TEMP={nozzle_temperature_initial_layer[2]} T2_USED={is_extruder_used[2]} T3_TEMP={nozzle_temperature_initial_layer[3]} T3_USED={is_extruder_used[3]} T4_TEMP={nozzle_temperature_initial_layer[4]} T4_USED={is_extruder_used[4]}
-```
-
-- 耗材更换 G-code：
-
-```Gcode
-M104 S{nozzle_temperature[next_extruder]} T{next_extruder}
-T{next_extruder}
-```
-
-2. 工艺栏里开启擦拭塔（如果料和参数调得好，且模型不涉及快速微小挤出，可以把模型拖到停靠坞旁边关掉擦料塔尝试无擦料塔打印）和 Ooze 自动预热（我设置的软化温度负 180，预热时间 35 s，根据自己热端加热速度修改）。
-
-## 注意事项
-
-- 打印件采用 ABS 打印，4 层墙，60% 填充。
-- 挤出机弹簧需要拧得比常规挤出机更紧（因为为了压缩空间，力臂长度有限，相同预紧力下挤出机夹紧力不如正常挤出机）。
-- 为了减少热量传导效率，用到的 TZ2.0 热端需要去掉固定加热块的两个螺丝，仅靠侧面顶丝固定。
-- 磁铁安装严格按图来（有的是压到底，有的是与某一面共面），装配正确应该是只有热端组件端的圆头销与背板端的圆柱销槽接触，磁铁之间有一点间隙，才能实现麦克斯韦耦合定位的自动消隙功能。可以自己晃动热端感觉有没有虚位，有虚位需要检查安装是否正确。当出现打印着精度变差的情况，需检查定位装配，容易出现磁铁没粘牢滑出与另一端的磁铁接触造成麦克斯韦耦合失效。
-- 热端组件上用来挂在停靠坞孔里的挂钩螺丝用 12.9 级的杯头螺丝方便磁吸到停靠坞内，304 材质螺丝无法正常吸附。
-- `mod/` 下的方案均为作者个人分享，部分标注为自用或未验证：
-  - 叶DM 的「后置换热端完整全套」导出 STEP 在 Fusion 中单位异常，切片/导入时需 **100% 缩放到 10%**；另附「修复版本」STL 和分体 STL/STEP。运动逻辑参数见同目录 `后置换热端停靠坞逻辑.txt`。
-  - 神秘 K2 版本**未打印，作者不建议尝试**，仅供参考，不要照着打。
-  - 仁泉的 K1 触点停靠坞、佑米的打印头/摆臂均为作者分享的个人方案，使用前请先核对与自己的打印头、CAN 板和停靠坞版本是否匹配。
-
-## 相关方案
-
-- 整头换（Prusa XL 系）
-  - [Voron TapChanger](https://github.com/viesturz/tapchanger)
-  - [StealthChanger](https://github.com/DraftShift/StealthChanger)（基于 TapChanger，最火）
-  - [MissChanger](https://github.com/VIN-y/MissChanger)（Voron SB 换头）
-- 换热端（Prusa Core INDX 系）
-  - [Bondtech AB 推出的 INDX](https://github.com/cuihuir/INDX)
-  - [CxChanger](https://github.com/cx330-TXY/CxChanger)（cx330 换头）
-  - [Ronin](https://github.com/jaak0b/Ronin)（cx330 改）
-  - [LineuxHotswap](https://github.com/3dfiyMyLife/Lineux-Hotswap)（纯打印件换热端）
-
-## 致谢与许可
-
-- 本仓库 fork 自 [cx330-TXY/CxChanger](https://github.com/cx330-TXY/CxChanger)；原版 CxChanger 作者为 [cx330-TXY](https://github.com/cx330-TXY) 及上游贡献者。
-- 当前仓库维护与群内方案整合：[cuihuir](https://github.com/cuihuir/CxChanger)。
-- 英文翻译（README、Klipper 配置注释、BOM、文件名）：[WheelsTheCat](https://github.com/WheelsTheCat/CxChanger)。
-- 群内方案与资料分享：火星的水（当前 K1 版本整理、BOM 编辑与上传）、群友（K1 中英双语装配图册与离线 3D 装配图整理制作）、仁泉（K1 触点停靠坞）、叶DM（后置换热端停靠坞，项目：[ers-ye/cxchanger](https://github.com/ers-ye/cxchanger)）、佑米（K1 挤出齿轮/摆臂/小螃蟹 CAN 外壳）、神秘 K2 方案分享者，以及群内参与讨论和验证的各位伙伴。
-- 本仓库仅做整理整合，各模型与方案版权归原作者所有；整合已征得作者同意。代码与文档沿用上游 [GPL-3.0](./LICENSE) 许可。
+[guide]: https://github.com/cuihuir/CxChanger/blob/v1.0.0-rc3/Release/Trident-R2-K1-8H/README.md
+[viewer]: https://github.com/cuihuir/CxChanger/releases/download/v1.0.0-rc3/CxChanger-Trident-R2-300-K1-8H-v1.0.0-rc3-3D.html
+[step]: https://github.com/cuihuir/CxChanger/releases/download/v1.0.0-rc3/CX36-Trident-R2-300.step.zip
+[axis]: https://github.com/cuihuir/CxChanger/releases/download/v1.0.0-rc3/CX36-Y380-at-dock.step.zip
+[bom]: https://github.com/cuihuir/CxChanger/blob/v1.0.0-rc3/Release/Trident-R2-K1-8H/BOM.md
+[purchase]: https://github.com/cuihuir/CxChanger/blob/v1.0.0-rc3/Release/Trident-R2-K1-8H/lists/purchase.csv
+[print]: https://github.com/cuihuir/CxChanger/blob/v1.0.0-rc3/Release/Trident-R2-K1-8H/PRINT-LIST.md
+[assembly]: https://github.com/cuihuir/CxChanger/blob/v1.0.0-rc3/Release/Trident-R2-K1-8H/ASSEMBLY.md
+[electrical]: https://github.com/cuihuir/CxChanger/blob/v1.0.0-rc3/Release/Trident-R2-K1-8H/ELECTRICAL.md
+[stations]: https://github.com/cuihuir/CxChanger/blob/v1.0.0-rc3/Release/Trident-R2-K1-8H/lists/stations.csv
+[check]: https://github.com/cuihuir/CxChanger/blob/v1.0.0-rc3/Release/Trident-R2-K1-8H/VALIDATION.md
+[head]: CAD/k1挤出齿轮+锁扣测试打印头装配体（适配voron小螃蟹can版）.STEP
+[cnc]: Base/三叉戟/k1挤出机cnc零件（适配三叉戟，嘉立创可过）/
