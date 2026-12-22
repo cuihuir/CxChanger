@@ -14,7 +14,24 @@
   <a href="EN-translation/README-EN.md">English</a>
 </p>
 
-**CxChanger** 让八个热端共用一套 K1 挤出机构。每个热端带着自己的耗材、加热器和温度传感器停在前梁上。换料时，打印头靠 XY 运动把当前热端挂回停靠坞，再取走下一个已预热的热端。
+**CxChanger** 让多个热端共用一套 K1 挤出机构。每个热端带着自己的耗材、加热器和温度传感器停在前梁上。换料时，打印头靠 XY 运动把当前热端挂回停靠坞，再取走下一个已预热的热端。
+
+<p align="center">
+  <a href="https://github.com/cuihuir/CxChanger/releases/download/v1.0.0-rc3/CxChanger-K1-Contact.mp4" title="1080p MP4 · 28 s">
+    <picture>
+      <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/cuihuir/CxChanger/main/img/overview/k1-contact-mobile.webp">
+      <img src="img/overview/k1-contact.webp" width="100%" alt="仁泉之子的 K1 五工位触点版，展示停靠坞和打印头两侧的铍铜弹片如何接触热端，随后是实机换头">
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/cuihuir/CxChanger/releases/download/v1.0.0-rc3/CxChanger-K1-Contact.mp4">28 秒有声原片</a> ·
+  <a href="mod/K1触点停靠坞-by%20仁泉/K1新版-热端-触点-停靠坞-模型.step"><strong>停靠坞与热端 STEP</strong></a> ·
+  <a href="https://oshwhub.com/cxg01/project_cjhtauiq" title="小螃蟹换热端扩展板">扩展板</a>
+</p>
+
+**K1 触点版**由仁泉之子设计并实拍。五个停靠坞的中心距为 35 mm。热端归坞时，坞内的三片铍铜弹片压住热端侧面的触点。取出时，打印头上的另一组弹片接通热端。
 
 ## Trident R2 300 · 八热端整机
 
@@ -48,7 +65,7 @@
 
 样张来自原项目和社区。RC3 整机测试进度见[验收记录][check]。 [查看全部样张](img/print-samples/)
 
-[仁泉 · 触点停靠坞](mod/K1触点停靠坞-by%20仁泉/) · [叶DM · 后置停靠坞](mod/后置换热端停靠坞-by%20叶DM/) · [佑米 · CAN 外壳与摆臂](mod/佑米/) · [旧版资料](Manual/Retrofit.md#社区方案与旧版资料)
+[仁泉之子 · 触点停靠坞](mod/K1触点停靠坞-by%20仁泉/) · [叶DM · 后置停靠坞](mod/后置换热端停靠坞-by%20叶DM/) · [佑米 · CAN 外壳与摆臂](mod/佑米/) · [旧版资料](Manual/Retrofit.md#社区方案与旧版资料)
 
 ---
 
