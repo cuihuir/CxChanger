@@ -1,0 +1,4 @@
+# Preserve the byte-for-byte checksums of the Trident release on checkout.
+Release/Trident-R2-K1-8H/** -text
+Release/Trident-R2-K1-8H/CNC/*.step binary
+Release/Trident-R2-K1-8H/Spool/*.stp binary

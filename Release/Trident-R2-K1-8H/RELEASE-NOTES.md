@@ -1,53 +1,26 @@
-# Release Notes · Trident R2 K1 · 8 热端
+# Trident R2 300 · CX36 · v1.0.0-rc3
 
-## v1.0.0-rc1 · 2026-12-22
+2026-12-22 · 380 mm Y 轨工程样机。目标打印空间为 300 × 300 × 250 mm。装配、热态换头和连续打印均待实测。本次只覆盖 Trident R2 300。
 
-**状态：候选发布（RC）。** 文档、BOM 和 Klipper 配置已整理；STL 导出和实机验收尚未完成。
+## 从 RC2 迁移
 
-### 包含
+| 项目 | 本版处理 |
+|---|---|
+| 机框 | 恢复 460 × 460 × 500，每侧一根前角柱。取消短 Z 柱、连接板、附加电机梁和吊柱。上下框和 Y 纵梁回到 420，隔板、底板和两侧裙边用原厂 300 规格 |
+| Y 轴 | 换两根 380 mm MGN9H，前端距梁端 5。Y 梁中心仍距顶面 120，比原厂高 20，原机改装需补角柱工具孔，后中柱用 350 |
+| 张紧和回零 | 前柱内侧换装 J01 座、J02 U 形件及垫片组，J03 将右后微动前移 7。原厂前张紧器和原 Y 微动座不装 |
+| 停靠 | F23 为 380 mm 的 2020 梁，两端由 J01 支承。K1 只装一件滑车 A。保留 36 节距，入口改为 Y−22，移出 14 后到 Y−8，接近点为 Y18。梁端定位尺寸按新站表重测 |
+| 验证 | 查看器新增 Y 行程滑块。核对两端余量、皮带、八组挂接和后侧对刀后再标定限位。宏默认锁定，禁止照搬旧坐标 |
 
-- 方案说明与核心参数：[README.md](README.md)
-- 8 热端 BOM、9 热端差异、待核对项：[BOM.md](BOM.md)
-- 打印件清单与打印参数：[PRINT-LIST.md](PRINT-LIST.md)
-- 装配、接线、校准、切片流程：[ASSEMBLY.md](ASSEMBLY.md)
-- 验收测试表：[VALIDATION.md](VALIDATION.md)
-- 8 热端换刀配置：[`klipper/toolchange-8H.cfg`](klipper/toolchange-8H.cfg)
-- 300 机型限位与 9 路挤出机模板：[`klipper/printer-8H-snippets.cfg`](klipper/printer-8H-snippets.cfg)
+## 模型范围
 
-### 关键设计
+整机分为 35 组，含 1,279 个对象。以[对象索引](lists/assembly-index.csv)的四位编号对照 STEP 和 GLB。VT 对应原厂来源，K 为打印头零件，R 为料仓零件。加工件按 J、K、D、F 系列核对。
 
-- Trident R2 300 × 300 × 300，8 热端（T0–T7），可扩 9（T8）。
-- 停靠坞在前侧 Y < 0 区域，30 mm 间距，T0 = 270，打印范围不减少。
-- Y 软限位放宽到 -40。
-- 换刀前热床下移 10 mm，换刀后恢复，避免中途换刀撞模型。
-- 8 热端扩展板 + 主板 E0 = 9 路加热/测温。
+建模省略部分紧固件、带齿及夹持折返、磁体胶层、托嘴垫、护罩和活动线管。电路板、风扇和加热垫有简化。螺纹和压配按实际硬件标注。J01、J02 为本版新件，先做冷态样件，确认轴承间隙和螺纹啮合后再加工。
 
-### 未包含 / 已知问题
+## 资料与许可
 
-| 问题 | 影响 | 计划 |
-| --- | --- | --- |
-| 打印件 STL 未导出 | 不能直接打印 | 从总装 STEP 导出后放入 `STL/K1/` |
-| 实机未验证 | 不能称为稳定版 | 按 [VALIDATION.md](VALIDATION.md) 测试 |
-| K1 背板「适配三叉戟未验证」 | 可能干涉 | 干行程测试后记录 |
-| 坞位 CNC 件数未确认 | 采购数量可能错 | 拼版图/实物核对 |
-| 部分 K1 CNC STEP 有几何修复警告 | 导入 CAD 会提示边/面间隙；CNC 加工一般不受影响，导出 STL 前需修面 | SolidWorks/SolidCraft 修复后导出 |
-| 主 BOM 缺若干总装件 | 采购漏件 | 见 [BOM.md](BOM.md) H 节 |
-| 同时加热路数无上限 | 电源过载风险 | 实测后写入配置 |
-| T8 第 9 路扩展 | 依赖扩展板实际路数 | 按实际板子核对 |
-
-### 升级到正式版的条件
-
-1. STL 全部导出并验证尺寸。
-2. VALIDATION 的 A–F 全部通过。
-3. 坞位坐标、BOM 数量、扩展板路数三项定稿。
-4. 打 tag `v1.0.0` 并附测试记录。
-
-### 变更记录
-
-| 日期 | 变更 |
-| --- | --- |
-| 2026-12-22 | 建立 rc1：方案、BOM、打印清单、装配、验收、8 热端配置 |
-
-### 许可与致谢
-
-GPL-3.0。整理自 CxChanger 社区资料：原版作者 cx330-TXY，维护 cuihuir，K1 版本由火星的水整理，装配图册由群友制作，各模型版权归原作者。
+- Voron Design 的 [Trident R2 资料树](https://github.com/VoronDesign/Voron-Trident/tree/7fcb3257a3063225934d9608f82037aa6587d844)、[VTr2 发布页](https://github.com/VoronDesign/Voron-Trident/releases/tag/VTr2)及[配置器](https://vorondesign.com/voron_trident)。选件包按固定树提取，保留原目录、GPL-3.0 许可与 SHA-256 清单。RC3 更改总装和物料用量。J03 基于原版 Y 限位座，保留后端固定孔。
+- [CxChanger 源仓库](https://github.com/cuihuir/CxChanger/tree/2f481bd4c993d56184992e9c9d15d0fdce5b5cb7)整合自 [cx330-TXY](https://github.com/cx330-TXY/CxChanger)。K1 由火星的水等社区成员整理。采用仓库中的 K1 小螃蟹 CAN 总成、三叉戟 R2 CNC 合集内 K1 装配图、6.11 改坞和八位料盘支架。前张紧器参考 Kino 的三叉戟 R2 短张紧器和 U 形件，J02 的槽宽与螺纹已修改。各社区模型权利归原作者，公开再分发前核对各自授权。
+- 参考叶 DM 的 [K1 发布页](https://github.com/ers-ye/cxchanger/releases/tag/11.20-k1-gear)和 [6.11 CAD](https://github.com/ers-ye/cxchanger/releases/tag/6.11-cad) 的资料组织。没有混入后置坞路径、机型和尺寸。
+- [Klipper v0.13.0](https://github.com/Klipper3d/klipper/tree/v0.13.0) 用于宏验证。查看器使用 Three.js 0.170.0，MIT 声明随包提供。代码与文档沿用 [GPL-3.0](LICENSE)。

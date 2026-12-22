@@ -1,0 +1,18 @@
+﻿file,qty,use,X_mm,Y_mm,Z_mm,triangles,closed_oriented_volume,mm3
+H01-Arm_x1.stl,1,ABS,17.141,59.783,18.8,6434,True,6357.3
+H02-Cover-L_x1.stl,1,ABS,17.163,23.214,7.5,3160,True,785.8
+H03-Cover-R_x1.stl,1,ABS,17.163,23.214,3.0,1260,True,639.5
+H04-Thrust-spacer_x1.stl,1,ABS,7.8,7.8,2.4,1184,True,84.5
+H05-Duct_x1.stl,1,ABS,41.504,48.989,17.583,44192,True,4510.4
+T01-Carrier_x8.stl,8,ABS,21.0,62.2,18.18,15782,True,5960.4
+T02-Cable-clamp_x8.stl,8,ABS,12.0,27.858,3.99,9164,True,708.7
+FIT-D01-CX36_x1.stl,1,cold fit only,35.6,76.3,21.154,4228,True,6451.1
+FIT-D02-Fan3010_x1.stl,1,cold fit only,32.0,48.0,3.0,4184,True,2864.8
+FIT-K03-Carriage-A_x1.stl,1,cold fit only,38.8,25.5,5.0,16244,True,2753.4
+FIT-K01-Backplate_x1.stl,1,cold fit only,49.849,63.0,7.5,17992,True,10023.7
+FIT-K02-Magnet-bridge_x1.stl,1,cold fit only,29.425,29.0,4.0,6632,True,1622.5
+FIT-K04-Duct-mount_x1.stl,1,cold fit only,44.295,40.7,6.0,7160,True,1937.2
+FIT-K05-CAN-mount_x1.stl,1,cold fit only,49.66,68.4,8.0,11116,True,2849.0
+FIT-J01-Post-idler_x2.stl,2,cold fit only,20.0,32.0,58.0,6048,True,28545.9
+FIT-J02-U-fork_x2.stl,2,cold fit only,15.0,20.0,18.0,2112,True,2270.8
+J03-Y-switch_x1.stl,1,ABS,20.0,40.6,15.0,10612,True,7403.1

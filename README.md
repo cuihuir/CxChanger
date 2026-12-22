@@ -2,7 +2,21 @@
 
 [English](./EN-translation/README-EN.md)
 
-**CxChanger** 是一种 FDM 3D 打印多材料 / 多色解决方案：在打印过程中切换预先加热好、装载不同耗材的热端，实现快速多材料打印。目标是尽可能低成本、简单稳定；切换只需要打印头的 XY 轴运动即可完成，且切换结构与热端本身无关，修改热端固定件即可兼容其他热端。
+**CxChanger** 是一套面向 FDM 多材料打印的机械换热端方案。一个随龙门移动的挤出机构取放多只热端，每只热端保留自己的耗材、加热和测温线。仓库提供整机装配、加工图、打印件、采购清单和调试配置。
+
+## Trident R2 300 · K1 八热端整机
+
+[![滑车放回橙色 T5，取走青色 T2，随后 K1 打印头分解并重新组装](Release/Trident-R2-K1-8H/images/cx36-rc3.webp)](https://github.com/cuihuir/CxChanger/releases/download/v1.0.0-rc3/CxChanger-CX36-K1.mp4)
+
+[下载有声动画（19 秒，1080p MP4）](https://github.com/cuihuir/CxChanger/releases/download/v1.0.0-rc3/CxChanger-CX36-K1.mp4) · [RC3 预发布与整机资料](https://github.com/cuihuir/CxChanger/releases/tag/v1.0.0-rc3)
+
+动画演示 T5 → T2 换热端和 K1 打印头拆解。整机仍待实测。
+
+[从 RC3 复刻指南开始](Release/Trident-R2-K1-8H/README.md) · [装配手册 PDF](Release/Trident-R2-K1-8H/output/pdf/CX36-Build-Guide.pdf) · [Y 轴局部 STEP](Release/Trident-R2-K1-8H/CAD/CX36-Y380-at-dock.step.zip) · [整机 STEP](Release/Trident-R2-K1-8H/CAD/CX36-Trident-R2-300.step.zip) · [采购表](Release/Trident-R2-K1-8H/lists/purchase.csv) · [验收记录](Release/Trident-R2-K1-8H/VALIDATION.md)
+
+![Trident R2 300 八热端整机和前置停靠坞](Release/Trident-R2-K1-8H/images/cover.jpg)
+
+目标打印空间为 300 × 300 × 250 mm。沿用 460 × 460 × 500 mm 机框，每侧一根前立柱，Y 轴用两条 380 mm 的 MGN9H 导轨。Y 承梁相对原厂上移 20 mm，后中柱长 350 mm。八座有线坞装在 380 mm 长的 2020 横梁上，整机使用一件滑车 A。1020 横梁选滑车 B。当前处于工程样机阶段，待实机验证。先试装相邻两坞，再批量加工。本机型的尺寸、用量与试车宏以发布目录为准。
 
 > 本仓库 fork 自 [cx330-TXY/CxChanger](https://github.com/cx330-TXY/CxChanger)（原版 CxChanger 作者：[cx330-TXY](https://github.com/cx330-TXY)），当前由 [cuihuir](https://github.com/cuihuir/CxChanger) 维护；在原版基础上整合了群内伙伴分享的多个改进方案、模型和资料，方便大家选型与使用。整合已征得各位作者同意，各方案版权归原作者所有，详见文末[致谢](#致谢与许可)。
 
@@ -21,7 +35,7 @@
 | 挤出机齿轮组 | 1 个创想 K1 齿轮（黑色挤出轮，左侧齿轮）+ HGX 挤出机齿轮组 | `BOM/热端换色零件BOM.md` →「1.1 K1 挤出机 CNC 件与核心件」 |
 | 齿轮固定 | U 型轴承（内 3 外 10 厚 4，槽宽 2.0×0.5 mm）作为右侧被动轮 | 同上 |
 | K1 打印头装配体 | K1 挤出齿轮 + 锁扣测试打印头（适配 Voron 小螃蟹 CAN 版） | [`CAD/k1挤出齿轮+锁扣测试打印头装配体（适配voron小螃蟹can版）.STEP`](CAD/k1挤出齿轮+锁扣测试打印头装配体（适配voron小螃蟹can版）.STEP) |
-| K1 挤出机 CNC 件 | 适配三叉戟，嘉立创可过：顶部磁铁固定板、2010 停靠坞滑车拼版 A/B、K1 背板 | [`Base/三叉戟/k1挤出机cnc零件（适配三叉戟，嘉立创可过）/`](Base/三叉戟/k1挤出机cnc零件（适配三叉戟，嘉立创可过）/) |
+| K1 挤出机 CNC 件 | 适配三叉戟，嘉立创可过：顶部磁铁固定板、滑车 A（2020）或 B（1020）、K1 背板 | [`Base/三叉戟/k1挤出机cnc零件（适配三叉戟，嘉立创可过）/`](Base/三叉戟/k1挤出机cnc零件（适配三叉戟，嘉立创可过）/) |
 | 料盘支架 | 8 位料盘支架更新 | [`CAD/8位料盘支架更新.stp`](CAD/8位料盘支架更新.stp) |
 
 <img src="img/manual/04-compound-gear.png" alt="双联齿轮与挤出轴" width="720">
@@ -42,7 +56,7 @@
 | 原版 CxChanger 固件配置与说明（fork 自 [cx330-TXY/CxChanger](https://github.com/cx330-TXY/CxChanger)） | 原版作者 [cx330-TXY](https://github.com/cx330-TXY) | 基础 | `klipper/`、`EN-translation/` |
 | K1 挤出机（1 个 K1 齿轮 + HGX 齿轮组）+ K1 打印头 / CNC 件 | 群内「火星的水」整理；BOM 由火星的水编辑 | 当前推荐 | `CAD/`、[`Base/三叉戟/`](Base/三叉戟/)、`BOM/` |
 | 6.11 及更早版本（5.1 / 5.5 / 6.11，仅 HGX 齿轮组） | 原版及群内分享 | 已过时，仅供参考 | `CAD/old/`、`BOM/old/`、`EN-translation/old/` |
-| Trident R2 · K1 · 8 热端 Release 草案（300×300×300） | 本仓库整理 | RC，待验证 | [`Release/Trident-R2-K1-8H/`](Release/Trident-R2-K1-8H/) |
+| Trident R2 · K1 八热端（目标 300×300×250） | 整机装配、STL、CNC、BOM 与调试 | RC3，待实机验证 | [`Release/Trident-R2-K1-8H/`](Release/Trident-R2-K1-8H/) |
 | 三叉戟 R2 CNC 件合集（张紧器、AB 电机座、X 轴、Z 电机座、3Z 热床连接件、K1 工具头、CAN/风道支架） | 群内分享（嘉立创可打） | 可用 | [`Base/三叉戟/三叉戟R2 CNC件合集/`](Base/三叉戟/三叉戟R2%20CNC件合集/) |
 | Voron 2.4 专用零件 / 停靠坞 | BOM 分表（仓库暂无 2.4 专用 CAD） | 参考 | `BOM/`、[`Base/2.4/`](Base/2.4/) |
 | K1 触点停靠坞 | 仁泉 | 作者分享 | [`mod/K1触点停靠坞-by 仁泉/`](mod/K1触点停靠坞-by%20仁泉/) |
@@ -66,7 +80,7 @@
 │   ├── 8位料盘支架更新.stp
 │   └── old/                      # 历史版本 CAD：6.11 打印头/停靠坞、5.1 单件拼版（已过时）
 │       └── 拼版（5.5和5.1版本）/   # 旧版 5.1 单件 STEP（背板、盖板 PB1、摆臂 PB2）
-├── STL/                          # 预留：直接打印用 STL/3MF 文件（目前暂无，见该目录 README）
+├── STL/                          # 按发布版索引直接打印件
 ├── BOM/                          # BOM 主文档（Markdown）
 │   ├── 热端换色零件BOM.md         # 当前维护的 BOM（直接修改此文件）
 │   └── old/                      # 历史 BOM：5.5 版本、原始 Excel 归档
@@ -136,11 +150,13 @@ BOM 以 Markdown 为主文档，直接编辑维护；群友提供的原始 Excel
 
 <p align="center"><sub>麦克斯韦耦合定位所需的磁铁与定位销（图源：装配图册第 7 页）</sub></p>
 
-## 硬件与软件需求
+## 通用硬件与软件需求
+
+Trident R2 300 请直接使用 [RC3 电气与试车说明](Release/Trident-R2-K1-8H/ELECTRICAL.md)。该版采用双主板、手动喷嘴偏移标定和每坞一只风扇。下文的通用零件、坐标和配置适用于其他改装组合。
 
 ### 硬件
 
-- **打印机**：原理上支持打印头具有 XY 移动能力的机型（如 Voron 2.4、Voron 三叉戟、大鱼 TT 等）。本开源只提供打印头和基础停靠坞设计，需要根据自己机型固定装载停靠坞的铝型材和其他兼容修改。最新 K1 挤出机 CNC 零件、三叉戟 R2 CNC 件合集、K1 工具头、X 轴、Z 电机座等已整理在 `Base/三叉戟/`；2.4 目前仅有 BOM 配件分表，详见 `Base/2.4/README.md`。
+- **打印机**：原理上支持打印头具有 XY 移动能力的机型（如 Voron 2.4、Voron 三叉戟、大鱼 TT 等）。其他机型需按各自机框、坞梁和可用行程做适配。最新 K1 挤出机 CNC 零件、三叉戟 R2 CNC 件合集、K1 工具头、X 轴、Z 电机座等已整理在 `Base/三叉戟/`；2.4 目前仅有 BOM 配件分表，详见 `Base/2.4/README.md`。
 - **主板**：由于采用有线加热，每个热端模块具有一个加热片和热敏，可利用主板空余接口来扩展少量热端模块；若需要扩展更多热端模块需要制作[扩展板](https://oshwhub.com/rayzark/project_qxihkkhj)来增加主板的加热棒接口和热敏接口。
 
 ### 软件

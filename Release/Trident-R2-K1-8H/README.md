@@ -1,85 +1,45 @@
-# Trident R2 · K1 · 8 热端换热端方案
+# CxChanger · Trident R2 300 · K1 八热端
 
-> **Release Draft v1.0.0-rc1** · 2026-12-22  
-> 目标机型：Voron Trident R2 **300 × 300 × 300**  
-> 热端：**8 个（T0–T7）**，预留第 9 个（T8）  
-> 状态：**RC（候选发布）**：文档、BOM、配置已整理；打印件 STL 导出与实机验证尚未完成，见 [RELEASE-NOTES.md](RELEASE-NOTES.md)。
+![CX36 开架整机及八个前置有线停靠坞的 CAD 渲染](images/cover.jpg)
 
-## 1. 目标
+**v1.0.0-rc3 · 工程样机，待实机验证。** 一套 K1 挤出机构随 XY 龙门移动，八个热端各带自己的耗材、加热和测温线。换料时把整个热端挂回前梁，再取下一只。先打样两座相邻坞，验证后再批量加工。
 
-- 在 Voron Trident R2（300 × 300 × 300）上装 **8 个热端**（可扩 9 个）。
-- 挤出机采用当前推荐的 **K1** 方案：1 个创想 K1 齿轮 + HGX 齿轮组。
-- 停靠坞放在热床前侧非打印区，**不减少 300 × 300 × 300 的打印范围**。
-- 一套物料清单、一份 Klipper 配置、一份装配与验收流程，能复现、能检查。
+[图文手册 HTML](BUILD.html)　·　[17 页 A4 装配手册 PDF](output/pdf/CX36-Build-Guide.pdf)　·　[下料表](lists/extrusions.csv)　·　[前柱和 Y 轨定位图](images/columns.jpg)
 
-## 2. 核心参数
+## 先看三维
 
-| 项目 | 值 |
-| --- | --- |
-| 机型 | Voron Trident R2（300） |
-| 打印范围 | X 0–300，Y 0–300，Z 0–300 |
-| 热端数 | 8（T0–T7），可扩 9（T8） |
-| 停靠坞间距 | 30 mm（与原方案一致） |
-| 停靠坞中心 Y | **-20 mm** |
-| 停靠坞中心 X | 推荐起点 **T0 = 270**，`Tn = 270 - 30n`；8 热端为 270…60，9 热端为 270…30 |
-| X 软限位 | -5 … 300 |
-| Y 软限位 | **-40** … 300 |
-| Z 软限位 | 0 … 300 |
-| 换刀 Z 抬升 | 默认 **10 mm**（热床下移，可调 10–20） |
-| 热端扩展 | 8 热端扩展板 + 主板 E0 = 9 路 |
-| 挤出机 | K1（1 个 K1 齿轮 + HGX 齿轮组） |
-| 停靠坞 | 2010 滑车式，CNC 拼版 A/B |
+[![滑车放回橙色 T5，取走青色 T2，随后 K1 打印头分解并重新组装](images/cx36-rc3.webp)](https://github.com/cuihuir/CxChanger/releases/download/v1.0.0-rc3/CxChanger-CX36-K1.mp4)
 
-## 3. 为什么不损失打印尺寸
+[下载有声动画（19 秒，1080p MP4）](https://github.com/cuihuir/CxChanger/releases/download/v1.0.0-rc3/CxChanger-CX36-K1.mp4) · [RC3 预发布与整机资料](https://github.com/cuihuir/CxChanger/releases/tag/v1.0.0-rc3)
 
-- 停靠坞全部位于热床前侧 **Y < 0** 的区域，换刀动作不进入 0–300 的打印区。
-- X 方向坞位从 T0 = 270 向左按 30 mm 排列，最左 T8 = 30，始终在 X 软限位内。
-- 热床网格、调平点、切片尺寸都不需要改。
-- 代价只有 Y 软限位放宽到 -40（只影响空驶行程，不改变打印坐标）。
+动画演示 T5 → T2 换热端和 K1 打印头拆解。整机仍待实测。
 
-> 坞位可以沿 2010 型材滑动调整。表中坐标是推荐起点，不是唯一解。
+- [Y 轴局部 STEP](CAD/CX36-Y380-at-dock.step.zip) 将龙门放在入坞位置 Y−22。可直接检查前柱、张紧器、横梁、两条导轨和右后微动。省略打印头、皮带及电机。
+- [整机 STEP 压缩包](CAD/CX36-Trident-R2-300.step.zip) 可按组件编辑。解压约 309 MiB，单位 mm。模型处于空载状态，八头在坞，床下降 80 mm。
+- [GLB](CAD/CX36-Trident-R2-300.glb) 可直接预览。解压[离线查看器](CAD/viewer.zip)，双击 `CX36-viewer.html`，选择该 GLB。点「Y 行程 · 380 mm」拖动龙门，查看两端余量。「机架和 Z 柱」显示前柱和梁端支座，「T0 分解」显示挂钩和风扇。
+- [Voron R2 选件包](Voron-R2-selected.zip) 含本版采用的原厂 STL、300 床板 STEP 和图纸、原版 Octopus 参考配置及许可。[上游手册](https://github.com/VoronDesign/Voron-Trident/blob/7fcb3257a3063225934d9608f82037aa6587d844/Manual/Assembly_Manual_Trident.pdf) 配合本版改装图使用。
 
-## 4. 前置文件
+## 这台机器的边界
 
-| 内容 | 位置 |
-| --- | --- |
-| 打印头总装 STEP（含打印件实体） | [`CAD/k1挤出齿轮+锁扣测试打印头装配体（适配voron小螃蟹can版）.STEP`](../../CAD/k1挤出齿轮+锁扣测试打印头装配体（适配voron小螃蟹can版）.STEP) |
-| K1 挤出机 CNC 件（4 片） | [`Base/三叉戟/k1挤出机cnc零件（适配三叉戟，嘉立创可过）/`](../../Base/三叉戟/k1挤出机cnc零件（适配三叉戟，嘉立创可过）/) |
-| 三叉戟 R2 结构 CNC 件 | [`Base/三叉戟/三叉戟R2 CNC件合集/`](../../Base/三叉戟/三叉戟R2%20CNC件合集/) |
-| 装配图册（群友整理，参考） | [`Manual/K1_中英双语装配图册.pdf`](../../Manual/K1_中英双语装配图册.pdf) |
-| 主 BOM（硬件基线） | [`BOM/热端换色零件BOM.md`](../../BOM/热端换色零件BOM.md) |
-| Klipper 原配置 | [`klipper/`](../../klipper/) |
+| 项目 | 本版选型 |
+|---|---|
+| 打印空间目标 | 300 × 300 × 250 mm，最终以实测安全范围为准 |
+| 机框 | 460 × 460 × 500 mm，不含机脚、料架与外设。装料仓后 CAD 总高约 1,037 mm，另留开盖和走线空间 |
+| 运动 | CoreXY，X 用 MGN12H 350，Y 用两条 MGN9H 380，三 Z 用 MGN9H 300 和 TR8×4 |
+| 前置坞 | CX36 单联坞 ×8，中心距 36 mm，长 380 的 2020 横梁配一件滑车 A。1020 横梁选滑车 B，需重做尺寸核对 |
+| 电控参考 | 两块非 Pro Octopus V1.1，八组独立加热与测温，一台 E 电机。试车宏默认锁定 |
 
-## 5. 本目录文件
+**每侧一根前柱。** 前柱背面装 Z 导轨，内侧装 J01 张紧器座，两个座直接支承 F23 坞梁。Y 导轨装在原长 420 的承梁下，前端距梁端 5 mm。承梁比原厂位置高 20 mm，沿用已钻孔机架时需另开工具孔。坞前风扇板超出前柱外表面约 18.3 mm，前门需另留空间。
 
-| 文件 | 用途 |
-| --- | --- |
-| [BOM.md](BOM.md) | 8 热端配置物料表、9 热端差异、待核对项 |
-| [PRINT-LIST.md](PRINT-LIST.md) | 打印件清单、数量、材料与参数 |
-| [ASSEMBLY.md](ASSEMBLY.md) | 装配、接线、坐标与校准步骤 |
-| [VALIDATION.md](VALIDATION.md) | 验收测试与判定标准 |
-| [RELEASE-NOTES.md](RELEASE-NOTES.md) | 版本状态、已知问题、发布清单 |
-| [klipper/toolchange-8H.cfg](klipper/toolchange-8H.cfg) | 8 热端换刀宏（含 T8 预留） |
-| [klipper/printer-8H-snippets.cfg](klipper/printer-8H-snippets.cfg) | 300 机型限位、9 路挤出机模板、风扇 |
+以打印区前沿为 Y0，停靠入口在 Y−22，后侧 Z 对刀点在 Y306.4。两点相距 328.4 mm。计入滑块端盖螺钉，入坞时前方余量约 3.17 mm，对刀时后方约 7.77 mm。先核对[安装图](images/columns.jpg)和[行程表](lists/y-travel.csv)，限位须按实机设定。
 
-## 6. 快速开始
+## 复刻顺序
 
-1. **采购**：按 [BOM.md](BOM.md) 下单；硬件基线见主 BOM。
-2. **打印**：按 [PRINT-LIST.md](PRINT-LIST.md) 切片打印。
-3. **装配**：按 [ASSEMBLY.md](ASSEMBLY.md) 装打印头、停靠坞阵列和接线。
-4. **配置**：把 `klipper/` 下两份配置合并进自己的 Klipper 配置。
-5. **验收**：按 [VALIDATION.md](VALIDATION.md) 逐项测试，结果记入发布记录。
+1. 读[版本差异与来源](RELEASE-NOTES.md)，按[采购和下料表](BOM.md)选择材料。普通 Trident 300 套件需要换件。
+2. 按[打印清单](PRINT-LIST.md)做冷态样件。对照[机械装配](ASSEMBLY.md)装机、穿带、定位和测量。
+3. 按[电气与调试](ELECTRICAL.md)逐路核线，填写[八站实测表](lists/stations.csv)，再解锁低速换头。
+4. 用[验收记录](VALIDATION.md)记录碰撞、挂接、温控和打印结果。当前没有整机实测数据，暂不适用于无人值守打印。
 
-## 7. 已验证 / 待验证
+![八联停靠坞，从床侧朝前看](images/eight.jpg)
 
-| 项目 | 状态 |
-| --- | --- |
-| 300 机型坞位与软限位计算（不占打印区） | ✅ 纸面计算 |
-| K1 背板适配三叉戟 | ⚠️ 源总装标注「未验证」 |
-| 打印件 STL 导出 | ❌ 未完成（STEP 总装内有实体） |
-| 8 热端实际换刀循环、偏移重复性 | ❌ 未测试 |
-| 9 热端扩展板路数 | ⚠️ 需按实际扩展板核对 |
-
-## 8. 致谢与许可
-
-本方案整理自 CxChanger 社区资料：原版作者 [cx330-TXY](https://github.com/cx330-TXY)，当前维护 [cuihuir](https://github.com/cuihuir/CxChanger)，K1 版本由火星的水整理，装配图册由群友制作。各模型版权归原作者所有。文档与配置沿用上游 GPL-3.0（见 [`LICENSE`](../../LICENSE)）。
+正对机器时，从左到右为 **T7 至 T0**。上图从床侧看，方向相反。此分支仅覆盖 Trident R2 300 的前置有线方案。

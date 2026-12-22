@@ -1,0 +1,14 @@
+﻿part,qty,X_mm,Y_mm,Z_mm,closed_oriented_volume
+R07-Roller_x16.stl,16,70.5,22.0,21.989,True
+R58-Base-rear-left_x1.stl,1,163.5,241.7,120.0,True
+R62-Base-front-right_x1.stl,1,158.5,224.7,120.0,True
+R65-Base-front-left_x1.stl,1,163.5,224.7,120.0,True
+R66-Base-rear-right_x1.stl,1,158.5,241.7,120.0,True
+R77-Lid-front-left_x1.stl,1,160.5,221.7,114.0,True
+R81-Lid-rear-left_x1.stl,1,160.5,236.7,130.0,True
+R82-Lid-front-right_x1.stl,1,160.5,221.7,114.0,True
+R90-Lid-rear-right_x1.stl,1,160.5,236.7,130.0,True
+R80-Side-handle_x2.stl,2,15.0,110.0,21.0,True
+R83-Front-handle_x1.stl,1,110.0,15.0,21.0,True
+R00-Shim_x2.stl,2,2.2,9.995,10.0,True
+R94-Latch_x1.stl,1,8.176,8.905,8.905,True

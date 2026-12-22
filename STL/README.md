@@ -1,6 +1,9 @@
-# STL（直接打印文件）
+# 可打印文件
 
-本目录预留用于存放可直接切片打印的 STL / 3MF 等文件；目前仓库中暂无此类文件，后续补充时放在这里。
+Trident R2 300 · K1 八热端整机的打印件与版本一起维护。先读[打印清单](../Release/Trident-R2-K1-8H/PRINT-LIST.md)，再按组件打开文件。
 
-- 本项目核心 CAD 源文件（STEP / STP）位于 [`CAD/`](../CAD/)。
-- 按打印机机型整理的适配 CNC 文件位于 [`Base/`](../Base/)。
+- [打印头、热端模块与 Y 限位座](../Release/Trident-R2-K1-8H/STL/)含 H01–H05、T01–T02 以及 380 mm Y 轨专用的 J03。带 `FIT-` 前缀的样件仅供冷态试装。
+- [八位料仓](../Release/Trident-R2-K1-8H/Spool/)含装配源文件与分件 STL。
+- [Voron R2 选件包](../Release/Trident-R2-K1-8H/Voron-R2-selected.zip)按[数量表](../Release/Trident-R2-K1-8H/lists/voron-print.csv)打印。
+
+共享源模型见 [CAD](../CAD/)，其他机型适配见 [Base](../Base/)。

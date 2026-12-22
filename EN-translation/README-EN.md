@@ -4,7 +4,21 @@
 
 > **Attribution / Credit**: This repository is a fork of [cx330-TXY/CxChanger](https://github.com/cx330-TXY/CxChanger); the original CxChanger author is [cx330-TXY](https://github.com/cx330-TXY), and the initial English translation (README, Klipper configuration comments/messages, BOM spreadsheet, file names) was courtesy of [WheelsTheCat](https://github.com/WheelsTheCat/CxChanger). This fork is maintained by [cuihuir](https://github.com/cuihuir/CxChanger), reorganizes the repository and integrates community-shared designs with their authors' permission; all designs remain the property of their respective authors.
 
-**CxChanger** is a multi-material / multi-color solution for FDM 3D printing. It achieves fast multi-material printing by switching between preheated hotends loaded with different filaments during the print. The goal is multi-material printing that is as low-cost, simple, and stable as possible. For high adaptability, hotend switching only requires XY-axis motion of the print head, and the switching mechanism is independent of the hotend itself — other hotends can be made compatible by modifying the hotend mounting parts.
+**CxChanger** is a mechanical hotend-changing system for multi-material FDM printers. One moving extruder picks up a hotend with its own filament, heater and temperature sensor. This repository includes machine assemblies, printable parts, fabrication drawings, hardware lists and commissioning configurations.
+
+## Trident R2 300 · K1 · 8 hotends
+
+[![The carriage parks T5, picks up T2, then the K1 toolhead separates into its components and reassembles](../Release/Trident-R2-K1-8H/images/cx36-rc3.webp)](https://github.com/cuihuir/CxChanger/releases/download/v1.0.0-rc3/CxChanger-CX36-K1.mp4)
+
+[Download the 19-second animation with sound (1080p MP4)](https://github.com/cuihuir/CxChanger/releases/download/v1.0.0-rc3/CxChanger-CX36-K1.mp4) · [RC3 pre-release and build files](https://github.com/cuihuir/CxChanger/releases/tag/v1.0.0-rc3)
+
+The animation shows the proposed T5 → T2 exchange and an exploded view of the K1 toolhead. Physical testing is pending.
+
+[Start with the RC3 build guide](../Release/Trident-R2-K1-8H/README.md) · [Assembly manual in Chinese](../Release/Trident-R2-K1-8H/output/pdf/CX36-Build-Guide.pdf) · [Y axis at docking position](../Release/Trident-R2-K1-8H/CAD/CX36-Y380-at-dock.step.zip) · [Assembly STEP](../Release/Trident-R2-K1-8H/CAD/CX36-Trident-R2-300.step.zip) · [Parts list](../Release/Trident-R2-K1-8H/lists/purchase.csv) · [Verification](../Release/Trident-R2-K1-8H/VALIDATION.md)
+
+<img src="../Release/Trident-R2-K1-8H/images/whole.jpg" alt="Trident R2 with eight wired front docks, shown without the top spool cabinet" width="590">
+
+The prototype targets 300 × 300 × 250 mm. The 460 × 460 × 500 mm frame keeps one front post per side. Two 380 mm MGN9H rails provide Y travel. Custom front idlers support a 380 mm 2020 extrusion with eight wired docks. The Y beams sit 20 mm higher than stock, with a 350 mm rear center post. Check the rail ends and the revised Y switch before powering the motors. Use carriage A once per machine. The 1020 variant uses carriage B. Check two adjacent docks before making all eight. Physical validation is pending. Use the release-specific dimensions and macros for this build.
 
 > This repository is a fork of [cx330-TXY/CxChanger](https://github.com/cx330-TXY/CxChanger) (original CxChanger author: [cx330-TXY](https://github.com/cx330-TXY)), maintained by [cuihuir](https://github.com/cuihuir/CxChanger). It collects several improved designs shared by community members for easier selection and use. Integration was done with the authors' consent. See [Credits & License](#credits--license).
 
@@ -23,7 +37,7 @@ Version history: **5.1 → 5.5 → 6.11 → K1**. Versions 6.11 and earlier are 
 | Extruder gear set | One Creality K1 gear (black extruder wheel, left gear) + HGX extruder gear set | `BOM/热端换色零件BOM.md` → “1.1 K1 extruder CNC parts and core parts” |
 | Gear support | U-type bearing (ID 3, OD 10, thickness 4, groove width 2.0×0.5 mm) as the right idler wheel | same as above |
 | K1 toolhead assembly | K1 extruder gear + latch test toolhead (Voron 小螃蟹 CAN version) | [`../CAD/k1挤出齿轮+锁扣测试打印头装配体（适配voron小螃蟹can版）.STEP`](../CAD/k1挤出齿轮+锁扣测试打印头装配体（适配voron小螃蟹can版）.STEP) |
-| K1 extruder CNC parts | For Trident, JLC-compatible: top magnet mounting plate, 2010 dock shuttle panels A/B, K1 backplate | [`../Base/三叉戟/k1挤出机cnc零件（适配三叉戟，嘉立创可过）/`](../Base/三叉戟/k1挤出机cnc零件（适配三叉戟，嘉立创可过）/) |
+| K1 extruder CNC parts | For Trident, JLC-compatible: top magnet mounting plate, carriage A (2020) or B (1020), K1 backplate | [`../Base/三叉戟/k1挤出机cnc零件（适配三叉戟，嘉立创可过）/`](../Base/三叉戟/k1挤出机cnc零件（适配三叉戟，嘉立创可过）/) |
 | Spool holder | 8-slot spool holder update | [`../CAD/8位料盘支架更新.stp`](../CAD/8位料盘支架更新.stp) |
 
 <img src="../img/manual/04-compound-gear.png" alt="Compound gear and drive shaft" width="720">
@@ -44,7 +58,7 @@ Version history: **5.1 → 5.5 → 6.11 → K1**. Versions 6.11 and earlier are 
 | Original CxChanger firmware configs and docs (forked from [cx330-TXY/CxChanger](https://github.com/cx330-TXY/CxChanger)) | Original author [cx330-TXY](https://github.com/cx330-TXY) | Base | `klipper/`, `EN-translation/` |
 | K1 extruder (1× K1 gear + HGX gear set) + K1 toolhead / CNC parts | Compiled by 火星的水 in the group; BOM edited by 火星的水 | Current recommended | `CAD/`, [`../Base/三叉戟/`](../Base/三叉戟/), `BOM/` |
 | 6.11 and earlier (5.1 / 5.5 / 6.11, HGX gear set only) | Original repo & community share | Outdated, reference only | `CAD/old/`, `BOM/old/`, `EN-translation/old/` |
-| Trident R2 · K1 · 8-hotend release draft (300×300×300) | Compiled in this repo | RC, pending validation | [`Release/Trident-R2-K1-8H/`](../Release/Trident-R2-K1-8H/) |
+| Trident R2 · K1 · 8 hotends (300×300×250 target) | Full assembly, STL, CNC, BOM and setup | RC3, pending physical tests | [`Release/Trident-R2-K1-8H/`](../Release/Trident-R2-K1-8H/) |
 | Trident R2 CNC parts collection (tensioner, AB motor mounts, X axis, Z motor mounts, 3Z bed mounts, K1 toolhead, CAN/duct brackets) | Community share (JLC-ready) | Available | [`../Base/三叉戟/三叉戟R2 CNC件合集/`](../Base/三叉戟/三叉戟R2%20CNC件合集/) |
 | Voron 2.4 dedicated parts / dock | BOM sections only (no dedicated CAD in repo) | Reference | `BOM/`, [`../Base/2.4/`](../Base/2.4/) |
 | K1 contact dock | 仁泉 | Author share | [`../mod/K1触点停靠坞-by 仁泉/`](../mod/K1触点停靠坞-by%20仁泉/) |
@@ -68,7 +82,7 @@ Version history: **5.1 → 5.5 → 6.11 → K1**. Versions 6.11 and earlier are 
 │   ├── 8位料盘支架更新.stp
 │   └── old/                      # Legacy CAD: 6.11 toolhead/dock, 5.1 single parts (outdated)
 │       └── 拼版（5.5和5.1版本）/   # Legacy 5.1 single-part STEPs (backplate, PB1 cover, PB2 arm)
-├── STL/                          # Reserved for directly printable STL/3MF files (none yet; see README there)
+├── STL/                          # Links to the release-specific printable parts
 ├── BOM/                          # BOM primary docs (Markdown)
 │   ├── 热端换色零件BOM.md         # Current BOM (edit this file directly)
 │   └── old/                      # Legacy BOMs: 5.5 version, original Excel archive
@@ -131,11 +145,13 @@ Multi-color print samples (the original `img/` photos were renamed by date and c
 
 <p align="center"><sub>Magnets and locating pins for the Maxwell coupling (source: assembly guide page 7)</sub></p>
 
-## Hardware and software requirements
+## General hardware and software requirements
+
+For the Trident R2 300 build, follow the [RC3 electrical guide](../Release/Trident-R2-K1-8H/ELECTRICAL.md). It covers two controllers, manual nozzle offsets and one cooling fan per dock. The general examples below use other hardware and coordinates.
 
 ### Hardware
 
-- **Printer**: In principle, any machine whose print head can move in XY is supported (e.g., Voron 2.4, Voron Trident, BigFish TT, etc.). This open-source project only provides the print head and basic dock designs; you will need to adapt the aluminum extrusion mounting for the dock and make other compatibility modifications for your machine. The latest K1 extruder CNC parts, Trident R2 CNC parts, K1 toolhead, X-axis and Z-motor parts are collected under `Base/三叉戟/`; 2.4 currently has BOM parts lists only, see `Base/2.4/README.md`.
+- **Printer**: In principle, any machine whose print head can move in XY is supported (e.g., Voron 2.4, Voron Trident, BigFish TT, etc.). For other machine sizes, adapt the frame, mounting beam and travel limits. The latest K1 extruder CNC parts, Trident R2 CNC parts, K1 toolhead, X-axis and Z-motor parts are collected under `Base/三叉戟/`; 2.4 currently has BOM parts lists only, see `Base/2.4/README.md`.
 - **Main board**: Since wired heating is used, each hotend module has its own heater and thermistor. Spare ports on the main board can be used to add a small number of hotend modules. To add more, build an [expansion board](https://oshwhub.com/rayzark/project_qxihkkhj) to increase the number of heater and thermistor ports.
 
 ### Software

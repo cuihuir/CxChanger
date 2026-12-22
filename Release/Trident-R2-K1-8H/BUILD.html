@@ -1,0 +1,526 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><title>CxChanger · Trident R2 300 · CX36 整机装配手册</title><style>*{box-sizing:border-box}html,body{margin:0;background:#dde4e8;color:#1b3440;font-family:'Noto Sans CJK SC','Microsoft YaHei',sans-serif}section{padding:0 16mm;position:relative;margin:22px auto;background:#fff;width:210mm;height:297mm;break-after:page;overflow:hidden}section:last-of-type{break-after:avoid}header,footer{font-size:13px;color:#536a74;position:absolute;left:16mm;right:16mm;letter-spacing:.6px}header{top:10mm;padding-bottom:10px;border-bottom:1.5px solid #d1ddde}footer{bottom:9mm;padding-top:8px;border-top:1px solid #d1ddde}header strong{font-size:16px;color:#c8461f}span{float:right}article{padding-top:24mm;font-size:16px;line-height:1.63}h1{font-size:1.93em;color:#163444;margin:0 0 .52em;line-height:1.3}h2{font-size:1.25em;color:#116a66;margin:1em 0 .38em}p,ul,ol{margin:.62em 0}ul,ol{padding-left:1.36em}li{padding-left:.18em;margin:.39em 0}li::marker{color:#c8461f;font-weight:bold}.photo{display:block;margin:14px auto;width:100%;max-width:100%;object-fit:contain;background:#f4f7f9}a{text-decoration:none;color:#106965}table{border-collapse:collapse;width:100%;font-size:.9em;line-height:1.47;margin:.8em 0}th,td{padding:.43em .55em;border-bottom:1px solid #dde4e8;text-align:left}th,table tr:first-child th{color:#fff;background:#254351;font-weight:600;white-space:nowrap}tr:nth-child(even){background:#f2f6f7}td:first-child{min-width:4em}td:last-child{min-width:5em}#p16 td:last-child{min-width:8em}code{font-size:.89em;color:#295460;overflow-wrap:anywhere}pre{font-size:1em;line-height:1.4;padding:12px 15px;background:#edf3f5;border-left:3px solid #c5491e;white-space:pre-wrap}pre code{font-family:'DejaVu Sans Mono','Noto Sans CJK SC',monospace;font-size:.86em}p.lead{color:#365e69;border-left:3px solid #c5491e;padding-left:14px}.toc{display:grid;grid-template-columns:1fr 1fr;gap:.3em 1.6em;margin:1.2em 0}.toc a{padding:.36em 0;border-bottom:1px solid #d1ddde;color:#254351}.toc strong{color:#c5491e;margin-right:1em}#p16 table:last-child tr{height:2.45em}@media screen{section{height:auto;min-height:297mm;padding-bottom:23mm;overflow:visible}}@page{size:A4;margin:0}@media print{body,html{background:white}section{margin:0;print-color-adjust:exact;-webkit-print-color-adjust:exact}}</style></head><body><section id="p1"><header><strong>CxChanger</strong>　 /　 TRIDENT R2 300<span>建造手册    /    2026.12</span></header><article style="font-size: 18.2px;"><h1>Trident R2 300　八热端装配指南</h1><img src="images/cover.jpg" style="height:428px" class="photo"><p><strong>工程样机 · 尚未通过实机验证。</strong> 一套 K1 挤出机构借助 XY 运动取放八个有线热端，各路独立供料、加热和测温。先完成相邻两坞冷试，再决定批量加工。</p><div class="toc"><a href="#p2"><strong>02</strong> 选型、采购与下料</a><a href="#p3"><strong>03</strong> 加工件与单机用量</a><a href="#p4"><strong>04</strong> 打印与冷态样件</a><a href="#p5"><strong>05</strong> 机框与 Z 支承</a><a href="#p7"><strong>07</strong> 龙门与打印头</a><a href="#p9"><strong>09</strong> 停靠坞及孔位</a><a href="#p11"><strong>11</strong> 底舱与料仓</a><a href="#p12"><strong>12</strong> 电气与试车</a><a href="#p15"><strong>15</strong> 检查与验收</a><a href="#p17"><strong>17</strong> 版本与来源</a></div></article><footer>工程样机　/　CX36　·　RC3　　尺寸单位 mm<span>01　/　17</span></footer></section><section id="p2"><header><strong>CxChanger</strong>　 /　 TRIDENT R2 300<span>01　/　备料</span></header><article style="font-size:16px"><h1>整机边界与型材下料</h1><table>
+<thead>
+<tr>
+<th>项目</th>
+<th>本版选型</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>打印空间目标</td>
+<td>300 × 300 × 250 mm，最终以实测安全范围为准</td>
+</tr>
+<tr>
+<td>机框</td>
+<td>460 × 460 × 500 mm，不含机脚、料架与外设。装料仓后 CAD 总高约 1,037 mm，另留开盖和走线空间</td>
+</tr>
+<tr>
+<td>运动</td>
+<td>CoreXY，X 用 MGN12H 350，Y 用两条 MGN9H 380，三 Z 用 MGN9H 300 和 TR8×4</td>
+</tr>
+<tr>
+<td>前置坞</td>
+<td>CX36 单联坞 ×8，中心距 36 mm，长 380 的 2020 横梁配一件滑车 A。1020 横梁选滑车 B，需重做尺寸核对</td>
+</tr>
+<tr>
+<td>电控参考</td>
+<td>两块非 Pro Octopus V1.1，八组独立加热与测温，一台 E 电机。试车宏默认锁定</td>
+</tr>
+</tbody>
+</table>
+<p><strong>每侧一根前柱。</strong> 前柱背面装 Z 导轨，内侧装 J01 张紧器座，两个座直接支承 F23 坞梁。Y 导轨装在原长 420 的承梁下，前端距梁端 5 mm。承梁比原厂位置高 20 mm，沿用已钻孔机架时需另开工具孔。坞前风扇板超出前柱外表面约 18.3 mm，前门需另留空间。</p>
+<p>以打印区前沿为 Y0，停靠入口在 Y−22，后侧 Z 对刀点在 Y306.4。两点相距 328.4 mm。计入滑块端盖螺钉，入坞时前方余量约 3.17 mm，对刀时后方约 7.77 mm。先核对<a href="images/columns.jpg">安装图</a>和<a href="lists/y-travel.csv">行程表</a>，限位须按实机设定。</p><p><a href="lists/extrusions.csv">2020 长度、数量、攻牙与过孔表</a>列出 26 根，净长 10,022 mm，含上置料架 6 根。采购量另加锯缝和修整量。选择槽 5、端芯可攻 M5 的同截面型材。</p>
+<table>
+<thead>
+<tr>
+<th>组别</th>
+<th>下料 mm</th>
+<th>用途</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>F10–16</td>
+<td>500 ×4、420 ×10</td>
+<td>四角、上下框、Y 承梁</td>
+</tr>
+<tr>
+<td>F18–20</td>
+<td>350 ×1、290 ×1、380 ×1</td>
+<td>后 Z 柱、AB 横撑、X 梁</td>
+</tr>
+<tr>
+<td>F21–22</td>
+<td>420 ×1、282 ×1</td>
+<td>热床 T 形支架</td>
+</tr>
+<tr>
+<td>F23</td>
+<td>380 ×1</td>
+<td>2020 停靠梁，两端攻 M5</td>
+</tr>
+<tr>
+<td>F25–26</td>
+<td>200 ×4、460 ×2</td>
+<td>料架柱、桥梁</td>
+</tr>
+</tbody>
+</table>
+<p><strong>另购两根 380 mm MGN9H 导轨</strong>，每根含一只 H 滑块。F13 是长 420 的 2020 承梁。F20、F23 是两根长 380 的型材，只有 F23 需端芯攻牙。X 轨用 MGN12H 350，三条 Z 轨用 MGN9H 300。</p><p>采购表位于 <strong>lists/purchase.csv</strong>。原厂紧固件和线材含备量，同规格分组用量相加，套件已含的物料先冲减。</p></article><footer>工程样机　/　CX36　·　RC3　　尺寸单位 mm<span>02　/　17</span></footer></section><section id="p3"><header><strong>CxChanger</strong>　 /　 TRIDENT R2 300<span>01　/　备料</span></header><article style="font-size: 15.4px;"><h1>加工件与八头用量</h1><table>
+<thead>
+<tr>
+<th>文件及用量</th>
+<th>选材和检查</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="CNC/K01-Backplate.step">K01 背板</a>、<a href="CNC/K02-Magnet-bridge.step">K02 磁铁板</a>、<a href="CNC/K03-Carriage-A.step">K03 滑车 A</a> 各 1</td>
+<td>6061-T6 铝合金。滑车厚 5，安装于 X 滑块。A / B 按坞梁规格选一件</td>
+</tr>
+<tr>
+<td><a href="CNC/K04-Duct-mount.step">K04 风道座</a>、<a href="CNC/K05-CAN-mount.step">K05 板架</a> 各 1</td>
+<td>按实际风扇、探头与小螃蟹板壳孔距复核</td>
+</tr>
+<tr>
+<td><a href="CNC/K06-4020-clearance.step">K06 风扇壳避让</a>、<a href="CNC/H01-Arm.step">H01 摆臂</a></td>
+<td>前者是外购件修配参考，后者为打印源件。均不另下 CNC 单</td>
+</tr>
+<tr>
+<td><a href="CNC/D01-CX36.step">D01 独立坞体</a> ×8</td>
+<td>铝件，保留挂钩槽和托嘴，先加工一对。安装孔 Ø3.4，沉孔 Ø6.3</td>
+</tr>
+<tr>
+<td><a href="CNC/D02-Fan3010.step">D02 风扇板</a> ×8</td>
+<td>3 mm 铝，32 × 48，风口 Ø26。可编辑 <a href="CNC/D02-Fan3010.sc">SolidCraft 参数源</a></td>
+</tr>
+<tr>
+<td><a href="CNC/D03-Cam.step">D03 拨销</a> ×8</td>
+<td>光滑耐磨钢销 Ø5，总长 15，含半球，埋入 1。底孔 Ø2.5 深 8，攻 M3，背面螺钉啮合约 5</td>
+</tr>
+<tr>
+<td><a href="CNC/J01-Post-idler.step">J01 内侧张紧器座</a> ×2</td>
+<td>6061-T6，20 × 32 × 58。两件同形，翻转安装。校正滑槽、两对横孔和 Ø4.8 防转销盲孔</td>
+</tr>
+<tr>
+<td><a href="CNC/J02-U-fork.step">J02 U 形件</a> ×2</td>
+<td>15 × 20 × 18。开口 12.5，前壁 Ø2.5 攻 M3，耳板同轴孔 Ø5。按本版加工，原有铆螺母版孔径不同</td>
+</tr>
+<tr>
+<td><a href="CNC/J03-Y-switch.step">J03 后限位座</a> ×1</td>
+<td>打印件源模型，按打印表制作。保留原固定点，开关前移 7</td>
+</tr>
+<tr>
+<td><a href="CNC/F01-Deck-300.dxf">F01</a>、<a href="CNC/F02-Bottom-300.dxf">F02</a> 各 1</td>
+<td>原厂 300 隔板与底板，3 mm 阻燃绝缘板，保留电机和走线空间</td>
+</tr>
+<tr>
+<td><a href="CNC/F05-Spool-shelf.dxf">F05 料仓底托</a> ×1</td>
+<td>5 mm 铝，380 × 460。中孔护边，固定料仓，检查满载挠度与抗倾覆</td>
+</tr>
+</tbody>
+</table>
+<p>STEP 里的圆柱面不表示已建螺纹。以安装件为基准标注攻牙、通孔、压配孔，禁止把所有 Ø2.5 孔统一攻丝。CNC 首件先用实物检查配合、底孔深度、沉头和薄壁。F01 为 419 × 419，F02 为 419.2 × 419.2。F01/F02 使用上游坐标，CAM 中按毫米读取封闭轮廓，不按图纸原点定位。</p><h2>八头的数量关系</h2><ul>
+<li>整台共用一只 K1 主动轮、一组 HGX 减速齿轮、一只 3×10×4 U 型轮、一个 4020 离心风扇。两个 2510 分别冷却工作热端和头板。</li>
+<li>每个 T 模块用一套热端、T01/T02 各一、圆头销 3、锁销 1、磁铁 3、M3×22 和六角螺母各 2、磁性半圆头 M3×12 和方螺母各 2、M2×8 线夹螺钉 2。</li>
+<li>每个 D 坞用 D01/D02/D03 各一、3010 一只、磁铁 1、托嘴垫 1、M3×8 和槽螺母各 3、M3×16 和螺母各 4、M3×10 低头背锁 1。整机 Ø6×4 磁铁共 <strong>39</strong> 颗，含打印头 3 和板壳 4。</li>
+<li>料仓按<a href="lists/spool.csv">明细</a>和 <a href="Spool/R00-Cabinet.stp">R00 装配</a>准备。滚轮 16、696ZZ 轴承 32、Ø6 轴 8。另备窗片、密封条、铰轴及八路管接头。</li>
+</ul>
+<p>发热部位只使用已知耐温等级的磁体、胶和硅胶。N52 表示磁性能，需另外核对允许工作温度。</p></article><footer>工程样机　/　CX36　·　RC3　　尺寸单位 mm<span>03　/　17</span></footer></section><section id="p4"><header><strong>CxChanger</strong>　 /　 TRIDENT R2 300<span>01　/　备料</span></header><article style="font-size: 16.4px;"><h1>先试装相邻两坞</h1><ol>
+<li>先打 <a href="STL/FIT-J01-Post-idler_x2.stl">J01</a> 和 <a href="STL/FIT-J02-U-fork_x2.stl">J02</a> 的 FIT 件各两只，检查柱槽、坞梁、轴承和导轨端部。取 <a href="STL/">STL</a> 内的 <code>FIT-K01</code> 至 <code>FIT-K05</code> 各 1 份，<code>FIT-D01</code>、<code>FIT-D02</code> 各 2 份。后两种文件名的 x1 表示单座样件。只做尺寸和冷态手推试验，禁止代替加工件带电加热。</li>
+<li>打 H01 至 H05 各 1、T01 和 T02 各 2。放入实际滑块、皮带、齿轮、插销和螺钉，检查摆臂回弹、三点贴合、挂钩和相邻坞间隙。</li>
+<li>留下合格首件，补齐至下表数量。用<a href="lists/mesh-check.csv">网格检查表</a>核对包围尺寸和体积方向，切片后逐层确认孔口、薄壁及桥接。</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>文件</th>
+<th style="text-align: right;">全机数量</th>
+<th>摆放建议</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="STL/H01-Arm_x1.stl">H01 摆臂</a></td>
+<td style="text-align: right;">1</td>
+<td>大平面贴床，锁销孔留修整余量，支撑避开 U 轮槽</td>
+</tr>
+<tr>
+<td><a href="STL/H02-Cover-L_x1.stl">H02 左盖</a>、<a href="STL/H03-Cover-R_x1.stl">H03 右盖</a></td>
+<td style="text-align: right;">各 1</td>
+<td>平背贴床，检查销孔中心距</td>
+</tr>
+<tr>
+<td><a href="STL/H04-Thrust-spacer_x1.stl">H04 垫圈</a></td>
+<td style="text-align: right;">1</td>
+<td>平放，厚 2.4，检查象脚</td>
+</tr>
+<tr>
+<td><a href="STL/H05-Duct_x1.stl">H05 风道</a></td>
+<td style="text-align: right;">1</td>
+<td>让两侧出风口畅通，内壁不留封闭支撑</td>
+</tr>
+<tr>
+<td><a href="STL/T01-Carrier_x8.stl">T01 载体</a>、<a href="STL/T02-Cable-clamp_x8.stl">T02 线夹</a></td>
+<td style="text-align: right;">各 8</td>
+<td>同一方向和批次打印，清通线槽，配对编号</td>
+</tr>
+</tbody>
+</table>
+<p>本版 K1 和热端共 <strong>21 件</strong>。ABS 或 ASA 起步参数为 0.4 喷嘴、0.2 层高、4 周壁、上下各 5 层、40% 填充。小垫圈实心。片材收缩按试片校正。冷区载体超温或发生蠕变时停止热测。</p><h2>原厂件与八位料仓</h2><ul>
+<li>解压 <a href="Voron-R2-selected.zip">Voron-R2-selected.zip</a>。75 个 STL 文件合计 119 份，包含 7 份工装。多实体文件按整版计份。使用普通右 XY 饰板、两孔 Z 拖链端和滤波电源入口。前后和两侧裙边均选 300。</li>
+<li>单独用 ABS 或 ASA 打印 <a href="STL/J03-Y-switch_x1.stl">J03 右后 Y 微动座</a> 一件，平底朝下，检查 M5 固定孔及开关小孔。前端 J01、J02 正式件用金属。原厂 140 mm 钻模和 110 mm 定距块不适合本版 Y 梁高度。</li>
+<li><a href="Spool/">料仓</a>含 13 种 STL，共 30 件。四片仓体、四片盖、滚轮和附件按<a href="lists/spool.csv">数量表</a>打印。左右以前方拉手朝向操作者为准。先做一个滚轮与两个轴承试配。大件注意翘曲，窗片和轴件见 <a href="Spool/R00-Cabinet.stp">R00</a>。</li>
+</ul></article><footer>工程样机　/　CX36　·　RC3　　尺寸单位 mm<span>04　/　17</span></footer></section><section id="p5"><header><strong>CxChanger</strong>　 /　 TRIDENT R2 300<span>02　/　装配</span></header><article style="font-size: 18.2px;"><h1>底框和前 Z 支承</h1><p class="lead">以打印区前左角为原点，面对机前时 X 向右、Y 向后，CAD 的 Z 向上，工作喷嘴尖为 Z0。Klipper 正 Z 行程对应床下降。</p><img src="images/columns.jpg" style="height:421px" class="photo"><ol>
+<li>参照原厂第 18 页起组装 460 × 460 × 500 外框。四根 F10 角柱中心 X −70、370，Y −30.8、409.2。上下框梁中心 Z 179、−301。两根前柱背面直接装 Z 轨，前底横梁同时安装 Z 电机座。</li>
+<li>F13 两根 Y 承梁各长 420，中心 Z 69，距框顶 120。原厂角柱的工具孔在距底 360 处。本版从底面量至 380，沿 Y 补开 Ø7.35 工具孔，钻前拆出型材并检查槽内螺母。后中柱 F18 仍在 X 150，长度由 330 改为 350，顶端接 F19。</li>
+<li>校正三面方正度、两侧梁高和对角线。预装两根前柱内侧的 M5 槽螺母，每侧两颗，中心 Z 46、92。按原厂 300 图装 F01 隔板和 F02 底板。</li>
+</ol></article><footer>工程样机　/　CX36　·　RC3　　尺寸单位 mm<span>05　/　17</span></footer></section><section id="p6"><header><strong>CxChanger</strong>　 /　 TRIDENT R2 300<span>02　/　装配</span></header><article style="font-size:17px"><h1>三点 Z 轴与热床</h1><p class="lead">全程断电，支好床，避免失电滑落。装机顺序参照原厂 R2 手册，机框、导轨、打印头和坞梁尺寸按本版。</p><img src="images/bed.jpg" style="height:420px" class="photo"><p>按原厂第 69–110、173–195 页装三组 Z，后组居中。三条 300 导轨底端 Z −286、顶端 Z 14。先夹正再逐步锁紧。两条前丝杆中心约为 (−38, 5.2)、(338, 5.2)，后丝杆为 (150, 377.2)。使用 TR8×4 丝杆及同导程螺母。</p>
+<ul>
+<li>先将床横梁 F21 的中心孔对准 F22 端芯，横梁中心 Y 40，脊梁从 Y 50 向后装。装球面轴承，保持三点浮动。床板支承中心为 (5, 40)、(295, 40)、(150, 295)。</li>
+<li>304 方床边界为 X、Y 均 −2 到 302。按原厂 300 图纸复核孔位。模型自上而下是 0.75 弹簧钢、1.5 磁贴、6.35 铝板和 3.5 加热垫。板厚变化会改变有效 Z 与对刀高度。</li>
+<li>机械 Z 触发杆位于床后缘，CAD 中心约 (169.58, 306.40)。装好基准热端后手动对准，确认喷嘴先触发开关，风道、探头和床板不相撞。触发杆按实测截长。</li>
+<li>检查三组丝杆与导轨平行。缓慢转动丝杆走完全程，确认滑块不脱轨，床线和拖链无拉扯，底部不压电机座。测完再写 Z 上限。</li>
+</ul></article><footer>工程样机　/　CX36　·　RC3　　尺寸单位 mm<span>06　/　17</span></footer></section><section id="p7"><header><strong>CxChanger</strong>　 /　 TRIDENT R2 300<span>02　/　装配</span></header><article style="font-size: 15px;"><h1>龙门、皮带与滑车 A</h1><p class="lead">2020 前置坞梁，整机只用一件滑车 A。J01、J02 各做两件，右后另装 J03。</p><p>先把滑块装到轨上，装好临时防脱挡块。两根 <strong>MGN9H 380</strong> 倒装在 F13 下，前端距梁前端 <strong>5</strong>，后端距梁后端 <strong>35</strong>。每轨 19 孔、节距 20，首末孔距端面 10。先找正一侧，再用 X 梁校平行。轨尾与后座名义相隔 1，实测有顶碰先查基准和下料长度。</p>
+<ul>
+<li>按原厂第 31、51、121–140 页装 AB 座及 XY 接头，F19 中心 Y 405.2、Z 69。前张紧器改按第 5 节装配。右后用 <a href="STL/J03-Y-switch_x1.stl">J03</a> 固定 D2F-L。保留后端 M5×16 固定孔，开关相对原位向机前移 7，装后检查触杆回弹。X 采用驱动器无感归零。</li>
+<li>对照<a href="lists/y-travel.csv">行程表</a>，断电推至 Y−22、0、300、306.4，分别记录接头净空、轨端余量和开关状态。CAD 中约 Y308.7 首次接触拨杆，约 Y311.6 端盖螺钉就会碰到座体。务必确认在撞座前可靠触发并留出制动距离，禁止驱动到硬碰位置试探。</li>
+<li>F20 两端 X −40 至 340，MGN12H 350 居中，X −25 至 325。喷嘴轴到 X 导轨安装面沿 Y 相差 35.7。手推时用临时限位保护滑块，尤其是右端归零区。</li>
+<li>两条 6 mm GT2 带从同卷等长截取约 2.2 m，按第 151–161 页的路线一上一下绕回 K03。模型组 18 表示平带走向，省略齿形和折回尾。张紧器先留回调量，锁定带端、校正龙门后再裁余带。</li>
+<li>K03 装在滑块与 K01 之间，齿槽对准两层皮带。插入带后检查两侧是否夹边。模型带边与槽口有约 0.04–0.05 的重合，先用真实皮带试装，确认自由运行且带端拉不脱再张紧。</li>
+<li>K03 上两孔用沉头螺钉，下两孔穿背板。以下长度来自单层滑车堆叠。依实物量沉孔到安装面的深度、滑块有效牙长和孔底余量，再修整螺钉。禁止顶入滚道。</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>总装标号</th>
+<th>喷嘴正视位置</th>
+<th>名义规格</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>K141、K160</td>
+<td>X ±10，Z 79</td>
+<td>M3 沉头总长 7</td>
+</tr>
+<tr>
+<td>K158、K122</td>
+<td>X −10、+10，Z 59</td>
+<td>M3 杯头杆长分别 11、23</td>
+</tr>
+<tr>
+<td>K142、K159、K175</td>
+<td>X −16.4、+8.9、+16.4，Z 69</td>
+<td>背板到滑车的 M3 杯头分别 7、7、6</td>
+</tr>
+</tbody>
+</table><h2>下单前复核</h2><table><tbody><tr><th>编号</th><th>2020槽5位置</th><th>长度mm</th><th>数量</th><th>M5攻牙端</th><th>过工具孔Ø7.35mm或备注</th></tr><tr><td>F10</td><td>四角立柱</td><td>500</td><td>4</td><td>无</td><td>距底10、490沿X和Y，380沿Y</td></tr><tr><td>F13</td><td>左右Y导轨梁</td><td>420</td><td>2</td><td>两端</td><td>Y 轨倒装，轨前端距梁前端 5</td></tr><tr><td>F19</td><td>AB横撑</td><td>290</td><td>1</td><td>无</td><td>无</td></tr><tr><td>F20</td><td>X梁</td><td>380</td><td>1</td><td>无</td><td>无</td></tr><tr><td>F23</td><td>坞梁</td><td>380</td><td>1</td><td>两端</td><td>M5 有效牙深≥10，底槽配防转销</td></tr></tbody></table></article><footer>工程样机　/　CX36　·　RC3　　尺寸单位 mm<span>07　/　17</span></footer></section><section id="p8"><header><strong>CxChanger</strong>　 /　 TRIDENT R2 300<span>02　/　装配</span></header><article style="font-size:17px"><h1>K1 挤出机构和基准模块</h1><p class="lead">装配图展示热端装入后的相对位置。各颜色仅供识别，紧固件按实际堆叠选长。</p><img src="images/k1.jpg" style="height:397px" class="photo"><ol>
+<li>在 K01 装 Ø1.5×5 定位销三对，预排磁极，再装 K02。H02/H03 盖板与减速组先干装。K1 黑轮为主动轮，U 轮装入 H01 的 Ø3×16 轴上，槽对准耗材中心。H04 垫圈装在主动轮轴承侧。</li>
+<li>用 Ø3×24 作摆臂轴，装压簧、调节螺钉、3×7×3 滚轮及垫片。装 Ø3×16 锁扣横销。本版 H01 横销孔向机前移了 0.20，配原 Ø1.5×10 模块锁销。手压滚轮应能解锁，松手完全复位。</li>
+<li>装 K04、4020、H05、2510 及 K05。K06 给出 4020 外壳靠滑块一侧的避让参考。以喷嘴为基准，切削包络 X ±5、Y 32 至 33.4、Z 55.25 至 57.25。先比对外壳壁厚和叶轮，若会破壁或削弱固定点，换用合适外形的风扇。转子全周不得擦壳。</li>
+<li>将热端装进 T01，两颗 M3×22 横穿，装锁销、三颗圆头销、三颗 Ø6×4 磁铁。调两颗半圆头挂钩螺钉至同高，用方螺母锁定。压上 T02 线夹，套管承担拉力，热敏细线不受拉。完成一次手动装卸后再复制其余七只。</li>
+</ol></article><footer>工程样机　/　CX36　·　RC3　　尺寸单位 mm<span>08　/　17</span></footer></section><section id="p9"><header><strong>CxChanger</strong>　 /　 TRIDENT R2 300<span>02　/　装配</span></header><article style="font-size: 15.2px;"><h1>前置停靠梁和单联坞</h1><p class="lead">先确定梁的水平度，再把八个工作位映射到同一个机床坐标系。</p><img src="images/dock.jpg" style="height:405px" class="photo"><ol>
+<li>把两只 F695 装进每件 J02，法兰朝外。沿 Ø5×18 轴依次穿两片 1 mm 垫片、轴承、0.5 mm 垫片、轴承、两片 1 mm 垫片。用实物复核 12.5 槽宽、轴向间隙和销轴防脱。右侧轴心高 Z 74.05，左侧将同组零件绕 Y 轴翻转 180°，轴心高 Z 63.95。</li>
+<li>J02 从 J01 后侧推入。M3×16 从正面穿入并旋进 J02，初装轮轴 Y −25.3。螺钉末端不得伸入皮带包络。带背贴轴承，检查 F695 挡边、槽口和皮带两边的间隙。先手推全程，再逐步张紧。</li>
+<li>两件 J01 分别贴前柱内侧，座中心 Z 69。F23 长 380，放在两座之间，中心 Y −46.05、Z 53，左端 X −40。先把 Ø4.8×10 销插入各座下方盲孔 6，露出 4 对准横梁下槽。两端各用 M5×30 锁入端芯，再用每侧两颗 M5×25 固定到前柱。试装时核实槽深与螺纹啮合。</li>
+<li>D01 在靠床一面，D02 在靠机前一面。按<a href="lists/stations.csv">八站表</a>从同一个梁左端逐站量，禁止逐站累积间距。D01 槽内横装 Ø6×4 磁铁，先试极性。D03 从正面装入定位台，背锁后从座面到球顶应为 14，中心高 Z 65.75。</li>
+<li>D02 上孔固定于前槽，3010 风扇位于板与热端间，风口中心 Z 26、孔距 24。出风朝散热片。按实际托嘴间隙选耐温垫，挂稳后喷嘴不得被顶斜。检查单点紧固的 D01 受侧推是否转动，出现偏转先改固定再扩仓。</li>
+<li>先试中间相邻两站，再做最左、最右。热端落座后两颗挂钩都承重，磁铁辅助保持。用塞尺检查相邻模块、螺钉、拨销、风扇和线束，每站紧固后复量。</li>
+</ol>
+</article><footer>工程样机　/　CX36　·　RC3　　尺寸单位 mm<span>09　/　17</span></footer></section><section id="p10"><header><strong>CxChanger</strong>　 /　 TRIDENT R2 300<span>02　/　装配</span></header><article style="font-size:15px"><h1>八站定位和换头路径</h1><img src="images/layout.jpg" style="height:417px" class="photo"><table><tbody><tr><th>工位</th><th>入口 X</th><th>停放 X</th><th>D01 孔</th><th>D02 左孔</th><th>D02 右孔</th><th>拨销 X</th></tr><tr><td>T0</td><td>276</td><td>273.2</td><td>332.65</td><td>305.2</td><td>321.2</td><td>284.15</td></tr><tr><td>T1</td><td>240</td><td>237.2</td><td>296.65</td><td>269.2</td><td>285.2</td><td>248.15</td></tr><tr><td>T2</td><td>204</td><td>201.2</td><td>260.65</td><td>233.2</td><td>249.2</td><td>212.15</td></tr><tr><td>T3</td><td>168</td><td>165.2</td><td>224.65</td><td>197.2</td><td>213.2</td><td>176.15</td></tr><tr><td>T4</td><td>132</td><td>129.2</td><td>188.65</td><td>161.2</td><td>177.2</td><td>140.15</td></tr><tr><td>T5</td><td>96</td><td>93.2</td><td>152.65</td><td>125.2</td><td>141.2</td><td>104.15</td></tr><tr><td>T6</td><td>60</td><td>57.2</td><td>116.65</td><td>89.2</td><td>105.2</td><td>68.15</td></tr><tr><td>T7</td><td>24</td><td>21.2</td><td>80.65</td><td>53.2</td><td>69.2</td><td>32.15</td></tr></tbody></table><p>表中三列孔位都从坞梁左端起量。其余 X 值采用打印区机器坐标。</p><p>入口为 (Xᵢ, Yᵢ)，名义 Xᵢ = 276 − 36i、Yᵢ = −22。<strong>放回</strong>从 (Xᵢ, 18) 直进到入口，横移 −2.8，直退到 Y −8，横移回 Xᵢ，再退到 Y 18。<strong>取头</strong>按原路倒序。先在打印区抬 Z，再去坞位。手推每段确认挂钩已过槽肩、摆臂开合和线束回弹，再写实测值。</p></article><footer>工程样机　/　CX36　·　RC3　　尺寸单位 mm<span>10　/　17</span></footer></section><section id="p11"><header><strong>CxChanger</strong>　 /　 TRIDENT R2 300<span>02　/　装配</span></header><article style="font-size: 18px;"><h1>底舱、上置料架和八路理线</h1><p class="lead">图中隐藏了料仓和上方支架。安装料架前，先在空载机框内检查全行程。</p><img src="images/whole.jpg" style="height:438px" class="photo"><p>底舱按第 211–266 页排布两根 DIN 420、主板、Pi、电源及带保护的热床回路。第二块板装在背面 DIN 460，轨中心 Z −150，按两侧和中柱三点固定并加绝缘罩。按第 270–290 页装前后及两侧 300 裙边。</p>
+<p>F25 四柱立在顶框侧梁，中心 X −70、370，Y 55、323.4。高度 200，每柱下端两侧装角码，上端固定 F26。F05 底面 Z 409，居中固定，出线槽对准料仓底部。装 <a href="Spool/R00-Cabinet.stp">R00 料仓</a> 后加防移约束，满载做倾覆和振动检查。未完成承重验证前把料仓放在独立支架上。</p>
+<p>每路独立编号，按机前从左到右 T7 至 T0 排管。每根管与对应线束并行，从出线槽到 T02 留自然弧。将模块从最远端坞带到四角，逐路观察邻管是否交叉、拉开挂钩或卷进皮带。按最长实测长度留余量，最后裁线。</p></article><footer>工程样机　/　CX36　·　RC3　　尺寸单位 mm<span>11　/　17</span></footer></section><section id="p12"><header><strong>CxChanger</strong>　 /　 TRIDENT R2 300<span>03　/　电气</span></header><article style="font-size: 13.8px;"><h1>主控、八路温控与保护</h1><p>本版给出一条可核对的接线方案。两块 <strong>BTT Octopus V1.1 非 Pro，STM32F446</strong> 分别用 USB 接上位机，主板负责运动、床和前四个热端，扩展板只管后四个热端。打印头 E 和 4020 直连主板，K05 可保留板壳与探头空间。若启用 CAN，需要按实际板卡另配 MCU 和引脚。</p><p>按<a href="https://github.com/Klipper3d/klipper/blob/v0.13.0/config/generic-bigtreetech-octopus-v1.1.cfg">Klipper v0.13.0 Octopus 引脚表</a>及板卡丝印逐路核对。<strong>Pro v1.1 的引脚不同，误套配置可能导致加热失控。</strong> 两板分支独立保护，按实际负载选线、接插件和熔断器。USB 不承担加热供电，按主板手册防止反向供电。</p>
+<table>
+<thead>
+<tr>
+<th>功能</th>
+<th>主板端口</th>
+<th>核查点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>X / Y</td>
+<td>MOTOR0 / MOTOR1</td>
+<td>X 用 TMC2209 DIAG 到 PG6，Y 用右后 D2F-L 到 PG9，Y 不插 DIAG 跳帽</td>
+</tr>
+<tr>
+<td>前左 / 后中 / 前右 Z</td>
+<td>MOTOR2 / MOTOR3 / MOTOR4</td>
+<td>每轴独立驱动，MOTOR3 使能为 !PA0，三路 rotation_distance 均为 4</td>
+</tr>
+<tr>
+<td>机械 Z 触发杆</td>
+<td>PG10 和 GND</td>
+<td>无柄常闭微动，手按后用 <code>QUERY_ENDSTOPS</code> 验证翻转</td>
+</tr>
+<tr>
+<td>K1 E 电机、模型风扇</td>
+<td>MOTOR6、FAN0 PA8</td>
+<td>电机线序按绕组实测，风扇核对 24 V 跳帽及额定电流</td>
+</tr>
+<tr>
+<td>2510 ×2、3010 ×8</td>
+<td>带保护的 24 V 分配端子</td>
+<td>常转，分别确认工作热端、板壳和八坞风向，冷却失效立即断热</td>
+</tr>
+<tr>
+<td>热床</td>
+<td>BED OUT PA1 控制 SSR，TB PF3 测温</td>
+<td>匹配 SSR 输入电压、极性及负载类别，独立温度熔断和保护接地</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>工具</th>
+<th>板</th>
+<th>加热口 / 引脚</th>
+<th>测温口 / 引脚</th>
+<th>Klipper</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>T0</td>
+<td>主</td>
+<td>HE0 / PA2</td>
+<td>T0 / PF4</td>
+<td>extruder</td>
+</tr>
+<tr>
+<td>T1</td>
+<td>主</td>
+<td>HE1 / PA3</td>
+<td>T1 / PF5</td>
+<td>extruder1</td>
+</tr>
+<tr>
+<td>T2</td>
+<td>主</td>
+<td>HE2 / PB10</td>
+<td>T2 / PF6</td>
+<td>extruder2</td>
+</tr>
+<tr>
+<td>T3</td>
+<td>主</td>
+<td>HE3 / PB11</td>
+<td>T3 / PF7</td>
+<td>extruder3</td>
+</tr>
+<tr>
+<td>T4</td>
+<td>dock</td>
+<td>HE0 / dock:PA2</td>
+<td>T0 / dock:PF4</td>
+<td>extruder4</td>
+</tr>
+<tr>
+<td>T5</td>
+<td>dock</td>
+<td>HE1 / dock:PA3</td>
+<td>T1 / dock:PF5</td>
+<td>extruder5</td>
+</tr>
+<tr>
+<td>T6</td>
+<td>dock</td>
+<td>HE2 / dock:PB10</td>
+<td>T2 / dock:PF6</td>
+<td>extruder6</td>
+</tr>
+<tr>
+<td>T7</td>
+<td>dock</td>
+<td>HE3 / dock:PB11</td>
+<td>T3 / dock:PF7</td>
+<td>extruder7</td>
+</tr>
+</tbody>
+</table>
+<p>每组加热线用两芯 0.5 mm²、温感用双绞 0.3 mm² 起选，随长度与压降复核。插件两端同号，禁止带电插拔。主板通道编号与扩展板通道编号都从 0 开始。用手温逐路核对温感，测加热片冷阻并对照额定值。24 V / 50 W 的理论电阻约 11.5 Ω。</p>
+<p>参考 LRS-200-24 的额定电流约 8.3 A。按同时工作的驱动、电控、十一个风扇和一只热端实际铭牌合计并留余量，超出就重新选电源和保护件。禁止八路同时预热。软件无法阻止控制台或切片文件直接指定其他加热器。交流热床、开关电源输入、保护地、独立断热、漏电保护和绝缘测试由具备资质的人员实施。电气验收前断开所有加热负载。</p></article><footer>工程样机　/　CX36　·　RC3　　尺寸单位 mm<span>12　/　17</span></footer></section><section id="p13"><header><strong>CxChanger</strong>　 /　 TRIDENT R2 300<span>03　/　电气</span></header><article style="font-size: 16px;"><h1>冷态首动与取放</h1><p class="lead">临时断开所有加热负载，检查急停和限位。确认喷嘴离床、机内无干涉，单步完成以下操作。</p><ol>
+<li>备份配置。以 <a href="klipper/printer-8H-snippets.cfg">printer-8H-snippets.cfg</a> 冷态部分为模板，逐段去注释、填实测值，与 <a href="klipper/toolchange-8H.cfg">toolchange-8H.cfg</a> 放在一起。模板本身全部注释。每段只能定义一次。不要同时加载仓库通用换头宏或四头校准宏。</li>
+<li>断电手推标出软限位。X 右端接头约在 X 302.5 首次接触，J03 上的右后微动拨杆约在 Y308.7 初碰。初碰、实际电气触发和停稳位置要分别记录。先断开电机电源，手推并用万用表核对通断，在 Y306.4 对刀后仍需有回零余量。严禁把约 Y311.6 的干涉点填作行程上限。X 无感灵敏度按<a href="https://www.klipper3d.org/TMC_Drivers.html#sensorless-homing">Klipper 调试方法</a>单独调，确保有可靠止挡。Y 需覆盖最前实测坞位及后侧 Z 开关。若前端余量不足，停下查干涉。</li>
+<li><code>RESTART</code> 后逐轴做 <code>STEPPER_BUZZ STEPPER=stepper_x</code> 等测试。确认限位状态、运动方向及三丝杆同步。将 T0 <strong>手动挂到头上</strong>，其余七头在坞，床离喷嘴至少 10 mm，留出安全下降量。先分别归 X、Y，确认喷嘴正对实测触发杆，再低速归 Z。空载禁止用喷嘴触发式 Z 归零。</li>
+<li>以 T0 校准 Z 端点，床三点用相同厚度量规手动找平，逐点复测。涡流探头仅预留安装位。首版关闭床网格、偏斜补偿、G92 XYZ 和其他坐标变换。把打印头停在床内安全位置。</li>
+<li>量八个入口与锁定量，填写<a href="lists/stations.csv">站位表</a>。修改宏的 <code>variable_x/y/lock</code> 三个数组。确认所有路径后才设 <code>variable_enabled: 1</code>，保持 <code>variable_hot: 0</code>。重启后再次归零并目视核对。每次重启状态都是未知，<code>CX_CONFIRM</code> 只登记已看见的真实状态。</li>
+<li>冷态示例假设 T0 已挂好。每次只发一行，观察挂钩后再继续。若失败，用急停断开运动和加热，支好床、排除卡滞，再从手动核对开始。</li>
+</ol>
+<pre><code class="language-gcode">CX_CONFIRM TOOL=0 CHECKED=YES
+_CX
+UNTOOL
+T0
+T1
+T0
+</code></pre>
+<p>空载且八头全部在坞、已经安全归零时才用 <code>CX_CONFIRM TOOL=-1 CHECKED=YES</code>。宏以 5 mm/s 进退、2 mm/s 横移，换头前抬升 5 mm，回 XY 后再恢复 Z。不足抬升量、未归零、状态未知、超限或速度倍率超过 100% 时拒绝换头。没有挂接检测开关，软件状态只表示指令已执行。</p></article><footer>工程样机　/　CX36　·　RC3　　尺寸单位 mm<span>13　/　17</span></footer></section><section id="p14"><header><strong>CxChanger</strong>　 /　 TRIDENT R2 300<span>03　/　电气</span></header><article style="font-size:17px"><h1>热测、偏移标定与试片</h1><ul>
+<li>冷测通过后接入第二块板。按传感器资料配置每个 <code>sensor_type</code>，逐路测试断线保护与温升方向。只使能正在检查的一路。按硬件商提供的初始控制参数启动整定，逐路做 <code>PID_CALIBRATE HEATER=extruder1 TARGET=200</code> 等测试，再 <code>SAVE_CONFIG</code>。每次重启后重新确认。床单独整定。上限按最低额定部件降低。</li>
+<li>全机仅 <code>[extruder]</code> 定义 E 电机。使用每电机转实际送丝长度，先核对减速比，再用标记法修正。新值 = 旧值 × 实际送丝量 ÷ 指令量。模板没有另设齿轮比。T1–T7 只定义热区，宏用 <code>ACTIVATE_EXTRUDER</code> 和 <code>SYNC_EXTRUDER_MOTION</code> 绑定同一电机。</li>
+<li>用 T0 定义零偏移，比较各头触碰同一定位点时的<strong>机器坐标</strong>。工具 i 的补偿为该坐标减 T0 坐标，写入 <code>variable_dx/dy/dz</code>。先离床验证补偿方向，再用双线十字和首层试片校正。坞坐标始终是机器坐标，不重复叠加喷嘴补偿。</li>
+<li>全部通道及电源验收后才设 <code>variable_hot: 1</code>。上电先手挂 T0、归零、核实、确认。换头时旧热端关断，取头后显式请求新的目标温度。默认不做自动退料、挤出或擦嘴。</li>
+</ul><h2>切片试样</h2><p>建立八个逻辑工具，喷嘴及耗材按实物填写，切片器偏移全部为零，使用相对挤出。换头前移到模型以外的清料区，关掉自动预热、待机温度、多路 M104/M109 和额外换头脚本。下例仅表示顺序，已完成人工确认且使用适配 210 °C 的耗材。</p>
+<pre><code class="language-gcode">M83
+T0
+CX_HEAT S=210
+; 打印 T0 试线，回清料区
+T1
+CX_HEAT S=210
+; 在清料区恢复出丝后打印 T1
+TURN_OFF_HEATERS
+UNTOOL
+</code></pre>
+<p>先做低矮两色试片。逐层确认到前坞的直线路径不会横穿高障碍，预留 5 mm 抬升量和偏移余量。中途取消、跳步、断电或挂接不明时禁止自动续打。</p></article><footer>工程样机　/　CX36　·　RC3　　尺寸单位 mm<span>14　/　17</span></footer></section><section id="p15"><header><strong>CxChanger</strong>　 /　 TRIDENT R2 300<span>04　/　验证</span></header><article style="font-size: 13.6px;"><h1>数字样机检查记录</h1><table>
+<thead>
+<tr>
+<th>检查</th>
+<th>结果及范围</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>总装</td>
+<td>STEP 回读 1,279 个对象、1,287 个实体，均通过 OpenCascade 实体有效性检查。<a href="CAD/CX36-Y380-at-dock.step.zip">Y 轴局部 STEP</a> 回读 154 个有效实体。GLB 有 35 组、2,685,184 个三角形。已检查 10 个视图、Y 滑块、T0 分解、分组显示及本地 GLB 加载</td>
+</tr>
+<tr>
+<td>单件</td>
+<td><a href="lists/all-mesh-check.csv">105 个 STL</a>均为封闭、有向正体积网格。13 个单件 STEP 各读回一个有效实体，3 张 DXF 均能拉伸为单个有效实体</td>
+</tr>
+<tr>
+<td>两根 Y 轨</td>
+<td>STEP 对象 0255、0256 都从 Y−15.8 到 364.2，每轨 19 孔，节距 20。按端盖螺钉计，Y−22 时前余量 3.17，Y306.4 时后余量 7.77。轨身与前后座未见相交</td>
+</tr>
+<tr>
+<td>行程</td>
+<td>XY 接头及 X 梁对固定组检查 Y−22 至 306 的 329 点，另查 306.4，对刀可达。右后拨杆在约 308.7 初触，约 311.6 会碰座。X 滑块与 K1 对接头查 301 点，均未报行程内干涉</td>
+</tr>
+<tr>
+<td>前张紧器</td>
+<td>右上、左下两层带分别检查。J02 相对座体在名义位置前 0.5 到后 1.0 取 16 点，未碰座。名义位置下两侧带与轴承布尔交集体积为零，带距 J01 侧壁约 0.38，距 J02 前壁约 0.63。需实测跑偏与张紧余量</td>
+</tr>
+<tr>
+<td>热床</td>
+<td>Z 0–250 每 1 mm 检查床对框、隔板、坞、停放热端和固定组。仅见导轨与滑块配合面，排除了丝杆啮合。未计算软线和动态挠度</td>
+</tr>
+<tr>
+<td>邻仓</td>
+<td>头部对邻仓 110 姿态，热端对邻仓和本仓各 69 姿态，未报相交。带头在 Y0 横扫 301 点未报碰撞。固定件和相邻停放热端的圆头销在对齐位置相距 1.82</td>
+</tr>
+<tr>
+<td>锁扣</td>
+<td>固定摆臂会与拨销相交。按弹开角 0 至 6.3° 取样校核，滚轮横向让位约 2.82 mm。退让段按摆臂保持打开检查，另见耗材与齿轮的预期接触。未计算弹簧力、回弹时序和摩擦</td>
+</tr>
+<tr>
+<td>风扇与滑车</td>
+<td>修正后 K048 风扇壳、K146 滑车与滑块主体的布尔交集体积为 0。带边与 K03 槽上下沿有约 0.04–0.05 mm 名义重叠，螺钉和底孔有螺纹配合重合</td>
+</tr>
+<tr>
+<td>宏</td>
+<td>Klipper v0.13.0 文件输出模拟通过 13 组用例，含冷态、双 MCU 逻辑通道、非零偏移、拒绝越界、前行程不足及异常坐标。模拟不连接硬件，不验证实物引脚、功率或升温</td>
+</tr>
+</tbody>
+</table>
+<p>网格检查使用离散姿态，局部接触用实体布尔复核。不能据此认定全机连续运动无干涉。重点复核 K01 原型背板、皮带夹紧、D01 单点防转、D03 背锁间隙、J01 紧固和 J03 触发、八束拖线和料架承重。</p><h2>复跑软件测试</h2><p>先从本发布目录执行 <code>python3 CAD/check_y380.py</code>，用 STEP 回读索引复核两根导轨、七个行程点、坞梁、工位及宏。该检查不执行碰撞分析。</p>
+<p>使用独立的 Klipper v0.13.0 源码副本和已装 Klippy 依赖的 Python 3.12 环境。以下命令从本发布目录执行。构建仅使用主机模拟器，不刷板。</p>
+<pre><code class="language-sh">K=/path/to/klipper-0.13.0
+cp "$K/test/configs/hostsimulator.config" "$K/.config"
+make -C "$K" olddefconfig
+make -C "$K" -j4
+python3 klipper/test_cx36.py "$K"
+</code></pre>
+<p>测试脚本使用临时目录、模拟引脚和 ADC 量程，省略 TMC UART、真实限位和加热床。不要把模拟值用于机器。</p></article><footer>工程样机　/　CX36　·　RC3　　尺寸单位 mm<span>15　/　17</span></footer></section><section id="p16"><header><strong>CxChanger</strong>　 /　 TRIDENT R2 300<span>04　/　验证</span></header><article style="font-size: 14px;"><h1>实物验收记录</h1><p class="lead">可打印本页填写。机号、加工批次、实际改动和故障次数需随测量表一并归档。</p><p>机号 ______　日期 ______　装配人 ______　固件版本 ______　改动记录 ______</p>
+<table>
+<thead>
+<tr>
+<th>顺序</th>
+<th>要做的检查</th>
+<th>实测或结论</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>测框架对角差、左右 Y 高差、两轨前端退距和后座间隙。填<a href="lists/y-travel.csv">行程表</a>，记录 X/Y/Z 可用极限，确认滑块不露滚珠</td>
+<td>待测</td>
+</tr>
+<tr>
+<td>2</td>
+<td>测两层皮带宽度和槽宽，带端拉力试验。记录 K03 螺纹有效啮合、风扇壳间隙与叶轮自由度</td>
+<td>待测</td>
+</tr>
+<tr>
+<td>3</td>
+<td>先试一坞，再试相邻两坞。手动进退、横移、挂钩承重和掉电保持。实测摆臂复位及单坞防转</td>
+<td>待测</td>
+</tr>
+<tr>
+<td>4</td>
+<td>按<a href="lists/stations.csv">工位表</a>记录八个入口、横移量和喷嘴偏移。每头到四角，检查交叉拉扯、线束余量与前沿净空</td>
+<td>待测</td>
+</tr>
+<tr>
+<td>5</td>
+<td>热床上下极限、三点找平、触发杆重复性。确认有 5 mm 换头抬升空间，不能满足时降低最大可打印高度</td>
+<td>待测</td>
+</tr>
+<tr>
+<td>6</td>
+<td>空仓到满仓逐步加载，检查立柱松动、托板挠度和抗倾覆。未通过前用独立料架</td>
+<td>待测</td>
+</tr>
+<tr>
+<td>7</td>
+<td>接地连续性、绝缘、断热与保险。逐路核对热敏、加热、风扇和异常断线保护，记录冷阻、温升及总电流</td>
+<td>待测</td>
+</tr>
+<tr>
+<td>8</td>
+<td>冷态每站建议先做 20 次，交替 T0/T7，再轮换八路。记录失挂、卡滞、碰擦、丢步与 XY/Z 回位误差</td>
+<td>待测</td>
+</tr>
+<tr>
+<td>9</td>
+<td>逐个热端整定 PID，核查热浸后吸力与载体变形。打印单头首层、双头对线、八色试片并附照片</td>
+<td>待测</td>
+</tr>
+</tbody>
+</table>
+<p>建议每次改动后从受影响的步骤重测。记录循环总数、故障次数、最小间隙和喷嘴重复性，保留首次失败的轨迹及照片。</p><h2>工位回填</h2><table><tbody><tr><th>工位</th><th>入口 X</th><th>对接 Y</th><th>横移量</th><th>ΔX</th><th>ΔY</th><th>ΔZ</th><th>备注</th></tr><tr><td>T0</td><td>　</td><td>　</td><td>　</td><td>　</td><td>　</td><td>　</td><td>　</td></tr><tr><td>T1</td><td>　</td><td>　</td><td>　</td><td>　</td><td>　</td><td>　</td><td>　</td></tr><tr><td>T2</td><td>　</td><td>　</td><td>　</td><td>　</td><td>　</td><td>　</td><td>　</td></tr><tr><td>T3</td><td>　</td><td>　</td><td>　</td><td>　</td><td>　</td><td>　</td><td>　</td></tr><tr><td>T4</td><td>　</td><td>　</td><td>　</td><td>　</td><td>　</td><td>　</td><td>　</td></tr><tr><td>T5</td><td>　</td><td>　</td><td>　</td><td>　</td><td>　</td><td>　</td><td>　</td></tr><tr><td>T6</td><td>　</td><td>　</td><td>　</td><td>　</td><td>　</td><td>　</td><td>　</td></tr><tr><td>T7</td><td>　</td><td>　</td><td>　</td><td>　</td><td>　</td><td>　</td><td>　</td></tr></tbody></table></article><footer>工程样机　/　CX36　·　RC3　　尺寸单位 mm<span>16　/　17</span></footer></section><section id="p17"><header><strong>CxChanger</strong>　 /　 TRIDENT R2 300<span>05　/　资料</span></header><article style="font-size:16px"><h1>版本变化和资料来源</h1><table>
+<thead>
+<tr>
+<th>项目</th>
+<th>本版处理</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>机框</td>
+<td>恢复 460 × 460 × 500，每侧一根前角柱。取消短 Z 柱、连接板、附加电机梁和吊柱。上下框和 Y 纵梁回到 420，隔板、底板和两侧裙边用原厂 300 规格</td>
+</tr>
+<tr>
+<td>Y 轴</td>
+<td>换两根 380 mm MGN9H，前端距梁端 5。Y 梁中心仍距顶面 120，比原厂高 20，原机改装需补角柱工具孔，后中柱用 350</td>
+</tr>
+<tr>
+<td>张紧和回零</td>
+<td>前柱内侧换装 J01 座、J02 U 形件及垫片组，J03 将右后微动前移 7。原厂前张紧器和原 Y 微动座不装</td>
+</tr>
+<tr>
+<td>停靠</td>
+<td>F23 为 380 mm 的 2020 梁，两端由 J01 支承。K1 只装一件滑车 A。保留 36 节距，入口改为 Y−22，移出 14 后到 Y−8，接近点为 Y18。梁端定位尺寸按新站表重测</td>
+</tr>
+<tr>
+<td>验证</td>
+<td>查看器新增 Y 行程滑块。核对两端余量、皮带、八组挂接和后侧对刀后再标定限位。宏默认锁定，禁止照搬旧坐标</td>
+</tr>
+</tbody>
+</table><h2>模型范围</h2><p>整机分为 35 组，含 1,279 个对象。以<a href="lists/assembly-index.csv">对象索引</a>的四位编号对照 STEP 和 GLB。VT 对应原厂来源，K 为打印头零件，R 为料仓零件。加工件按 J、K、D、F 系列核对。</p>
+<p>建模省略部分紧固件、带齿及夹持折返、磁体胶层、托嘴垫、护罩和活动线管。电路板、风扇和加热垫有简化。螺纹和压配按实际硬件标注。J01、J02 为本版新件，先做冷态样件，确认轴承间隙和螺纹啮合后再加工。</p><h2>资料与许可</h2><ul>
+<li>Voron Design 的 <a href="https://github.com/VoronDesign/Voron-Trident/tree/7fcb3257a3063225934d9608f82037aa6587d844">Trident R2 资料树</a>、<a href="https://github.com/VoronDesign/Voron-Trident/releases/tag/VTr2">VTr2 发布页</a>及<a href="https://vorondesign.com/voron_trident">配置器</a>。选件包按固定树提取，保留原目录、GPL-3.0 许可与 SHA-256 清单。RC3 更改总装和物料用量。J03 基于原版 Y 限位座，保留后端固定孔。</li>
+<li><a href="https://github.com/cuihuir/CxChanger/tree/2f481bd4c993d56184992e9c9d15d0fdce5b5cb7">CxChanger 源仓库</a>整合自 <a href="https://github.com/cx330-TXY/CxChanger">cx330-TXY</a>。K1 由火星的水等社区成员整理。采用仓库中的 K1 小螃蟹 CAN 总成、三叉戟 R2 CNC 合集内 K1 装配图、6.11 改坞和八位料盘支架。前张紧器参考 Kino 的三叉戟 R2 短张紧器和 U 形件，J02 的槽宽与螺纹已修改。各社区模型权利归原作者，公开再分发前核对各自授权。</li>
+<li>参考叶 DM 的 <a href="https://github.com/ers-ye/cxchanger/releases/tag/11.20-k1-gear">K1 发布页</a>和 <a href="https://github.com/ers-ye/cxchanger/releases/tag/6.11-cad">6.11 CAD</a> 的资料组织。没有混入后置坞路径、机型和尺寸。</li>
+<li><a href="https://github.com/Klipper3d/klipper/tree/v0.13.0">Klipper v0.13.0</a> 用于宏验证。查看器使用 Three.js 0.170.0，MIT 声明随包提供。代码与文档沿用 <a href="LICENSE">GPL-3.0</a>。</li>
+</ul></article><footer>工程样机　/　CX36　·　RC3　　尺寸单位 mm<span>17　/　17</span></footer></section></body></html>
