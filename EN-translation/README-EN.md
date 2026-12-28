@@ -33,6 +33,20 @@
 
 仁泉之子 designed and filmed the **K1 contact variant** with five docks spaced 35 mm apart. When a hotend parks, three beryllium copper springs in the dock press against pads on its side. A second set of springs on the toolhead makes contact during pickup.
 
+<p align="center">
+  <a href="../mod/K2齿轮+A1快拆热端-by%20温柔的海哥、杨桃/K2-A1-换头动画.mp4" title="1080p MP4 · 56 s">
+    <img src="../img/overview/k2-a1.webp" width="100%" alt="K2 gears with A1 quick-swap hotends: the latch releases the ball stud, then the toolhead parks T0 and picks up T1">
+  </a>
+</p>
+
+<p align="center">
+  <a href="../mod/K2齿轮+A1快拆热端-by%20温柔的海哥、杨桃/K2-A1-换头动画.mp4">Silent video (56 s)</a> ·
+  <a href="../mod/K2齿轮+A1快拆热端-by%20温柔的海哥、杨桃/K2+锁紧+陶瓷环装配体/新底板适配K2齿轮装备体.STEP"><strong>Toolhead STEP</strong></a> ·
+  <a href="../mod/K2齿轮+A1快拆热端-by%20温柔的海哥、杨桃/">Design notes (in Chinese)</a>
+</p>
+
+温柔的海哥 designed the **K2 gear and A1 quick-swap hotend variant**. 杨桃 provided the BOM and tz2.0 adaptation, and 霜叶 made the teardown animation. After docking, a 3.2 mm sideways move pushes the idler arm against a dock pin, releasing both the filament and the hotend. The animation follows the STEP geometry and has not been validated on a real machine.
+
 ## Trident R2 300 · Eight hotends
 
 [![Trident R2 300, eight CX36 front docks and the K1 toolhead](../img/overview/trident-k1.png)](https://github.com/cuihuir/CxChanger/blob/v1.0.0-rc3/Release/Trident-R2-K1-8H/README.md)

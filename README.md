@@ -33,6 +33,20 @@
 
 **K1 触点版**由仁泉之子设计并实拍。五个停靠坞的中心距为 35 mm。热端归坞时，坞内的三片铍铜弹片压住热端侧面的触点。取出时，打印头上的另一组弹片接通热端。
 
+<p align="center">
+  <a href="mod/K2齿轮+A1快拆热端-by%20温柔的海哥、杨桃/K2-A1-换头动画.mp4" title="1080p MP4 · 56 s">
+    <img src="img/overview/k2-a1.webp" width="100%" alt="K2 齿轮与 A1 快拆热端动画，先演示锁紧机构如何松开球头，再放回 T0、取走 T1">
+  </a>
+</p>
+
+<p align="center">
+  <a href="mod/K2齿轮+A1快拆热端-by%20温柔的海哥、杨桃/K2-A1-换头动画.mp4">56 秒无声原片</a> ·
+  <a href="mod/K2齿轮+A1快拆热端-by%20温柔的海哥、杨桃/K2+锁紧+陶瓷环装配体/新底板适配K2齿轮装备体.STEP"><strong>工具头 STEP</strong></a> ·
+  <a href="mod/K2齿轮+A1快拆热端-by%20温柔的海哥、杨桃/">方案说明</a>
+</p>
+
+**K2 齿轮 + A1 快拆热端版**由温柔的海哥设计，杨桃提供 BOM 和 tz2.0 适配，霜叶制作拆解动画。入坞后横移 3.2 mm，坞上的圆柱销顶开摆臂，同时松开耗材和热端。动画按 STEP 几何制作，尚未实机验证。
+
 ## Trident R2 300 · 八热端整机
 
 [![Trident R2 300 整机、CX36 八联前置停靠坞和 K1 打印头](img/overview/trident-k1.png)](https://github.com/cuihuir/CxChanger/blob/v1.0.0-rc3/Release/Trident-R2-K1-8H/README.md)
