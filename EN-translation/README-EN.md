@@ -14,7 +14,18 @@
   <a href="../README.md">中文</a>
 </p>
 
-**CxChanger** lets multiple hotends share one K1 extruder. Each hotend parks on the front rail with its own filament, heater and temperature sensor. To change materials, the toolhead uses XY motion to park the active hotend and pick up the next preheated one.
+**CxChanger** lets multiple hotends share one extruder. Each hotend parks on the front rail with its own filament, heater and temperature sensor. To change materials, the toolhead uses XY motion to park the active hotend and pick up the next preheated one.
+
+## Two parallel designs
+
+K1 and K2 are the two popular designs today. They are **independent alternatives, and neither replaces the other**. Choose by the hotends and gears you have.
+
+| Design | Drive gears | Hotends | Resources |
+| --- | --- | --- | --- |
+| **K1 + X1/P1** | Creality K1 | Bambu Lab X1 / P1 series | [Retrofit guide](Retrofit.md) · [Toolhead STEP][head] · [BOM](../BOM/热端换色零件BOM.md) |
+| **K2 + A1/H2** | Creality K2 | Bambu Lab A1 / H2 series quick-swap | [Notes, STEP and BOM (in Chinese)](../mod/K2齿轮+A1快拆热端-by%20温柔的海哥、杨桃/) |
+
+Revision 6.11 and earlier are historical, kept only for maintaining older machines. See the [archives](Retrofit.md#community-designs-and-archives).
 
 <p align="center">
   <a href="https://github.com/cuihuir/CxChanger/releases/download/v1.0.0-rc3/CxChanger-K1-Contact.mp4" title="1080p MP4 · 28 s">
@@ -45,7 +56,7 @@
   <a href="../mod/K2齿轮+A1快拆热端-by%20温柔的海哥、杨桃/">Design notes (in Chinese)</a>
 </p>
 
-温柔的海哥 designed the **K2 gear and A1 quick-swap hotend variant**. 杨桃 provided the BOM and tz2.0 adaptation, and 霜叶 made the teardown animation. After docking, a 3.2 mm sideways move pushes the idler arm against a dock pin, releasing both the filament and the hotend. The animation follows the STEP geometry and has not been validated on a real machine.
+温柔的海哥 created the **K2 + A1/H2 design**. 杨桃 provided the BOM and tz2.0 adaptation, and 霜叶 made the teardown animation. After docking, a 3.2 mm sideways move pushes the idler arm against a dock pin, releasing both the filament and the hotend. The animation follows the STEP geometry and has not been validated on a real machine.
 
 ## Trident R2 300 · Eight hotends
 
@@ -79,7 +90,7 @@ The general Klipper example uses four hotends at 30 mm pitch. For the eight-hote
 
 These prints come from the original project and community. The [validation log][check] tracks RC3 results separately. [View all samples](../img/print-samples/)
 
-[Contact dock by 仁泉之子](../mod/K1触点停靠坞-by%20仁泉/) · [Rear docks by 叶DM](../mod/后置换热端停靠坞-by%20叶DM/) · [K2 gears with A1 quick-swap hotends by 温柔的海哥 and 杨桃](../mod/K2齿轮+A1快拆热端-by%20温柔的海哥、杨桃/) · [CAN housing and idler by 佑米](../mod/佑米/) · [Archives](Retrofit.md#community-designs-and-archives)
+[Contact dock by 仁泉之子](../mod/K1触点停靠坞-by%20仁泉/) · [Rear docks by 叶DM](../mod/后置换热端停靠坞-by%20叶DM/) · [CAN housing and idler by 佑米](../mod/佑米/) · [Archives](Retrofit.md#community-designs-and-archives)
 
 ---
 
