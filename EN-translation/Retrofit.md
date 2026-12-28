@@ -72,12 +72,13 @@ Check the sliced tool numbers, preheat order and prime line positions. The end m
 
 - Check board type, mounting holes and dock geometry when using [仁泉’s contact dock](../mod/K1触点停靠坞-by%20仁泉/) or [佑米’s toolhead, CAN case and support-free arm](../mod/佑米/).
 - [叶DM’s rear dock][rear] includes an enclosure, a probe and [rear-dock motion settings][logic]. The full STEP may import ten times too large. Measure a known dimension before scaling it to 10%. Check the repaired STL separately.
+- [K2 gears with A1 quick-swap hotends by 温柔的海哥 and 杨桃](../mod/K2齿轮+A1快拆热端-by%20温柔的海哥、杨桃/) includes the toolhead, dock, CNC and printed parts, a first-draft BOM and a teardown animation by 霜叶. Check the BOM quantities and spring locations against its notes (in Chinese) first.
 - [The experimental K2 design](../mod/神秘K2-不建议/) remains unprinted. Its author advises against building it.
 - Revisions 5.1, 5.5 and 6.11 used HGX gears. For repairs, see [archived CAD](../CAD/old/), [historical BOMs and spreadsheets](../BOM/old/) and the [English 5.5 BOM](old/bom_v5.5.md).
 
 ## Credits and license
 
-[cx330-TXY](https://github.com/cx330-TXY/CxChanger) and upstream contributors created CxChanger. [cuihuir](https://github.com/cuihuir) maintains this collection. [WheelsTheCat](https://github.com/WheelsTheCat/CxChanger) provided the original English documentation, configuration comments and BOM. Thanks to 火星的水 for the K1 collection and BOM, 仁泉, [叶DM](https://github.com/ers-ye/cxchanger), 佑米, the K2 contributor, and everyone who prepared the booklet, created the offline viewer or tested the designs.
+[cx330-TXY](https://github.com/cx330-TXY/CxChanger) and upstream contributors created CxChanger. [cuihuir](https://github.com/cuihuir) maintains this collection. [WheelsTheCat](https://github.com/WheelsTheCat/CxChanger) provided the original English documentation, configuration comments and BOM. Thanks to 火星的水 for the K1 collection and BOM, 仁泉, [叶DM](https://github.com/ers-ye/cxchanger), 佑米, 温柔的海哥, 杨桃, 霜叶, the K2 contributor, and everyone who prepared the booklet, created the offline viewer or tested the designs.
 
 The designs are included with permission and remain the property of their authors. Code and documentation follow the upstream [GPL-3.0](../LICENSE) license.
 

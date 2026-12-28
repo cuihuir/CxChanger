@@ -65,7 +65,7 @@ The general Klipper example uses four hotends at 30 mm pitch. For the eight-hote
 
 These prints come from the original project and community. The [validation log][check] tracks RC3 results separately. [View all samples](../img/print-samples/)
 
-[Contact dock by 仁泉之子](../mod/K1触点停靠坞-by%20仁泉/) · [Rear docks by 叶DM](../mod/后置换热端停靠坞-by%20叶DM/) · [CAN housing and idler by 佑米](../mod/佑米/) · [Archives](Retrofit.md#community-designs-and-archives)
+[Contact dock by 仁泉之子](../mod/K1触点停靠坞-by%20仁泉/) · [Rear docks by 叶DM](../mod/后置换热端停靠坞-by%20叶DM/) · [K2 gears with A1 quick-swap hotends by 温柔的海哥 and 杨桃](../mod/K2齿轮+A1快拆热端-by%20温柔的海哥、杨桃/) · [CAN housing and idler by 佑米](../mod/佑米/) · [Archives](Retrofit.md#community-designs-and-archives)
 
 ---
 
