@@ -2,7 +2,7 @@
 
 Multiple hotends share one extruder, so changing material means swapping the hotend. [中文](../README.md)
 
-K1 and K2 are parallel designs. Neither replaces the other, so choose by the hotends you have.
+K1 and K2 are currently the two most popular hotend-changing designs, each supporting different Bambu Lab hotend series.
 
 ## K1 + X1/P1
 
