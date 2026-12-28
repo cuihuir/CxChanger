@@ -26,4 +26,4 @@ K1 与 K2 是目前最热门的两种换热端方案，分别适配不同系列�
 
 [打印样张](img/print-samples/) · [社区改件与 6.11 及更早的历史版本](Manual/Retrofit.md#社区方案与旧版资料) · [致谢](Manual/Retrofit.md#致谢与许可)
 
-基于 [cx330-TXY 的 CxChanger](https://github.com/cx330-TXY/CxChanger)，由 [cuihuir](https://github.com/cuihuir) 维护。代码与文档采用 [GPL-3.0](LICENSE)，模型版权归各自作者。
+基于 [cx330-TXY 的 CxChanger](https://github.com/cx330-TXY/CxChanger)，由[霜叶（cuihuir）](https://github.com/cuihuir) 维护。代码与文档采用 [GPL-3.0](LICENSE)，模型版权归各自作者。

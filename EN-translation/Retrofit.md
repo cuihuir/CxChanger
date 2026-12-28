@@ -80,7 +80,7 @@ Check the sliced tool numbers, preheat order and prime line positions. The end m
 
 ## Credits and license
 
-[cx330-TXY](https://github.com/cx330-TXY/CxChanger) and upstream contributors created CxChanger. [cuihuir](https://github.com/cuihuir) maintains this collection. [WheelsTheCat](https://github.com/WheelsTheCat/CxChanger) provided the original English documentation, configuration comments and BOM. Thanks to 火星的水 for the K1 collection and BOM, 仁泉, [叶DM](https://github.com/ers-ye/cxchanger), 佑米, 温柔的海哥, 杨桃, the K2 contributor, and everyone who prepared the booklet, created the offline viewer or tested the designs.
+[cx330-TXY](https://github.com/cx330-TXY/CxChanger) and upstream contributors created CxChanger. [霜叶 (cuihuir)](https://github.com/cuihuir) maintains this collection. [WheelsTheCat](https://github.com/WheelsTheCat/CxChanger) provided the original English documentation, configuration comments and BOM. Thanks to 火星的水 for the K1 collection and BOM, 仁泉, [叶DM](https://github.com/ers-ye/cxchanger), 佑米, 温柔的海哥, 杨桃, the K2 contributor, and everyone who prepared the booklet, created the offline viewer or tested the designs.
 
 The designs are included with permission and remain the property of their authors. Code and documentation follow the upstream [GPL-3.0](../LICENSE) license.
 

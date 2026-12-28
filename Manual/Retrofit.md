@@ -80,7 +80,7 @@ T{next_extruder}
 
 ## 致谢与许可
 
-原项目由 [cx330-TXY](https://github.com/cx330-TXY/CxChanger) 及上游贡献者开发，[cuihuir](https://github.com/cuihuir) 负责整合维护，[WheelsTheCat](https://github.com/WheelsTheCat/CxChanger) 提供初版英文文档、配置注释和 BOM。感谢火星的水整理 K1 和 BOM，仁泉、[叶DM](https://github.com/ers-ye/cxchanger)、佑米、温柔的海哥、杨桃、K2 分享者及制作图册、离线模型和参与测试的社区成员。
+原项目由 [cx330-TXY](https://github.com/cx330-TXY/CxChanger) 及上游贡献者开发，[霜叶（cuihuir）](https://github.com/cuihuir) 负责整合维护，[WheelsTheCat](https://github.com/WheelsTheCat/CxChanger) 提供初版英文文档、配置注释和 BOM。感谢火星的水整理 K1 和 BOM，仁泉、[叶DM](https://github.com/ers-ye/cxchanger)、佑米、温柔的海哥、杨桃、K2 分享者及制作图册、离线模型和参与测试的社区成员。
 
 本仓库经作者同意整合相关方案。模型和设计版权归各自作者，代码和文档沿用上游 [GPL-3.0](../LICENSE)。
 

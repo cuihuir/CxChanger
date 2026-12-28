@@ -26,4 +26,4 @@ Creality K2 gears with Bambu Lab A1 / H2 series quick-swap hotends.
 
 [Print samples](../img/print-samples/) · [Community parts and historical versions, 6.11 and earlier](Retrofit.md#community-designs-and-archives) · [Credits](Retrofit.md#credits-and-license)
 
-Based on [CxChanger by cx330-TXY](https://github.com/cx330-TXY/CxChanger), maintained by [cuihuir](https://github.com/cuihuir). Code and documentation use [GPL-3.0](../LICENSE). Designs belong to their respective authors.
+Based on [CxChanger by cx330-TXY](https://github.com/cx330-TXY/CxChanger), maintained by [霜叶 (cuihuir)](https://github.com/cuihuir). Code and documentation use [GPL-3.0](../LICENSE). Designs belong to their respective authors.
