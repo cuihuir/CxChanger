@@ -2,9 +2,11 @@
 
 [Project overview](README-EN.md) · [中文](../Manual/Retrofit.md) · [Eight-hotend build guide][rc3]
 
-This guide covers fitting a K1 hotend changer to an existing XY printer. The general example has four front docks at 30 mm pitch. **Trident R2 300 RC3** uses eight CX36 docks at 36 mm pitch. Follow the [RC3 wiring and setup procedure][cxconfig] for that build.
+This guide covers fitting a K1 hotend changer (K1 gears with X1/P1 hotends) to an existing XY printer. The parallel [K2 + A1/H2 design](../mod/K2齿轮+A1快拆热端-by%20温柔的海哥、杨桃/) is independent and has its own parts and notes (in Chinese). The general example has four front docks at 30 mm pitch. **Trident R2 300 RC3** uses eight CX36 docks at 36 mm pitch. Follow the [RC3 wiring and setup procedure][cxconfig] for that build.
 
 [![Exploded K1 showing the hotend, reduction gears, CAN board and part cooling blower](../img/overview/k1-exploded.webp)](../img/overview/k1-exploded.webp)
+
+[Download the 19 s swap and teardown video (MP4)](https://github.com/cuihuir/CxChanger/releases/download/v1.0.0-rc3/CxChanger-CX36-K1.mp4)
 
 ## Choose the hardware
 
@@ -70,14 +72,15 @@ Check the sliced tool numbers, preheat order and prime line positions. The end m
 
 ## Community designs and archives
 
-- Check board type, mounting holes and dock geometry when using [仁泉’s contact dock](../mod/K1触点停靠坞-by%20仁泉/) or [佑米’s toolhead, CAN case and support-free arm](../mod/佑米/).
+- Check board type, mounting holes and dock geometry when using [仁泉’s contact dock](<../mod/K1触点停靠坞-by 仁泉/README.md>) or [佑米’s toolhead, CAN case and support-free arm](../mod/佑米/).
 - [叶DM’s rear dock][rear] includes an enclosure, a probe and [rear-dock motion settings][logic]. The full STEP may import ten times too large. Measure a known dimension before scaling it to 10%. Check the repaired STL separately.
+- Parallel to K1: [K2 gears with A1/H2 quick-swap hotends by 温柔的海哥 and 杨桃](../mod/K2齿轮+A1快拆热端-by%20温柔的海哥、杨桃/) includes the toolhead, dock, CNC and printed parts, a first-draft BOM and a teardown animation by 霜叶. Check the BOM quantities and spring locations against its notes (in Chinese) first.
 - [The experimental K2 design](../mod/神秘K2-不建议/) remains unprinted. Its author advises against building it.
-- Revisions 5.1, 5.5 and 6.11 used HGX gears. For repairs, see [archived CAD](../CAD/old/), [historical BOMs and spreadsheets](../BOM/old/) and the [English 5.5 BOM](old/bom_v5.5.md).
+- Revision 6.11 and earlier, including 5.1 and 5.5, are historical and used HGX gears. For repairs, see [archived CAD](../CAD/old/), [historical BOMs and spreadsheets](../BOM/old/) and the [English 5.5 BOM](old/bom_v5.5.md).
 
 ## Credits and license
 
-[cx330-TXY](https://github.com/cx330-TXY/CxChanger) and upstream contributors created CxChanger. [cuihuir](https://github.com/cuihuir) maintains this collection. [WheelsTheCat](https://github.com/WheelsTheCat/CxChanger) provided the original English documentation, configuration comments and BOM. Thanks to 火星的水 for the K1 collection and BOM, 仁泉, [叶DM](https://github.com/ers-ye/cxchanger), 佑米, the K2 contributor, and everyone who prepared the booklet, created the offline viewer or tested the designs.
+[cx330-TXY](https://github.com/cx330-TXY/CxChanger) and upstream contributors created CxChanger. [霜叶 (cuihuir)](https://github.com/cuihuir) maintains this collection. [WheelsTheCat](https://github.com/WheelsTheCat/CxChanger) provided the original English documentation, configuration comments and BOM. Thanks to 火星的水 for the K1 collection and BOM, 仁泉, [叶DM](https://github.com/ers-ye/cxchanger), 佑米, 温柔的海哥, 杨桃, the K2 contributor, and everyone who prepared the booklet, created the offline viewer or tested the designs.
 
 The designs are included with permission and remain the property of their authors. Code and documentation follow the upstream [GPL-3.0](../LICENSE) license.
 

@@ -2,9 +2,11 @@
 
 [返回首页](../README.md) · [English](../EN-translation/Retrofit.md) · [八热端整机指南][rc3]
 
-这里介绍如何给现有 XY 打印机加装 K1 换热端机构。通用示例有四座前置停靠坞，中心距 30 mm。**Trident R2 300 RC3** 使用八座 CX36 停靠坞，中心距 36 mm，需按[专用电气与调试步骤][cxconfig]配置。
+这里介绍如何给现有 XY 打印机加装 K1 换热端机构（K1 齿轮 + X1/P1 热端）。与它并行的 [K2 + A1/H2 方案](../mod/K2齿轮+A1快拆热端-by%20温柔的海哥、杨桃/)是另一套独立设计，零件和步骤请看该方案的说明。通用示例有四座前置停靠坞，中心距 30 mm。**Trident R2 300 RC3** 使用八座 CX36 停靠坞，中心距 36 mm，需按[专用电气与调试步骤][cxconfig]配置。
 
 [![K1 爆炸图，展示热端模块、减速齿轮、CAN 工具板和模型冷却风机](../img/overview/k1-exploded.webp)](../img/overview/k1-exploded.webp)
+
+[下载 19 秒换头与拆解视频（MP4）](https://github.com/cuihuir/CxChanger/releases/download/v1.0.0-rc3/CxChanger-CX36-K1.mp4)
 
 ## 选件与加工
 
@@ -70,14 +72,15 @@ T{next_extruder}
 
 ## 社区方案与旧版资料
 
-- [仁泉的 K1 触点停靠坞](../mod/K1触点停靠坞-by%20仁泉/)和[佑米的打印头、CAN 外壳与免支撑摆臂](../mod/佑米/)均为个人方案，先核对板型、安装孔和坞位。
+- [仁泉的 K1 触点停靠坞](<../mod/K1触点停靠坞-by 仁泉/README.md>)和[佑米的打印头、CAN 外壳与免支撑摆臂](../mod/佑米/)均为个人方案，先核对板型、安装孔和坞位。
 - [叶DM 的后置停靠坞][rear]包含外壳、对刀仪和[后置运动参数][logic]。完整 STEP 可能放大十倍。导入后先量已知尺寸，确认异常才缩到 10%。修复版 STL 另行核对。
+- 与 K1 并行的方案：[温柔的海哥、杨桃的 K2 齿轮 + A1/H2 快拆热端](../mod/K2齿轮+A1快拆热端-by%20温柔的海哥、杨桃/)包含工具头、停靠坞、CNC 与打印件、初版 BOM 和霜叶制作的拆解动画。BOM 数量和弹簧位置先按方案说明核对。
 - [神秘 K2](../mod/神秘K2-不建议/) 尚未试打，作者不建议制作。
-- 5.1、5.5、6.11 使用 HGX 齿轮组。维护旧机器请查[旧版 CAD](../CAD/old/)、[历史 BOM 与原始表格](../BOM/old/)和[英文 5.5 BOM](../EN-translation/old/bom_v5.5.md)。
+- 6.11 及更早版本（含 5.1、5.5）已是历史版本，使用 HGX 齿轮组。维护旧机器请查[旧版 CAD](../CAD/old/)、[历史 BOM 与原始表格](../BOM/old/)和[英文 5.5 BOM](../EN-translation/old/bom_v5.5.md)。
 
 ## 致谢与许可
 
-原项目由 [cx330-TXY](https://github.com/cx330-TXY/CxChanger) 及上游贡献者开发，[cuihuir](https://github.com/cuihuir) 负责整合维护，[WheelsTheCat](https://github.com/WheelsTheCat/CxChanger) 提供初版英文文档、配置注释和 BOM。感谢火星的水整理 K1 和 BOM，仁泉、[叶DM](https://github.com/ers-ye/cxchanger)、佑米、K2 分享者及制作图册、离线模型和参与测试的社区成员。
+原项目由 [cx330-TXY](https://github.com/cx330-TXY/CxChanger) 及上游贡献者开发，[霜叶（cuihuir）](https://github.com/cuihuir) 负责整合维护，[WheelsTheCat](https://github.com/WheelsTheCat/CxChanger) 提供初版英文文档、配置注释和 BOM。感谢火星的水整理 K1 和 BOM，仁泉、[叶DM](https://github.com/ers-ye/cxchanger)、佑米、温柔的海哥、杨桃、K2 分享者及制作图册、离线模型和参与测试的社区成员。
 
 本仓库经作者同意整合相关方案。模型和设计版权归各自作者，代码和文档沿用上游 [GPL-3.0](../LICENSE)。
 
