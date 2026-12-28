@@ -6,17 +6,17 @@ K1 和 K2 是两种并行方案，没有新旧之分，按手头的热端选。
 
 ## K1 + X1/P1
 
-[![K1 方案换头动画，放回橙色 T5，取走青色 T2](img/overview/cxchanger.webp)](https://github.com/cuihuir/CxChanger/releases/download/v1.0.0-rc3/CxChanger-CX36-K1.mp4)
+[![K1 方案换头动画，放回橙色 T5，取走青色 T2](img/overview/cxchanger.webp)](Manual/Retrofit.md)
 
 创想 K1 齿轮，配拓竹 X1 / P1 系列热端。
 
 - **改装现有机器：** [改装指南](Manual/Retrofit.md) · [打印头 STEP](CAD/k1挤出齿轮+锁扣测试打印头装配体（适配voron小螃蟹can版）.STEP) · [BOM](BOM/热端换色零件BOM.md)
 - **八热端整机 Trident R2 300：** [复刻指南](https://github.com/cuihuir/CxChanger/blob/v1.0.0-rc3/Release/Trident-R2-K1-8H/README.md) · [整机包](https://github.com/cuihuir/CxChanger/releases/download/v1.0.0-rc3/CxChanger-Trident-R2-300-K1-8H-v1.0.0-rc3-full.zip)（RC3 预发布，整机待实测）
-- **触点供电版，仁泉之子：** [模型](mod/K1触点停靠坞-by%20仁泉/) · [实机视频](https://github.com/cuihuir/CxChanger/releases/download/v1.0.0-rc3/CxChanger-K1-Contact.mp4)
+- **触点供电版，仁泉之子：** [原理与接线说明](<mod/K1触点停靠坞-by 仁泉/README.md>)
 
 ## K2 + A1/H2
 
-[![K2 方案动画，先演示锁紧机构，再放回橙色 T0、取走蓝色 T1](img/overview/k2-a1.webp)](mod/K2齿轮+A1快拆热端-by%20温柔的海哥、杨桃/K2-A1-换头动画.mp4)
+[![K2 方案动画，先演示锁紧机构，再放回橙色 T0、取走蓝色 T1](img/overview/k2-a1.webp)](<mod/K2齿轮+A1快拆热端-by 温柔的海哥、杨桃/README.md>)
 
 创想 K2 齿轮，配拓竹 A1 / H2 系列快拆热端。
 

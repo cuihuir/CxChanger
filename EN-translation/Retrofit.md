@@ -6,6 +6,8 @@ This guide covers fitting a K1 hotend changer (K1 gears with X1/P1 hotends) to a
 
 [![Exploded K1 showing the hotend, reduction gears, CAN board and part cooling blower](../img/overview/k1-exploded.webp)](../img/overview/k1-exploded.webp)
 
+[Download the 19 s swap and teardown video (MP4)](https://github.com/cuihuir/CxChanger/releases/download/v1.0.0-rc3/CxChanger-CX36-K1.mp4)
+
 ## Choose the hardware
 
 | Part | Selection and files |
@@ -70,7 +72,7 @@ Check the sliced tool numbers, preheat order and prime line positions. The end m
 
 ## Community designs and archives
 
-- Check board type, mounting holes and dock geometry when using [仁泉’s contact dock](../mod/K1触点停靠坞-by%20仁泉/) or [佑米’s toolhead, CAN case and support-free arm](../mod/佑米/).
+- Check board type, mounting holes and dock geometry when using [仁泉’s contact dock](<../mod/K1触点停靠坞-by 仁泉/README.md>) or [佑米’s toolhead, CAN case and support-free arm](../mod/佑米/).
 - [叶DM’s rear dock][rear] includes an enclosure, a probe and [rear-dock motion settings][logic]. The full STEP may import ten times too large. Measure a known dimension before scaling it to 10%. Check the repaired STL separately.
 - Parallel to K1: [K2 gears with A1/H2 quick-swap hotends by 温柔的海哥 and 杨桃](../mod/K2齿轮+A1快拆热端-by%20温柔的海哥、杨桃/) includes the toolhead, dock, CNC and printed parts, a first-draft BOM and a teardown animation by 霜叶. Check the BOM quantities and spring locations against its notes (in Chinese) first.
 - [The experimental K2 design](../mod/神秘K2-不建议/) remains unprinted. Its author advises against building it.
